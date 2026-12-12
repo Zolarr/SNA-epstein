@@ -1,0 +1,557 @@
+---
+title: "Documentary Source and Covert Network Structure: A Structural Analysis of the Epstein Files"
+author: "Zola Redman Racklin"
+date: "`r format(Sys.time(), '%d %B %Y')`"
+output:
+  pdf_document:
+    toc: true
+    toc_depth: 3
+    latex_engine: xelatex
+---
+
+## Analysis - Epstein SNA
+
+```{r, message=FALSE, warning=FALSE}
+library(tidyverse)
+library(sna)
+library(multinet)
+library(igraph)
+library(ggraph)
+library(here)
+library(gt)
+
+persons <- read_csv(here("data", "processed", "persons.csv"), show_col_types = FALSE)
+nodes   <- read_csv(here("data", "processed", "nodes.csv"),   show_col_types = FALSE)
+edges   <- read_csv(here("data", "processed", "edges.csv"),   show_col_types = FALSE)
+
+layer_order <- c("correspondence", "financial", "court", "testimony", "law_enforcement")
+layer_names <- c("Correspondence", "Financial", "Court", "Testimony", "Law enforcement")
+id_to_name  <- setNames(persons$person_name, persons$person_id)
+
+# make sure the igraph versions are used (sna has functions with the same names)
+components  <- igraph::components
+degree      <- igraph::degree
+betweenness <- igraph::betweenness
+```
+
+This analysis asks to what extent the type of documentary source shapes the reconstructed structure of a covert network. The exploratory data analysis described each document type as a separate network, and this section compares these networks directly to see whether the different records describe same network, or different versions of it.
+
+To do this, five document types are treated as layers of a single multiplex network. A multiplex network is a set of actors connected through different relations, where each relation forms its own layer (Magnani, Rossi, and Vega 2021, 1). Rawlings et al. (2023, ch.7, 152) describe these networks as "held together by more than one type of tie." Typically, these layers are various kinds of relationships, such as friendship, intimate relationship, coworkers, etc.. Here, the layers are different types of records, and the same person can appear in several of them.
+
+This approach closely follows the framework of Magnani, Rossi, and Vega (2021), who compare the layers step by step. They first look at whether two layers share the same actors, then whether these actors are connected in the same way, and finally whether the layers have a similar structure (16-18). Their example shows why all three steps are vital to make a proper comparison. Two layers can share most of their actors and many ties, but be organized "according to different social dynamics" (18). The same could be true of documentary sources, which is why this structure of analysis maps well onto the data at hand. Records produced by different institutions for different audiences may name the same people but connect them quite differently. The framework from Magnani, Rossi, and Vega (2021) also examine how much an actor's connections are dependent on the specific layer (22), which depicts what data would be missing if one record type were to be removed.
+
+This approach was also inspired by Padgett and Ansell (1993, 1280), who found that the Medici kept their marriage ties and their economic ties with different families, so each type of relation revealed a different part of their network. If the analysis performed with documentary sources behaves the same way, then it can be inferred that any reconstruction of a covert network depends on which records are available.
+
+**Build the five networks:**
+
+```{r}
+nets <- list()
+
+for (i in 1:5) {
+  v <- nodes %>% filter(layer == layer_order[i], !legal_actor)
+  e <- edges %>%
+    filter(layer == layer_order[i], from %in% v$person_id, to %in% v$person_id) %>%
+    select(from, to, weight = weight_size)
+  
+  nets[[layer_names[i]]] <- graph_from_data_frame(e, directed = FALSE,
+                                                  vertices = v %>% select(person_id, person_name))
+}
+```
+
+The five document networks are rebuilt here just as they were in the exploratory data analysis with one network per document type, legal actors removed and ties weighted by 1/(n − 1). Below, they are are combined into a multiplex network, where the same set of actors is connected through several types of relations, each relation stored as its own layer (Magnani, Rossi, and Vega 2021, 1). Here, each document type is a layer, and a node present in multiple document types represents the same actor throughout. Not every actor must appear in every layer (Magnani, Rossi, and Vega 2021, 2). This matters here because most people appear in only some document types. Treating document types as layers makes it possible to ask whether they record the same network.
+
+**Build the multiplex network:**
+
+```{r}
+ml <- ml_empty()
+
+for (nm in names(nets)) {
+  add_igraph_layer_ml(ml, nets[[nm]], nm)
+}
+
+ml
+```
+
+### **Do the sources record the same people? - Jaccard Similarity**
+
+Jaccard similarity, presented in the table below, divides the number of people who appear in both networks by the number who appear in either network (Jaccard 1912, 39). Comparing actors is an important first step in comparing networks as layers, since the question of whether any two layers look alike depends on the fact that they are made of the same actors (Magnani, Rossi, and Vega 2021, 17). A table that depicts the same data is present in the previous EDA as well, but is repeated here to single in on the fact the portion of shared people it identifies are the basis for all of the measurements and comparisons that follow.
+
+```{r}
+layer_comparison_ml(ml, method = "jaccard.actors") %>%
+  as.data.frame() %>%
+  rownames_to_column("Layer") %>%
+  gt::gt() %>%
+  tab_header(title = "Actor Overlap Between Document Types (Jaccard)") %>%
+  fmt_number(columns = -Layer, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+Overlap between networks ranges from 0.123 to 0.569, but the average low scores seem to reflect differences in network size which Jaccard similarity is sensitive to. Here, the smaller networks are mostly contained within the correspondence network. Every pair of networks shares at least 57 people, so the following comparisons are built on a meaningful number of shared actors.
+
+### **Do the sources record the same ties? Jaccard Similarity**
+
+Tie overlap applies Jaccard similarity to ties instead of nodes. A score of 0 means that no tie appears in both networks, while a score of 1 means that every tie appears in both networks (Magnani, Rossi, and Vega 2021, 18). A caveat with the multinet package is that it only uses un-weighted ties, as in it only examines whether a tie exists, not its strength (Magnani, Rossi, and Vega 2021, 26), which is an important component in this network. Because of this, a weighted version is calculated separately for comparison. To scale the networks, making them comparable, each ties weight is divided by the average weight of its own network. For each tie, the smaller of the two weights is summed and divided by the larger of the two. A weighted score of 1 in this comparison means the two sources record the same ties with the same strengths.
+
+**Tie Overlap - Unweighted:**
+
+```{r}
+layer_comparison_ml(ml, method = "jaccard.edges") %>%
+  as.data.frame() %>%
+  rownames_to_column("Layer") %>%
+  gt::gt() %>%
+  tab_header(title = "Tie Overlap Between Document Types (Jaccard)") %>%
+  fmt_number(columns = -Layer, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+**Tie overlap - weighted:**
+
+```{r}
+w_edges <- list()
+for (nm in names(nets)) {
+  w_edges[[nm]] <- as_data_frame(nets[[nm]], what = "edges") %>%
+    mutate(key = paste(pmin(from, to), pmax(from, to)),
+           w = weight / mean(weight)) %>%
+    select(key, w)
+}
+
+pairs <- combn(names(nets), 2)
+wj_results <- list()
+
+for (i in 1:ncol(pairs)) {
+  both <- full_join(w_edges[[pairs[1, i]]], w_edges[[pairs[2, i]]], by = "key") %>%
+    mutate(w.x = replace_na(w.x, 0), w.y = replace_na(w.y, 0))
+  
+  wj_results[[i]] <- tibble(network_1 = pairs[1, i],
+                            network_2 = pairs[2, i],
+                            weighted_jaccard = sum(pmin(both$w.x, both$w.y)) /
+                              sum(pmax(both$w.x, both$w.y)))
+}
+
+bind_rows(wj_results) %>%
+  arrange(desc(weighted_jaccard)) %>%
+  gt::gt() %>%
+  tab_header(title = "Weighted Tie Overlap Between Document Types") %>%
+  cols_label(network_1 = "Network 1", network_2 = "Network 2",
+             weighted_jaccard = "Weighted Jaccard") %>%
+  fmt_number(columns = weighted_jaccard, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+Tie overlap is low for every pair. In the un-weighted analysis, the highest overlap occurs between correspondence and financial (0.191) and the lowest between correspondence and law enforcement (0.030). The weighted scores are lower still for every pair that involves correspondence (0.013 to 0.121). The legal sources agree the most with each other(testimony and law enforcement (0.142), court and testimony (0.125)), while any comparison involving legal sources and correspondence is generally low (0.013 to 0.036).
+
+These scores, especially in regards to the correspondence network, are driven by many weak, peripheral ties within the network which tend to appear in only onc source. The leave-one-out multilayer plots pictured at the end of this document show a different story for the top 150 actors in each network, which appear stable and connected throughout each document type. This mirrors a pattern Magnani, Rossi, and Vega (2021, 18) describe, where two layers share many actors but connect them according to "different social dynamics." Here, the dynamics are not social choices but the context of the different records and the motive behind their construction, which overlap at the core of the network and become distinct toward the periphery.
+
+**QAP:**
+
+QAP (quadratic assignment procedure) tests how much two sources overlap and if this overlap is higher than chance would produce. QAP tests this by correlating tie matrices of two networks at the same time. QAP builds its own baseline to compare the data to by repeatedly permuting the rows and columns of one matrix and recalculating the correlation, producing a distributions of correlations that are to be expected by chance (Padgett and Ansell 1993, 1311). Permuting rows and columns together maintains the networks structure while shuffling which node is which. Ordinary significance tests cannot be used here, because network data "grossly violate the 'independent observations' assumptions of traditional tests" (Padgett and Ansell 1993, 1311).
+
+For this process to work, both matrices must contain the same people, so each comparison is done using only shared nodes between the network. The first set of blocks code processes the comparison between the correspondence and the court networks as an in-depth example. This process then repeats for all 10 pairs. Each pair is tested once on tie presence, and once on tie weight. Because a few ties in the networks, especially those connecting Epstein, are far heavier than the rest, weights are logged before the weighted test so the correlation is not driven by a handful of these edges.
+
+**Build the matrices:**
+
+Each network is converted to an adjacency matrix. This is a table with one row and column per person, where 1 means two actors are tied and 0 means they are not. QAP compares these two matrices cell by cell, which is why both matrices must contain the same actors. Each matrix below is limited to the 424 people who appear in correspondence and court records, which produces two 424 x 424 matrices.
+
+```{r}
+shared <- intersect(V(nets[["Correspondence"]])$name, V(nets[["Court"]])$name)
+
+y_corr  <- as.matrix(igraph::as_adjacency_matrix(nets[["Correspondence"]], sparse = FALSE))[shared, shared]
+y_court <- as.matrix(igraph::as_adjacency_matrix(nets[["Court"]], sparse = FALSE))[shared, shared]
+
+dim(y_corr); dim(y_court)
+```
+
+The following step confirms that the matrix contains only 0s and 1s, so the test just compares whether ties exist, not how strong they are.
+
+```{r}
+# check the output is binary
+table(y_corr)
+table(y_court)
+```
+
+gcor calculation below calculates the correlation between the two matrices, which measures how often the same pairs are tied in both sources. The observed correlation for the correspondence and court networks is 0.261. This indicates that there is some overlap between the ties recorded between each of the networks, but it is nowhere near total agreement. On its own, this number cannot tell us whether the overlap is more than chance would produce (Padgett and Ansell 1993, 1311).
+
+```{r}
+gcor(y_corr, y_court, mode = "graph")
+```
+
+The QAP test below permutes the rows and columns of one matrix together 1,000 times, recalculating the correlation each time (Padgett and Ansell 1993, 1311). This builds a distribution of correlations expected by chance. The summary reports how often a permuted correlation was as large as the observed one. In the plot, the gray bars show the permuted correlations, all close to 0, and the red line shows the observed correlation of 0.261, much higher than any instance by chance.
+
+```{r}
+set.seed(123)
+qap_cor <- qaptest(list(y_corr, y_court), gcor, g1 = 1, g2 = 2,
+                   reps = 1000, mode = "graph")
+summary(qap_cor)
+hist(qap_cor$dist, breaks = 30, col = "gray80", border = "white",
+     xlim = c(min(qap_cor$dist), qap_cor$testval * 1.1),
+     main = "QAP: Correspondence and Court",
+     xlab = "Correlation", ylab = "Number of permutations")
+abline(v = qap_cor$testval, col = "#c0392b", lwd = 2)
+```
+
+**QAP for all 10 pairs, binary and weighted**
+
+```{r}
+set.seed(123)
+qap_results <- list()
+
+for (i in 1:ncol(pairs)) {
+  g1 <- nets[[pairs[1, i]]]
+  g2 <- nets[[pairs[2, i]]]
+  shared <- intersect(V(g1)$name, V(g2)$name)
+  
+  b1 <- as.matrix(igraph::as_adjacency_matrix(g1, sparse = FALSE))[shared, shared]
+  b2 <- as.matrix(igraph::as_adjacency_matrix(g2, sparse = FALSE))[shared, shared]
+  w1 <- log1p(as.matrix(igraph::as_adjacency_matrix(g1, attr = "weight", sparse = FALSE))[shared, shared])
+  w2 <- log1p(as.matrix(igraph::as_adjacency_matrix(g2, attr = "weight", sparse = FALSE))[shared, shared])
+  
+  qb <- qaptest(list(b1, b2), gcor, g1 = 1, g2 = 2, reps = 1000, mode = "graph")
+  qw <- qaptest(list(w1, w2), gcor, g1 = 1, g2 = 2, reps = 1000, mode = "graph")
+  
+  qap_results[[i]] <- tibble(network_1 = pairs[1, i],
+                             network_2 = pairs[2, i],
+                             n         = length(shared),
+                             r_binary  = qb$testval,
+                             p_binary  = qb$pgreq,
+                             r_weight  = qw$testval,
+                             p_weight  = qw$pgreq)
+}
+
+bind_rows(qap_results) %>%
+  arrange(desc(r_binary)) %>%
+  gt::gt() %>%
+  tab_header(title = "QAP Correlations Between Document Types") %>%
+  cols_label(network_1 = "Network 1", network_2 = "Network 2", n = "Shared people",
+             r_binary = "r (tie presence)", p_binary = "p",
+             r_weight = "r (log weight)", p_weight = "p") %>%
+  fmt_number(columns = c(r_binary, p_binary, r_weight, p_weight), decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+All ten QAP correlations are positive and statistically significant (p \< 0.001). None of the 1,000 permutations for any network pair produced a correlation as high as the observed one. As such, people tied in one source are more likely than chance to be tied in another. With that said, the correlations for tie presence are only moderate, from 0.261 (correspondence and court) to 0.471 (financial and law enforcement). Correspondence and court share 424 actors, but agree the least on how those people are connected.
+
+The weighted correlations seem to separate the sources more clearly. The three legal sources agree strongly on which ties are strongest – court and testimony (0.706), testimony and law enforcement (0.714), and court and law enforcement (0.642). Correspondence agrees with them much less (0.331 to 0.415). This reflects the patterns uncovered by the Jaccard similarity tests performed above. Legal records repeatedly name the same pairs, while correspondence places its strongest ties elsewhere. Padgett and Ansell (1993, 1280) found that the Medici kept their marriage ties and their economic ties with different families, so each relation showed a different part of their network. The private and legal records of this data set overlap in the same way.
+
+### Do they produce the same structure?
+
+**Degree distribution dissimilarity:**
+
+Two sources could record different ties, but still produce networks of the same overall shape. Jeffrey dissimilarity compares the degree distributions of two networks at a time. Higher values mean the distributions are more different, and 0 means they are identical (Magnani, Rossi, and Vega 2021, 17). Similar degree distributions suggest a similar structure, for example a few highly connected hubs (Magnani, Rossi, and Vega 2021, 17).
+
+```{r}
+layer_comparison_ml(ml, method = "jeffrey.degree") %>%
+  as.data.frame() %>%
+  rownames_to_column("Layer") %>%
+  gt::gt() %>%
+  tab_header(title = "Degree Distribution Dissimilarity (Jeffrey)") %>%
+  fmt_number(columns = -Layer, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+The degree distributions tell a different story from the ties. Correspondence and court records have almost identical degree distributions (0.002), and correspondence and financial records are also very similar (0.044). Yet correspondence and court records had the lowest QAP correlation of any pair (0.261). This shows that the two sources produce networks with the same shape, a few highly connected hubs and many actors on the periphery, but they connect different people. This is the reverse of the example in Magnani, Rossi, and Vega (2021, 18), where two layers shared many ties but differed in degree distribution. Here, the sources share few ties but have the same structure. The most dissimilar distributions involve law enforcement records, especially compared with testimony (0.342) and correspondence (0.253). Law enforcement is the smallest and densest network, so most of its members have similar numbers of ties and it lacks the long tail of the others. Its stark difference in shape is mostly due to a difference in size (Luke 2015, 19).
+
+**Strength correlation:**
+
+Strength is the sum of the weights of a node's ties (Barrat et al. 2004, 3748). This measure examines whether the people with the strongest connections in one network also have the strongest connections in another network. It uses Spearman's rank correlation on the people shared between two networks, which compares rankings instead of raw values, so the measurement is immune to the large difference in weights between networks. It is the weighted counterpart to comparing degrees across layers (Magnani, Rossi, and Vega 2021, 17). Since a person can rank highly in two sources even if their ties in each are to different people, it answers to a question different from that of tie overlap (Magnani, Rossi, and Vega 2021, 18).
+
+```{r}
+sc_results <- list()
+
+for (i in 1:ncol(pairs)) {
+  g1 <- nets[[pairs[1, i]]]
+  g2 <- nets[[pairs[2, i]]]
+  shared <- intersect(V(g1)$name, V(g2)$name)
+  
+  s1 <- strength(g1, vids = shared, weights = E(g1)$weight)
+  s2 <- strength(g2, vids = shared, weights = E(g2)$weight)
+  
+  sc_results[[i]] <- tibble(network_1 = pairs[1, i],
+                            network_2 = pairs[2, i],
+                            n = length(shared),
+                            spearman = cor(s1, s2, method = "spearman"))
+}
+
+bind_rows(sc_results) %>%
+  arrange(desc(spearman)) %>%
+  gt::gt() %>%
+  tab_header(title = "Strength Correlation Between Document Types") %>%
+  cols_label(network_1 = "Network 1", network_2 = "Network 2",
+             n = "Shared people", spearman = "Spearman's rho") %>%
+  fmt_number(columns = spearman, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+All strength correlations are positive, ranging from 0.224 (between correspondence and law enforcement) to 0.612 (between court and testimony). Once again, the legal sources agree most with each other. Court, testimony, and law enforcement networks rank people similarly (0.489 to 0.612). The agreement between correspondence and the other networks is weak to moderate (0.224 to 0.433). This can be inferred to mean that the people who appear most strongly connected to in Epstein's typical communication are not the same as those who appear most strongly connected in the legal record. In a multiplex network the question of analysis becomes "who is the most central actor on this layer?" (Magnani, Rossi, and Vega 2021, 19). Ranking by tie strength produces different lists depending on which record is being examined.
+
+**Betweenness Centrality Agreement:**
+
+Betweenness measures how often a person lies on the shortest paths between others. Actors who lie between others may control the flow of information or resources between them (Luke 2015, 94). Borgatti (2005, 60) describes betweenness as the share of flow through a network that a person could control or interrupt. This makes it a relevant measure for a covert network. As in the exploratory analysis, tie weights are inverted (1/weight) so that shortest paths follow stronger ties (Opsahl, Agneessens, and Skvoretz 2010, 248).
+
+In a multiplex network, centrality is specific to each layer, so it examines who the most central actor is on each layer (Magnani, Rossi, and Vega 2021, 19). This following analysis looks at whether different sources reveal the same top brokers. Betweenness is calculated on each full network, then compared for the people who appear in both sources using two measures. Spearman's rank correlation compares how all shared people are ranked. The number of shared top 10 brokers shows clearly whether two sources identify the same key brokers. The top 10 is most informative in this analysis because many peripheral people have a betweenness of zero. This aligns with research on the robustness of centrality measures, which tests how well centrality calculated from imperfect data matches the full picture (Borgatti, Carley, and Krackhardt 2006, 124). Here, each source acts as one specific view of the network.
+
+```{r}
+bc_results <- list()
+
+for (i in 1:ncol(pairs)) {
+  g1 <- nets[[pairs[1, i]]]
+  g2 <- nets[[pairs[2, i]]]
+  shared <- intersect(V(g1)$name, V(g2)$name)
+  
+  b1 <- igraph::betweenness(g1, weights = 1 / E(g1)$weight, normalized = TRUE)[shared]
+  b2 <- igraph::betweenness(g2, weights = 1 / E(g2)$weight, normalized = TRUE)[shared]
+  
+  top1 <- names(sort(b1, decreasing = TRUE))[1:10]
+  top2 <- names(sort(b2, decreasing = TRUE))[1:10]
+  
+  bc_results[[i]] <- tibble(network_1 = pairs[1, i],
+                            network_2 = pairs[2, i],
+                            n         = length(shared),
+                            spearman  = cor(b1, b2, method = "spearman"),
+                            top10     = length(intersect(top1, top2)))
+}
+
+bind_rows(bc_results) %>%
+  arrange(desc(spearman)) %>%
+  gt::gt() %>%
+  tab_header(title = "Betweenness Agreement Between Document Types") %>%
+  cols_label(network_1 = "Network 1", network_2 = "Network 2", n = "Shared people",
+             spearman = "Spearman's rho", top10 = "Shared top 10 brokers") %>%
+  fmt_number(columns = spearman, decimals = 3) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+All correlations are positive but moderate, ranging from 0.274 (correspondence and law enforcement) to 0.571 (testimony and law enforcement). As with tie weights and strength, the legal sources agree most with each other. Testimony and law enforcement (0.571), court and testimony (0.536) and court and law enforcement (0.429) all have the highest alignment. Correspondence agrees with every other source only moderately (0.274 to 0.413).
+
+The top 10 brokers show something similar. No two sources share more than 7 of their top 10 brokers (court and law enforcement), and five pairs share only 4. Even the two sources with the most shared people, correspondence and financial (732 people), agree on only 6 of their top 10.
+
+This shows that the sources agree on a small number of core of brokers, led by Epstein, but disagree on the rest. The legal sources identify brokers similar to each other, while correspondence identifies a different set, likely the staff and associates who connected people in Epstein's everyday dealings. For the reliability of covert network data, this is the most practical finding. With insight into only one layer, the top broker (Epstein) could be established, but around half of the other key brokers would differ depending on which records are examined.
+
+**leave one out table:**
+
+Leave-one-out is a form of sensitivity analysis which compares how much the full network changes with the removal of one source (Kossinets 2006, 247). Kossinets uses tests involving data removal to examine issues of boundary specification in social network analysis. In the present analysis, the same idea is harnessed to test the contribution of each document type to the larger network structure as a way to compare the documentary type networks with one another. To do this, all five documentary types are combined into one network, then rebuilt five times, each time leaving out a different network layer. Before combining networks, each tie's weight is standardized by dividing each ties weight by the average weight in its document type. This is done so no source dominates because of the scale of its weights. The general measures used in the previous EDA are then recalculated for each version of the reconstructed network. The analysis uses the "exclusive neighborhood" idea from Magnani, Rossi, and Vega (2021, 20) to examine if network structure is based on document type. If the structure relies on the document type, removing it should change the network's measures, since connections recorded only in that document type dissapear with it.
+
+```{r}
+loo_results <- list()
+loo_graphs <- list()
+for (k in 0:5) {
+  if (k == 0) {
+    included <- layer_order
+    label    <- "All five"
+  } else {
+    included <- layer_order[-k]
+    label    <- paste("Without", layer_names[k])
+  }
+  
+  v <- nodes %>%
+    filter(layer %in% included, !legal_actor) %>%
+    distinct(person_id, .keep_all = TRUE) %>%
+    select(person_id, person_name)
+  
+  e <- edges %>%
+    filter(layer %in% included, from %in% v$person_id, to %in% v$person_id) %>%
+    group_by(layer) %>%
+    mutate(weight_size = weight_size / mean(weight_size)) %>%
+    ungroup() %>%
+    mutate(a = pmin(from, to), b = pmax(from, to)) %>%
+    group_by(a, b) %>%
+    summarise(weight = sum(weight_size), .groups = "drop") %>%
+    rename(from = a, to = b)
+  
+  g <- graph_from_data_frame(e, directed = FALSE, vertices = v)
+  V(g)$name <- V(g)$person_name
+  loo_graphs[[label]] <- g
+  
+  comp <- components(g)
+  lcc  <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+  btw  <- betweenness(g, weights = 1 / E(g)$weight, normalized = TRUE)
+  
+  loo_results[[k + 1]] <- tibble(
+    Network                  = label,
+    Nodes                    = vcount(g),
+    Edges                    = ecount(g),
+    Density                  = round(edge_density(g), 3),
+    `Mean degree`            = round(mean(degree(g)), 1),
+    `Mean strength`          = round(mean(strength(g, weights = E(g)$weight)), 1),
+    Isolates                 = sum(degree(g) == 0),
+    `% in largest component` = round(100 * max(comp$csize) / vcount(g), 1),
+    Diameter                 = diameter(lcc, weights = NA),
+    `Avg. path length`       = round(mean_distance(lcc, weights = NA), 2),
+    `Weighted clustering`    = round(mean(transitivity(g, type = "barrat",
+                                                       weights = E(g)$weight), na.rm = TRUE), 3),
+    `Top broker`             = names(which.max(btw)),
+    `Top broker betweenness` = round(max(btw), 3)
+  )
+}
+
+bind_rows(loo_results) %>%
+  mutate(across(c(Nodes, Edges), ~ format(.x, big.mark = ","))) %>%
+  pivot_longer(-Network, names_to = "Measure", values_transform = as.character) %>%
+  pivot_wider(names_from = Network, values_from = value) %>%
+  gt::gt() %>%
+  tab_header(title = "Network Measures When Each Document Type Is Removed") %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+\
+**leave one out plots:**
+
+The plots show the strongest ties among the same 150 people, in the same layout, in every version, so they can be compared directly. Ties are colored by how much of their weight is lost when a document type is removed. Examining weight provides a better understanding of the shift occurring between each step as the existence of most ties is consistent throughout the analysis, but the weight of each tie varies greatly.
+
+```{r}
+# shared layout, people, labels and strong ties, all taken from the full network
+base <- loo_graphs[["All five"]]
+comp <- components(base)
+base <- induced_subgraph(base, comp$membership == which.max(comp$csize))
+base <- induced_subgraph(base, order(degree(base), decreasing = TRUE)[1:150])
+
+set.seed(43)
+lay    <- create_layout(base, layout = "stress")
+coords <- tibble(name = lay$name, x = lay$x, y = lay$y)
+
+label_names <- names(sort(degree(base), decreasing = TRUE))[1:10]
+cutoff      <- quantile(E(base)$weight, 0.9)
+
+base_ties <- as_data_frame(base, what = "edges") %>%
+  filter(weight >= cutoff) %>%
+  mutate(key = paste(pmin(from, to), pmax(from, to)))
+
+v <- coords %>%
+  mutate(label = ifelse(name %in% label_names, name, NA))
+
+for (label in names(loo_graphs)) {
+  g <- loo_graphs[[label]]
+  
+  round_w <- as_data_frame(g, what = "edges") %>%
+    mutate(key = paste(pmin(from, to), pmax(from, to))) %>%
+    select(key, weight_round = weight)
+  
+  e <- base_ties %>%
+    left_join(round_w, by = "key") %>%
+    mutate(weight_round = replace_na(weight_round, 0),
+           pct_lost = 1 - weight_round / weight,
+           status = case_when(pct_lost >= 0.5 ~ "Lost half or more",
+                              pct_lost >= 0.1 ~ "Lost 10-50%",
+                              TRUE ~ "Mostly kept"),
+           status = factor(status, levels = c("Mostly kept", "Lost 10-50%", "Lost half or more"))) %>%
+    arrange(status) %>%
+    select(from, to, status)
+  
+  n_lost <- sum(e$status == "Lost half or more")
+  
+  gg <- graph_from_data_frame(e, directed = FALSE, vertices = v)
+  
+  p <- ggraph(gg, layout = "manual", x = V(gg)$x, y = V(gg)$y) +
+    geom_edge_link(aes(color = status, alpha = status, width = status)) +
+    geom_node_point(size = 2, color = "#3d3d3d") +
+    geom_node_text(aes(label = label), size = 2.6, family = "serif",
+                   repel = TRUE, max.overlaps = Inf, box.padding = 0.4) +
+    scale_edge_color_manual(values = c(`Mostly kept` = "gray75",
+                                       `Lost 10-50%` = "#e59866",
+                                       `Lost half or more` = "#c0392b"),
+                            name = "Tie weight", drop = FALSE) +
+    scale_edge_alpha_manual(values = c(`Mostly kept` = 0.3, `Lost 10-50%` = 0.7,
+                                       `Lost half or more` = 0.9), guide = "none") +
+    scale_edge_width_manual(values = c(`Mostly kept` = 0.3, `Lost 10-50%` = 0.45,
+                                       `Lost half or more` = 0.6), guide = "none") +
+    labs(title = paste("Combined Network:", label),
+         subtitle = paste0("Strongest ties among the same 150 people; ",
+                           n_lost, " of ", nrow(e), " ties lose half or more of their weight")) +
+    theme_graph(base_family = "serif") +
+    theme(legend.position = "bottom",
+          plot.title = element_text(size = 15, face = "bold"),
+          plot.subtitle = element_text(size = 9, color = "gray30"))
+  
+  print(p)
+}
+```
+
+Correspondence is by far the most important source for the greater Epstein network as a whole. Without it, the network loses 32% of its people and 47% of its ties. Mean degree falls from 63.7 to 49.4, and Epstein's betweenness drops from 0.888 to 0.761 (recall that this means Epstein went from lying on 88.8% of the shortest paths between other actors to only lying on 76% of the shortest paths between other actors). Removing court records also reduces the diameter from 5 to 4, meaning court documents likely contain some of the greater networks most distant actors. Testimony and law enforcement records change fewer than 2% of ties, meaning that nearly all edges between the top 150 shared nodes in the network are accounted for by other document types and these networks provide little additional information.
+
+The visualizations add an important detail regarding strength. Because each visualization depicts the same 150 people, nodes don't change, but the strength of the ties between nodes differs greatly. Removing the correspondence layer weakens 231 of the 734 strongest ties by 50% or more, concentrated around Epstein, Lesley Groff, and Leon Black. Removing court records weakens 172 ties concentrated among a different group entirely: Ghislaine Maxwell, Prince Andrew, Bill Clinton, and Donald Trump. Removing financial records weakens ties spread among the network, and removing testimony and law enforcement layers weaken only 15-17 ties. This tells that the core of the network depends on three sources about equally, but each one contains a different part of the whole picture. Correspondence may seem to dominate the numbers on the table, but this is because the network records the periphery alone, not because it is responsible for the core. The visualizations make this difference clear.
+
+There are some features of the greater network that hold in every version of its reconstruction. Weighted clustering hold at about 0.80, average path length remains around 2.04, and Epstein is constant as the top broker in each rendition. Size of the network and centralization depend on the source, but the basic shape of the network does not.
+
+**Who depends on what source?**
+
+Exclusive relevance examines what share of a persons neighbors appear only in one document type, and what would be lost if that source were removed (Magnani, Rossi, and Vega 2021, 21). In a multiplex network, centrality is specific to each layer, so the question becomes "who is the most central actor on this layer?" (Magnani, Rossi, and Vega 2021, 19). The table below shows exclusive relevance for the 10 actors taken from the correspondence network, as the largest and most overall descriptive network. A blank cell means the person does not appear in that document type.
+
+```{r}
+top_ids <- names(sort(igraph::degree(nets[["Correspondence"]]), decreasing = TRUE))[1:10]
+
+xrel_tab <- tibble(Person = id_to_name[top_ids])
+
+for (L in names(nets)) {
+  xrel_tab[[L]] <- round(xrelevance_ml(ml, actors = top_ids, layers = L), 3)
+}
+
+xrel_tab %>%
+  gt::gt() %>%
+  tab_header(title = "Exclusive Relevance of Each Document Type for Top Actors") %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+For most of the central people, correspondence is the sole source for a large share of their ties. Without correspondence, Lesley Groff would lose 56% of her neighbors, Leon Black would lose 55%, Richard Kahn 49% and Bill Gates 47%. Epstein himself would lose 40% of his neighbors with removal of the correspondence document network. These people hold roles that are mainly administrative, financial or social, so their place in the network depends almost entirely on Epstein's own records which comes mostly from the correspondence network. Public figures are spread more evenly across sources. Ghislaine Maxwell, Bill Clinton, and Prince Andrew lose less than 20% of their neighbors without correspondence. Exclusive relevance shows how much a person's connectivity would suffer if a layer were removed (Magnani, Rossi, and Vega 2021, 21). Here, it shows which people would largely disappear from view if one document type was withheld from the record. The people most visible in the legal record are not the people most central to Epstein's day-to-day network.
+
+
+## Limitations and Future Directions
+
+This data is vast and varied. The Epstein files corpus contains well over 2 million documents, though not all are accessible. the Epstein Exposed database houses just under 900 thousand documents accessible through the associated API with a vital level of organization and document attributes. In this study alone, looking at only 730 thousand documents covering five document types provides a unique opportunity to compare sources directly, which is often not a possibility with covert networks. This data also offers reproducibility. The export from the API is frozen as a single build, and every classification used in accessing and cleaning the data is saved in supporting Python scripts.
+
+The main limitation in this data is the nature of ties, which represents co-occurrences. Two people are tied because they are present in the same document together, but this does not equate to a relationship. Each document type has a different context around it, but no tie is able to establish direct contact or relations. An email between two actors but mentioning another connects all three equally. A tie also says nothing about the nature of a relationship or interaction, so while a relationship might be able to be insinuated from the co-occurrence, there is no certainty as to whether is it a tie of business, friendship, accusation, or a passing mention. The extensive data set makes this problem more apparent, as establishing meaning within the edges in each network is near impossible for a corpus of this size. With that said, the use of AI in establishing context and relationship assumptions based on the documents is promising.
+
+Other limitations of this data rest on the fact that Epstein's central position is built into the data itself, as the data was created around an investigation on Epstein himself. The process behind data organization and sorting in the Epstein Exposed data set assignment rules that might catch common phrases but miss unique ones, and names obtained for nodes in this greater network where possibly misread.
+
+Future improvements for this data and the associated research is to use a large language model to read each document and record and document the context of each tie. This would turn co-occurrence data into typed edges, and were possible, directed ties. This would allow for the differentiation between different types of ties (personal, payment, email, accusation etc.). This approach would need to be validated against a hand coded sample of documents, but is plausible and worth looking into.
+
+**Personal Project Review**
+
+The most useful analysis in this project was the multiplex layer comparison framework from Magnani, Rossi, and Vega (2021). Being able to compare the sources in terms of nodes, ties, and structure changed how I was able to understand the network. Comparing these measures showed that the sources greatly share people, but connect them quite differently. I think this gives me an interesting theoretical consideration that I want to explore further.
+
+The weighted QAP produced findings that I found very clear. Noting that the three legal sources agree on strong ties, while correspondence did not makes clear that the legal record and Epstein's own records tell two different stories on who matters in what context. This provides an interesting split between private and legal records that seems to be worth further investigation.
+
+The EDA and data collection process also opened my eyes to how detailed the API was. I was aware that the documents had attributes attached to them but was not aware the extent. This opens up more doors for future analysis such as a temporal exploration.
+
+## AI use disclosure
+
+Anthropic's Claude Opus 5.5 was used to write a majority of the code seen in these two documents, as well as the code used to interact with the API in the python scripts. Some analysis ideas came from AI through the AI memo assignment and were implemented in this study. AI was also used to assist in creating the reference lists for both documents.
+
+## References
+```
+Barrat, Alain, Marc Barthélemy, Romualdo Pastor-Satorras, and Alessandro Vespignani. 2004. "The Architecture of Complex Weighted Networks." *Proceedings of the National Academy of Sciences* 101 (11): 3747–3752.
+
+Borgatti, Stephen P. 2005. "Centrality and Network Flow." *Social Networks* 27 (1): 55–71.
+
+Borgatti, Stephen P., Kathleen M. Carley, and David Krackhardt. 2006. "On the Robustness of Centrality Measures under Conditions of Imperfect Data." *Social Networks* 28 (2): 124–136.
+
+Jaccard, Paul. 1912. "The Distribution of the Flora in the Alpine Zone." *New Phytologist* 11 (2): 37–50.
+
+Kossinets, Gueorgi. 2006. "Effects of Missing Data in Social Networks." *Social Networks* 28 (3): 247–268.
+
+Luke, Douglas A. 2015. *A User's Guide to Network Analysis in R*. New York: Springer.
+
+Magnani, Matteo, Luca Rossi, and Davide Vega. 2021. "Analysis of Multiplex Social Networks with R." *Journal of Statistical Software* 98 (8): 1–30.
+
+Opsahl, Tore, Filip Agneessens, and John Skvoretz. 2010. "Node Centrality in Weighted Networks: Generalizing Degree and Shortest Paths." *Social Networks* 32 (3): 245–251.
+
+Padgett, John F., and Christopher K. Ansell. 1993. "Robust Action and the Rise of the Medici, 1400–1434." *American Journal of Sociology* 98 (6): 1259–1319.
+
+Rawlings, Craig M., Jeffrey A. Smith, James Moody, and Daniel A. McFarland. 2023. *Network Analysis: Integrating Social Network Theory, Method, and Application with R*. Cambridge: Cambridge University Press.
+```

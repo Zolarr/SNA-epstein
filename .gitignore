@@ -1,0 +1,21 @@
+# Python environment
+SNA-epstein-new.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+R/EDA_files/
+
+# Mac and tool settings
+.DS_Store
+.claude/
+
+# Data too large for GitHub (rebuild with the scripts)
+data/raw/
+data/processed/documents.csv
+
+# Old work not part of this project
+old-data/

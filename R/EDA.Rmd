@@ -1,0 +1,1266 @@
+---
+title: "Documentary Source and Covert Network Structure: An EDA of the Epstein Files"
+author: "Zola Redman Racklin"
+date: "`r format(Sys.time(), '%d %B %Y')`"
+output:
+  pdf_document:
+    toc: true
+    toc_depth: 3
+    latex_engine: xelatex
+---
+
+# EDA - Epstein SNA
+
+## Project Summary
+
+This project examines how the type of document used to reconstruct covert networks shapes the structure of the resulting network. Covert networks, such as criminal organizations or networks of influence generally built to evade public view, can rarely be observed directly. Research on these networks typically involve rebuilding them from the sparse records left behind by these networks, such as emails, bank transfers, and police reports. Each record type is produced by a different institution, for a different audience, and with a different purpose, each capturing a different side of the same overall group of people. If two types of records describe the same network differently, then any network reconstruction of covert networks depends on which records are available. This project tests this using the documents released in connection with Jeffrey Epstein.
+
+The Epstein Files are well suited for use in this analysis for a few reasons. First, the records are unusually large and varied. The document corpus includes Epstein's personal emails, and financial records, and civil and criminal court documents, sworn testimony, and law enforcement files that all relate directly to him and his inner circle. Next, these documents were produced independently from one another, so they can be strategically compared as different views of the same network. Finally, the Epstein case is a clear case of a covert network that has since become quite public, which makes it possible to investigate how much each type of record reveals on its own. In detail, this project investigates to what extent does the type of documentary source shape the reconstructed structure of a covert network?
+
+This project is an extension of my masters thesis which aims to examine this question on a larger scale. The thesis is grounded in data that is clean, factual, and descriptive. This preliminary project is part of initial steps to ensure the data fits this description. It builds the data collection and preparation process, establishes the five documentary type networks, and tests whether the methods used here, such as multiplex layer comparison, QAP, and leave-one-out analysis, can properly measure how these document-based networks might differ or converge. The findings and limitations of this project will directly shape how data is to be processed and analyzed as work on the thesis continues.
+
+This project collected and prepared data from scratch. Data was collected from EpsteinExposed, a public platform that categorizes and sorts the released Epstein documents and identifies the people named in each one. The full export was downloaded in Python using the platform's API. The export contains 880,727 documents and a list of names of the actors within each.
+
+To prepare the data for use in this project, data categories were established to limit the scope of the analysis and maximize the use of as much of the available data as possible. The following data processing took place in Python. The categories established by Epstein Exposed were used to sort the data into five categories that are used in this present study: correspondence, financial, court, testimony, and law enforcement documents. Regular expression rules were used to identify miscategorized documents (mostly consisted of emails and financial documents) that were incorrectly categorized as the other. The expressions identified forms such as "Re:", "Fwd:", and "From:", for email identification and "wire", and "transfer" for financial document identification. In total, 235,419 documents were reclassified. Most of these documents were emails that had been mistakenly labeled "other." Following this, 38,770 copies of document copies filed under different document IDs were identified by matching title, date, and set of nodes named. These documents were flagged and moved to the "excluded" category so they were only counted once in this final analysis. Finally, 109,361 documents that did not fit into the five categories used for analysis here, such as photos, flight logs, and unidentifiable documents, were moved to the "excluded" category. What remained for analysis was 732,789 documents consisting of 714,707 correspondence, 15,583 financial, 1,630 court, 465 testimony, and 404 law enforcement. Five duplicate person records, such as nicknames and spelling variants, were merged. Each of these data processing decisions has been saved in supporting Python scripts so the process is able to be checked and replicated.
+
+Each document type in this study forms its own network. Nodes are people, and a tie is representative of co-occurrence in the same document. This is a one-mode projection of a two-mode network of people and document types, which follows the logic of affiliation networks where people are tied through shared group membership (Wasserman and Faust 1994, 146). Because documents naming many people creates ties between all nodes mentioned, each tie is weighted by 1/(n-1), where n is the number of people in the document. Large documents then contribute less of a weight to a tie than small ones (Newman 2001, 016132-5). A pair named together in multiple documents has the summed weight of all ties. The raw number of shared documents between a pair is also stored within the data.
+
+The individual networks are structured as follows:
+
+Correspondence consists of 1,247 nodes and 36,528 total edges with 28,689 edges remaining after the removal of legal actors
+
+Financial consists of 772 nodes and 21,768 total edges, with 13,724 edges remaining after the removal of legal actors.
+
+Court consists of 464 nodes and 19,040 total edges, with 10,755 edges remaining after the removal of legal actors.
+
+Testimony consists of 179 nodes and 3,624 total edges, with 2,416 edges remaining after the removal of legal actors.
+
+Law enforcement consists of 135 nodes and 2,942 total edges, with 1,507 edges remaining after the removal of legal actors.
+
+Each person has a profession/social role that is attached to their node as a node attribute by the Epstein Exposed database. These consist of titles such as "business", "political", "legal" and "staff". Legal actors are removed from every network because they appear in documents by nature of their work and not through interpersonal or business relationships with other actors. Each document has type, date, and metadata attributes attached to them for potential use as robustness checks or for further research.
+
+This project has two parts. The first part appears in this document, and consists of exploratory data analysis that describes each of the five networks separately. This is done using standard measures such as size, density, degree, strength, isolates, components, diameter, average path length, clustering, and betweenness. The EDA concludes with a comparison of the five networks and a short analysis on the overlap of the actors they contain. The second part of this project focuses on structural analysis of the networks and the greater network they represent. Within this, the five networks are compared to one another directly as layers of a multiplex network (Magnani, Rossi, and Vega 2021, 1-2). It investigates whether the document types record the same people, the same ties, and the same structure. It also examines how much the greater network relies on each individual document type, and which actor and their positions rely on which source. The goal of this analysis is not to describe the "true" Epstein network, but to investigate how much of the picture is dependent on the records used to build it.
+
+## Data Description
+
+The data from this project was originally accessed and collected using Python through the Epstein Exposed API. Below is a description of the data collection and sorting process that occurred in Python for use in R.
+
+**Load packages used to interact with the data and the data itself:**
+
+```{r, message=FALSE, warning=FALSE}
+library(tidyverse)
+library(igraph)
+library(ggraph)
+library(here)
+library(gt)
+
+documents <- read_csv(here("data", "processed", "documents.csv"), show_col_types = FALSE)
+persons   <- read_csv(here("data", "processed", "persons.csv"),   show_col_types = FALSE)
+nodes     <- read_csv(here("data", "processed", "nodes.csv"),     show_col_types = FALSE)
+edges     <- read_csv(here("data", "processed", "edges.csv"),     show_col_types = FALSE)
+
+net_docs <- documents %>%
+  filter(dedup_keep, layer != "excluded")
+
+layer_order <- c("correspondence", "financial", "court", "testimony", "law_enforcement")
+```
+
+Despite the clean and organized nature of the API, the data for this analysis required further sorting. The total export from the API included over 880 thousand documents. 109 thousand of those documents did not fit into any of the five analysis categories used in this present study: correspondence, court, financial, law enforcement, and testimony. Over 200 thousand documents were resorted into their correct categories using Regex. Over 38 thousand duplicates were found stored under different document ids and removed. After this initial cleaning and sorting, 732,789 documents remain for analysis in this study.
+
+**Data sorting and cleaning pipeline:**
+
+```{r}
+pipeline <- tibble(
+  stage = c("Export total",
+            "Excluded documents",
+            "Copies removed",
+            "Used in networks"),
+  documents = c(nrow(documents),
+                sum(documents$layer == "excluded"),
+                sum(!documents$dedup_keep & documents$layer != "excluded"),
+                nrow(net_docs))) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+
+pipeline
+```
+
+Documents that were excluded from the final analysis due to categorization are outlined below. This included just over 100 thousand documents categorized under "other," general government documents, flight-logs, photos, and unidentifiable documents which are listed here under "unknown." These documents were not discarded, but separated from the data set used for analysis in this study. Once identified, they were categorized under the layer "excluded" so they could be analyzed further in R.
+
+**Excluded documents table:**
+
+```{r}
+documents %>%
+  filter(layer == "excluded") %>%
+  count(category_original, sort = TRUE) %>%
+  gt() %>%
+  cols_label(category_original = "Original category", n = "Document Count") %>%
+  fmt_number(columns = n, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+Many documents required reclassifying. This was done in Python using regex sequences that identified patterns similar to that of the email documents, such as "re. xxx," and financial documents, searching for words such as "wire," or "transfer." Most of these documents were previously labeled as "excluded," but were identified as financial or correspondence documents using the regex filters.
+
+**Reclassified documents:**
+
+```{r}
+documents %>%
+  filter(reclassified) %>%
+  count(layer_original, layer, name = "documents") %>%
+  rename(`Original layer`= layer_original,
+         `New layer`= layer,
+         Documents = documents) %>%
+gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+Many copies were identified in the original data. These were documents that had content identical to another document, but were filed under a different document ID number. These documents were removed from the categories of this analysis and re-categorized as "excluded."
+
+**Duplicate documents:**
+
+```{r}
+documents %>%
+  filter(layer != "excluded") %>%
+  group_by(layer) %>%
+  summarise(copies = sum(!dedup_keep),
+            pct_copies = round(100 * mean(!dedup_keep), 1)) %>%
+rename(`Layer` = layer,
+       `Copies Found` = copies,
+       `% Copies` = pct_copies) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+Final documents used in this analysis are organized below. Each document type is accompanied by metrics such as median node count per document of that type, most nodes in one document of that type, percent of documents of that type naming only one node, and the percent of the nodes of that document type that identified using meta data as opposed to OCR (nodes established through metadata are more reliable, whereas OCR can misidentify or miss names).
+
+**Final data and final data stats:**
+
+```{r}
+net_docs %>%
+  group_by(layer) %>%
+  summarise(
+    `Median node / document`   = median(n_people),
+    `Most nodes in one document`  = max(n_people),
+    `% naming only one node`          = round(100 * mean(n_people == 1), 1),
+    `% with node in title/summary` = round(100 * mean(has_meta), 1)
+  ) %>%
+  rename(`Document type` = layer)%>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+The node and edge counts for the final document types used in this analysis are listed below. These nodes are all unique within each document type, but the total number of unique nodes present within all document types can be found in the final row of the table.
+
+**Node and Edge data for each document type:**
+
+```{r}
+simple_layer_table <- nodes %>% count(layer, name = "nodes") %>%
+  left_join(edges %>% count(layer, name = "edges"), by = "layer")
+
+simple_layer_table <- simple_layer_table %>%
+  bind_rows(tibble(layer = "Total Nodes",
+                   nodes = n_distinct(nodes$person_id),
+                   edges = sum(simple_layer_table$edges))) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+
+simple_layer_table
+```
+
+Some of the documents in this study are also labeled by year. Below is each document type with temporal metrics for that data type.
+
+**Temporal Data:**
+
+```{r}
+net_docs %>%
+  group_by(layer) %>%
+  summarise(
+    `% dated`     = round(100 * mean(dated), 1),
+    `Earliest year` = min(year, na.rm = TRUE),
+    `Median year`   = median(year, na.rm = TRUE),
+    `Latest year`   = max(year, na.rm = TRUE)
+  ) %>%
+  rename(`Document type` = layer) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+### Node-specific Metrics
+
+Data on node retention across document types is depicted below. 549 unique nodes appear in just one document type, while 86 unique nodes appear in all five document types.
+
+```{r}
+nodes %>%
+  count(person_id, name = "n_document_types") %>%
+  count(n_document_types, name = "People") %>%
+  rename(`Number of document types` = n_document_types) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+Each node within the final data set is labeled with a social position or profession attribute. The distribution of these positions are outlined below per document type so the composition of each document type may be compared.
+
+**Social Role and Professions:**
+
+```{r}
+nodes %>%
+  mutate(layer = recode(layer,
+                        correspondence  = "Correspondence",
+                        financial       = "Financial",
+                        court           = "Court",
+                        testimony       = "Testimony",
+                        law_enforcement = "Law enforcement")) %>%
+  count(layer, person_category) %>%
+  pivot_wider(names_from = layer, values_from = n, values_fill = 0) %>%
+  left_join(nodes %>%
+              distinct(person_id, person_category) %>%
+              count(person_category, name = "Total"),
+            by = "person_category") %>%
+  rename(`Social role/profession` = person_category) %>%
+  gt() %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+Nodes that work in the "legal" profession conflate ties between real network members and professionals doing their job. This is especially apparent in the court network, where many ties are formed between the subjects of investigation and their legal representation. The presence of legal actors is outlined below for each document type. These actors are to be removed from future network-level measures.
+
+**Legal actors in networks:**
+
+```{r}
+legal_ids <- persons$person_id[persons$legal_actor]
+
+nodes %>%
+  group_by(layer) %>%
+  summarise(legal_actors = sum(legal_actor),
+            pct_people   = round(100 * mean(legal_actor), 1)) %>%
+  left_join(
+    edges %>%
+      group_by(layer) %>%
+      summarise(pct_ties = round(100 * mean(from %in% legal_ids | to %in% legal_ids), 1)),
+    by = "layer") %>%
+  mutate(layer = recode(layer,
+                        correspondence  = "Correspondence",
+                        financial       = "Financial",
+                        court           = "Court",
+                        testimony       = "Testimony",
+                        law_enforcement = "Law enforcement")) %>%
+  gt() %>%
+  cols_label(layer        = "Document type",
+             legal_actors = "Legal actors",
+             pct_people   = "% of people",
+             pct_ties     = "% of ties involving a legal actor") %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+There are a few nodes in each network that have many more ties than others. The top 10 actors by document count provide a good sense of the powerful actors in each network and how these nodes might vary from document type to document type.
+
+**Top 10 actors by document counts for each document type:**
+
+```{r}
+nodes %>%
+  filter(layer == "correspondence") %>%
+  slice_max(n_docs, n = 10, with_ties = FALSE) %>%
+  select(person_name, n_docs) %>%
+  gt() %>%
+  tab_header(title = "Correspondence") %>%
+  cols_label(person_name = "Person", n_docs = "Documents") %>%
+  fmt_number(columns = n_docs, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+nodes %>%
+  filter(layer == "financial") %>%
+  slice_max(n_docs, n = 10, with_ties = FALSE) %>%
+  select(person_name, n_docs) %>%
+  gt() %>%
+  tab_header(title = "Financial") %>%
+  cols_label(person_name = "Person", n_docs = "Documents") %>%
+  fmt_number(columns = n_docs, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+nodes %>%
+  filter(layer == "court") %>%
+  slice_max(n_docs, n = 10, with_ties = FALSE) %>%
+  select(person_name, n_docs) %>%
+  gt() %>%
+  tab_header(title = "Court") %>%
+  cols_label(person_name = "Person", n_docs = "Documents") %>%
+  fmt_number(columns = n_docs, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+nodes %>%
+  filter(layer == "testimony") %>%
+  slice_max(n_docs, n = 10, with_ties = FALSE) %>%
+  select(person_name, n_docs) %>%
+  gt() %>%
+  tab_header(title = "Testimony") %>%
+  cols_label(person_name = "Person", n_docs = "Documents") %>%
+  fmt_number(columns = n_docs, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+nodes %>%
+  filter(layer == "law_enforcement") %>%
+  slice_max(n_docs, n = 10, with_ties = FALSE) %>%
+  select(person_name, n_docs) %>%
+  gt() %>%
+  tab_header(title = "Law Enforcement") %>%
+  cols_label(person_name = "Person", n_docs = "Documents") %>%
+  fmt_number(columns = n_docs, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+### Edge-specific Metrics
+
+Edge counts for each document type is listed below, along with some descriptive statistics such as the percent of pairs that are only named together once, the percent of pairs that are named together more than ten times, the most frequent pair within each network, and the number of documents those two nodes share. These measures provide a general description of the density of the networks, as well as the retention of tie pairs between documents within each network.
+
+**Edge counts and summary statistics:**
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+strongest <- edges %>%
+  group_by(layer) %>%
+  slice_max(weight_count, n = 1, with_ties = FALSE) %>%
+  ungroup() %>%
+  transmute(layer,
+            strongest_pair = paste(id_to_name[from], "and", id_to_name[to]),
+            strongest_docs = weight_count)
+
+edges %>%
+  group_by(layer) %>%
+  summarise(ties          = n(),
+            pct_once      = round(100 * mean(weight_count == 1), 1),
+            pct_10_plus   = round(100 * mean(weight_count >= 10), 1)) %>%
+  left_join(strongest, by = "layer") %>%
+  mutate(layer = recode(layer,
+                        correspondence  = "Correspondence",
+                        financial       = "Financial",
+                        court           = "Court",
+                        testimony       = "Testimony",
+                        law_enforcement = "Law enforcement")) %>%
+  gt() %>%
+  cols_label(layer          = "Document type",
+             ties           = "Ties",
+             pct_once       = "% of pairs named together once",
+             pct_10_plus    = "% of pairs named together 10+ times",
+             strongest_pair = "Most frequent pair",
+             strongest_docs = "Documents they share") %>%
+  fmt_number(columns = c(ties, strongest_docs), decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+The table below shows how edge counts change with the removal of the legal actor nodes, and with the removal of hubs such as Epstein and Maxwell. The far right column also shows what edges would be left if the analysis were run with just nodes collected through meta data. All of these cases can act as potential robustness checks to see if the future findings still hold under different conditions.
+
+**Robustness check edge data:**
+
+```{r}
+legal_ids <- persons$person_id[persons$legal_actor]
+hub_ids   <- persons$person_id[persons$hub]
+
+edges %>%
+  group_by(layer) %>%
+  summarise(all_ties  = n(),
+            no_legal  = round(100 * mean(!(from %in% legal_ids | to %in% legal_ids)), 1),
+            no_hubs   = round(100 * mean(!(from %in% hub_ids | to %in% hub_ids)), 1),
+            meta_only = round(100 * mean(weight_count_meta > 0), 1)) %>%
+  mutate(layer = recode(layer,
+                        correspondence  = "Correspondence",
+                        financial       = "Financial",
+                        court           = "Court",
+                        testimony       = "Testimony",
+                        law_enforcement = "Law enforcement")) %>%
+  gt() %>%
+  cols_label(layer     = "Document type",
+             all_ties  = "All ties",
+             no_legal  = "% kept without legal actors",
+             no_hubs   = "% kept without Epstein and Maxwell",
+             meta_only = "% kept with title/summary names only") %>%
+  fmt_number(columns = all_ties, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+The tables below depicts the top ten node pairs with the highest combined weights for each document type. For example, Lesley Groff and Jeffrey Epstein appear in 49,006 documents together, with a total weight of all of these edges of 35,784.9. Edge weight is defined as 1/(n-1), so the fewer people in the document, the larger the weight of the tie.
+
+**Top ten strongest ties per document type:**
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+edges %>%
+  filter(layer == "correspondence") %>%
+  slice_max(weight_size, n = 10, with_ties = FALSE) %>%
+  mutate(from = id_to_name[from], to = id_to_name[to],
+         weight_size = round(weight_size, 1)) %>%
+  select(from, to, weight_count, weight_size) %>%
+  gt() %>%
+  tab_header(title = "Correspondence") %>%
+  cols_label(from = "Person", to = "Person",
+             weight_count = "Shared documents", weight_size = "Weight") %>%
+  fmt_number(columns = weight_count, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+edges %>%
+  filter(layer == "financial") %>%
+  slice_max(weight_size, n = 10, with_ties = FALSE) %>%
+  mutate(from = id_to_name[from], to = id_to_name[to],
+         weight_size = round(weight_size, 1)) %>%
+  select(from, to, weight_count, weight_size) %>%
+  gt() %>%
+  tab_header(title = "Financial") %>%
+  cols_label(from = "Person", to = "Person",
+             weight_count = "Shared documents", weight_size = "Weight") %>%
+  fmt_number(columns = weight_count, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+edges %>%
+  filter(layer == "court") %>%
+  slice_max(weight_size, n = 10, with_ties = FALSE) %>%
+  mutate(from = id_to_name[from], to = id_to_name[to],
+         weight_size = round(weight_size, 1)) %>%
+  select(from, to, weight_count, weight_size) %>%
+  gt() %>%
+  tab_header(title = "Court") %>%
+  cols_label(from = "Person", to = "Person",
+             weight_count = "Shared documents", weight_size = "Weight") %>%
+  fmt_number(columns = weight_count, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+edges %>%
+  filter(layer == "testimony") %>%
+  slice_max(weight_size, n = 10, with_ties = FALSE) %>%
+  mutate(from = id_to_name[from], to = id_to_name[to],
+         weight_size = round(weight_size, 1)) %>%
+  select(from, to, weight_count, weight_size) %>%
+  gt() %>%
+  tab_header(title = "Testimony") %>%
+  cols_label(from = "Person", to = "Person",
+             weight_count = "Shared documents", weight_size = "Weight") %>%
+  fmt_number(columns = weight_count, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+```{r}
+id_to_name <- setNames(persons$person_name, persons$person_id)
+
+edges %>%
+  filter(layer == "law_enforcement") %>%
+  slice_max(weight_size, n = 10, with_ties = FALSE) %>%
+  mutate(from = id_to_name[from], to = id_to_name[to],
+         weight_size = round(weight_size, 1)) %>%
+  select(from, to, weight_count, weight_size) %>%
+  gt() %>%
+  tab_header(title = "Law Enforcement") %>%
+  cols_label(from = "Person", to = "Person",
+             weight_count = "Shared documents", weight_size = "Weight") %>%
+  fmt_number(columns = weight_count, decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+## Descriptive Network Measures 
+
+The correspondence network is examined in great detail with the theory behind measurements. The remaining 4 networks will be compared using tables, with required visualizations depicted as well.
+
+**Correspondence Network:**
+
+The correspondence network is a one-mode projection of a greater two-mode network of people and documents. Two people are tied when they are named in the same document. This is similar to the way that ties are established between individuals in an affiliation network through shared group membership (Wasserman and Faust 1994, 146; Rawlings et al. 2023, ch.3). Legal actors are removed before a network is built, so the measures below are descriptive of the network without their profession-established ties.
+
+The correspondence network is built and analyzed below.
+
+```{r}
+L <- "correspondence"
+
+v <- nodes %>% filter(layer == L, !legal_actor)
+e <- edges %>%
+  filter(layer == L,
+         from %in% v$person_id,
+         to %in% v$person_id) %>%
+  select(from, to, weight = weight_size)
+
+correspondence <- graph_from_data_frame(e, directed = FALSE,
+                                        vertices = v %>% select(person_id, person_name, hub))
+V(correspondence)$name <- V(correspondence)$person_name
+```
+
+**Nodes and Edges:**
+
+```{r}
+vcount(correspondence)
+ecount(correspondence)
+```
+
+A network consists of a set of nodes, which represent unique actors in this data set, and lines drawn between them, or edges, which represent the ties between pairs of actors (Wasserman and Faust 1994, 94-95). Within the correspondence network, and for all other networks, each node is an individual named in at least one of the document types at hand, and an edge connects any two individuals who are named in the same document. Because a single document naming n people creates ties between all of them, ties are weighted by 1/(n-1) so a large document contributes less to each tie than a document that mentions few people, insinuating a stronger tie (Newman 2001, 016132-5).
+
+In the correspondence network there are 1247 nodes and 28,689 edges that connect them.
+
+**Self loops and Duplicate Edges:**
+
+```{r}
+sum(which_loop(correspondence))
+sum(which_multiple(correspondence))
+```
+
+Self loops, loops in which an actor is tied to themselves, is not typically included in simple network graphs (Wasserman and Faust 1994, 95). In previous work done in Python, the original CSV contained duplicate edges between the same individuals, which had to be condensed into one edge with a summed weight. In the present data, all shared documents between a pair are combined into a single weighted edge, and actors are never connected with themselves. This holds for all networks in the present study. Checking for self ties and duplicate edges ensures that the network was constructed correctly before the calculation of further measures.
+
+In the correspondence network there are zero self loops and zero duplicate edges.
+
+**Density:**
+
+```{r}
+edge_density(correspondence)
+```
+
+The density of a network is calculated by taking the sum of the present edges of a network and dividing it by the maximum possible edges within that network. For an undirected network such as this one, the maximum number of possible edges is g(g-1)/2, where g is the number of nodes (Wasserman and Faust 1994, 101). The range of possible density exists on a scale between 0 and 1 (Rawlings et al. 2023, ch.3). The density measure provides important information regarding how interconnected the network is. The closer to 1 the density of a network is, the more interconnected (Luke 2015, 14), which can aid in the flow of information between nodes, and give us insight into the social cohesion of a network. It is, however, important to note that density decreases as networks grow larger, even when the average number of ties per actor remains constant (Luke 2015, 19). This is an important consideration as the five document types in this study vary greatly in size, so density cannot be compared directly across them.
+
+The density of the correspondence network is 0.037. This means that only about 4% of possible ties occur in this network. This low value reflects the large size of the network (Luke 2015, 19).
+
+**Average Degree and Tie Strength:**
+
+```{r}
+mean(degree(correspondence))
+mean(strength(correspondence, weights = E(correspondence)$weight))
+```
+
+Each node in the network has a degree, which represents the number of ties the actor has with others (Rawlings et al. 2023, ch. 3). In an undirected network, the value is represented by just one number, known as the degree (Rawlings et al. 2023, ch. 3). The degree of a node is representative of the number of other nodes it is connected to, as defined by the edge. A node with a high degree is shown to be better connected within a network than a node with a lower degree. As Wasserman and Faust note, "the degree of a node is a measure of the 'activity' of the actor it represents" (1994, 100). The mean degree of all nodes, calculated above, summarizes how many other actors an average actor is connected to (Wasserman and Faust 1994, 100). Unlike density, which is skewed by network size, average degree can be compared more fairly across networks of different sizes.
+
+Because the ties in this network are weighted, degree alone does not capture the strength of an actor's edges. Strength sums the weights of all of a node's ties (Barrat et al. 2004, 3747). With ties weighted as 1/(n − 1), a node's strength better reflects the number of documents it shares with others, with large documents counting for less. Two individuals can have the same degree but very different strengths, depending on whether their ties come from a few large documents or many more intimate documents.
+
+Within the correspondence network, the mean degree is 46, meaning an average actor in the network is connected to 46 other actors. The average strength of a node in the network is 539.27.
+
+**Isolates:**
+
+```{r}
+sum(degree(correspondence) == 0)
+```
+
+A node with a degree of zero is called an isolate (Wasserman and Faust 1994, 100). In these networks, an isolate is an individual who appears only in documents where they are the only actor named, meaning they are present in the documentary record but have no ties to others in it. Isolates are often lost when a network is constructed from an edge list, because edge lists only record ties with others (Rawlings et al. 2023, ch. 3). They are kept purposefully in this analysis because removing them would overstate how connected the documentary record is.
+
+In the correspondence network, there are 39 individuals with a degree of zero who are not connected to any other actors.
+
+**Top 10 Actors by Degree:**
+
+```{r}
+sort(degree(correspondence), decreasing = TRUE)[1:10]
+```
+
+Degree centrality is a common measurement of centrality, based on the notion that a node with more direct ties is more prominent than nodes with fewer or no ties (Luke 2015, 93). Ranking individuals by degree (here, they are depicted as a top 10) identifies the actors most connected to others within each document type. It is important to note that in co-occurrence data, a high degree can reflect an administrative role (such as staff who appear in routine correspondence) as much as social prominence (direct meaningful communication between two individuals).
+
+In the correspondence network, Jeffrey Epstein has the highest degree centrality in the network, followed by Lesley Groff, his assistant, and Ghislaine Maxwell.
+
+**Degree Distribution:**
+
+```{r}
+h <- hist(degree(correspondence), breaks = 50, plot = FALSE)
+
+plot(h, col = "darkred",
+     main = "Correspondence: Degree Distribution", xlab = "Degree", ylab = "Number of nodes")
+
+tail <- h$counts > 0 & h$counts <= 2
+text(h$mids[tail], h$counts[tail], labels = h$counts[tail],
+     pos = 3, cex = 0.7, col = "gray20")
+
+```
+
+-Degree distribution is the frequency distribution of all of the degree values for each node within a given network, depicting how the "activity" of actors varies across the network (Wasserman and Faust 1994, 100–101). The degree distribution can provide a preliminary grasp on the structure of the network. A random network would show a normal distribution that follows a bell-shaped curve, with most nodes having close to the average number of ties, whereas a scale-free network shows a distribution in which most nodes have only a few connections and a small number of hubs have a very large number of connections (Barabási and Bonabeau 2003, 63).
+
+In terms of degree distribution, the correspondence network is consistent with the structure of a scale-free network where many actors have a small degree and a few actors have very large degrees.
+
+**Correspondence Network Components:**
+
+```{r}
+comp <- components(correspondence)
+comp$no
+max(comp$csize) / vcount(correspondence)
+correspondence_lcc <- induced_subgraph(correspondence, comp$membership == which.max(comp$csize))
+```
+
+A fully connected network is one where there is a path between any set of two nodes. When a network is not connected, it is split into components. These are subsets of nodes that are connected to one another but are otherwise disconnected from the rest of the actors (Luke 2015, 15). The number of components and the number of nodes within the largest component show if a network forms one connected structure or is composed of several separate structures. This is especially important for path-based measures, since they rely on the connection of nodes between one another.
+
+There are 44 components in the correspondence network, but nonetheless it is highly connected. 96% of people are connected in a single component, and the remaining 43 components are mostly isolated individuals who appear in documents that name only them.
+
+**Diameter:**
+
+```{r}
+diameter(correspondence_lcc, weights = NA)
+```
+
+The diameter of a network is the length of the longest geodesic, or shortest path, between any pair of nodes in the network (Wasserman and Faust 1994, 112). This measure finds how far apart the two most distant nodes in the network are. The diameter depicts how many steps it takes to get from one side of the network to the other, and provides an upper bound for the length of connections between any two in the network. Because the diameter of a disconnected network cannot be defined (Wasserman and Faust 1994, 112), it is calculated using just the largest component, a typical approach for networks with more than one component (Luke 2015, 16). Diameter is computed using un-weighted ties so they can be read as degrees of separation between nodes and compared across document types.
+
+The largest shortest path between any two actors in the correspondence network is 4.
+
+**Average Path Length:**
+
+```{r}
+mean_distance(correspondence_lcc, weights = NA)
+```
+
+The average path length is the mean of the shortest paths between two nodes across all pairs of nodes (Wasserman and Faust 1994, 110). The average path length gives us insight into how efficiently information or resources could move through the network, assuming information takes the shortest routes between nodes (Wasserman and Faust 1994, 110). Together with the clustering coefficient (calculated below), it is one of the two measurements used to identify a small-world network, which combines short path lengths with high clustering (Watts and Strogatz 1998, 440–441). As with diameter, it is calculated using unweighted edges on the largest component. Importantly, Uzzi and Spiro (2005, 453) note that path length tends to be understated in networks that are constructed from shared membership, such as this network, because of the fully linked groups these networks entail.
+
+The average path length in the correspondence network is 2.
+
+**Clustering Coefficient:**
+
+```{r}
+mean(transitivity(correspondence, type = "barrat", weights = E(correspondence)$weight), na.rm = TRUE)
+```
+
+The clustering coefficient, known also as transitivity, measures the tendency of nodes in a network to form closed triangles, where two individuals who share a common tie are also tied to each other (Luke 2015, 16). The average clustering coefficient tells us how densely connected the nodes in a network are, and can be used as an important metric when comparing to random networks, as random networks tend to have low clustering (Luke 2015, 16). In networks formed through shared membership, such as documentary co-occurrence, every member of the same document is connected to every other member, and as a result, the clustering coefficient "significantly overstates the network's true level of clustering" (Uzzi and Spiro 2005, 453). To account for this issue, a weighted clustering coefficient is used, which gives greater weight to triangles formed by stronger ties (Barrat et al. 2004, 3750). In this network, triangles formed through multiple shared documents are weighted higher than those formed through a single large document.
+
+The resulting clustering coefficient above is the average weighted clustering coefficient across all nodes. In the correspondence network, about 82% of the pairs of a persons contacts are also tied to each other. To understand how high this may be, it is compared to the density of a network. In a random network the density and the clustering coefficient would be about equal (Watts and Strogatz 1998, 440). Within this network, the clustering coefficient is about 20x that of the density, so it can be said that the network is very highly clustered. Part of this reflects the fully linked groups created by co-occurrence (Uzzi and Spiro 2005, 453), but because the measure weights triangles by tie strength, it also suggests that people's repeated ties tend to overlap.
+
+**Betweenness Centrality:**
+
+```{r}
+correspondence_btw_norm <- betweenness(correspondence,
+                                       weights = 1 / E(correspondence)$weight,
+                                       normalized = TRUE)
+round(sort(correspondence_btw_norm, decreasing = TRUE)[1:10], 3)
+```
+
+Betweenness centrality measures how often a node lies on the shortest paths between other pairs of nodes in the network. Interactions between two actors who are not directly connected may depend on the actors who are on the paths between them, meaning these actors who lie between others may have some control over the flow of information or resources (Luke 2015, 94). Betweenness can be understood as the amount of control over the flow through a network that a given node has, and therefore the extent to which that node could control or shut down the movement of information (Borgatti 2005, 60). This makes betweenness very relevant for identifying brokers who connect otherwise separate parts of a network. The betweenness measure uses weights converted to distances (1/weight) so that the shortest paths follow stronger ties (Newman 2001).
+
+Betweenness in the correspondence network is concentrated almost entirely around Epstein, who lies on 91% of the shortest paths between other individuals.
+
+**Network Visualization:**
+
+```{r, fig.width=9, fig.height=7}
+g     <- correspondence
+title <- "Correspondence Network"
+
+comp  <- components(g)
+g     <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+g_top <- induced_subgraph(g, order(degree(g), decreasing = TRUE)[1:min(150, vcount(g))])
+
+V(g_top)$degree   <- degree(g_top)
+V(g_top)$strength <- strength(g_top, weights = E(g_top)$weight)
+V(g_top)$label    <- ifelse(rank(-V(g_top)$degree, ties.method = "first") <= 15,
+                            V(g_top)$name, NA)
+cutoff <- quantile(E(g_top)$weight, 0.9)
+
+set.seed(43)
+ggraph(g_top, layout = "stress") +
+  geom_edge_arc(aes(width = weight, alpha = weight, filter = weight >= cutoff),
+                strength = 0.15, color = "gray50", show.legend = FALSE) +
+  geom_node_point(aes(fill = strength, size = degree),
+                  shape = 21, color = "white", stroke = 0.4) +
+  geom_node_label(aes(label = label), size = 2.4, family = "serif",
+                  repel = TRUE, linewidth = 0, fill = alpha("white", 0.75),
+                  label.padding = unit(0.1, "lines"), max.overlaps = Inf, box.padding = 0.5, force = 2) +
+  scale_edge_width(range = c(0.3, 1.4), trans = "log10") +
+  scale_edge_alpha(range = c(0.25, 0.7), trans = "log10") +
+  scale_fill_viridis_c(option = "rocket", direction = -1, begin = 0.2, end = 0.9,
+                       trans = "log10", labels = scales::comma, name = "Strength") +
+  scale_size(range = c(1.5, 10), name = "Degree") +
+  labs(title = title,
+       subtitle = paste0("Top ", vcount(g_top), " people by degree; size = degree; color = strength (log scale); strongest 10% of ties shown"),
+       caption = "Ties reflect co-appearance in the same document.") +
+  guides(size = guide_legend(override.aes = list(fill = "#5c1e51"))) +
+  theme_graph(base_family = "serif") +
+  theme(legend.position = "right",
+        plot.title = element_text(size = 16, face = "bold"),
+        plot.subtitle = element_text(size = 9, color = "gray30"),
+        plot.caption = element_text(size = 8, color = "gray40"))
+```
+
+The network visualization above (as well as the four visualizations below) shows only the largest connected component for each network, limited to the 150 individuals with the highest degree within the network. As with the previous calculations, legal actors have been removed and are not present in the visualization. Node size is representative of degree, the larger the degree the larger the node, and the color is representative of cumulative tie strength on a logarithmic scale, so darker nodes have stronger, more repeated ties. Only the strongest 10% of ties within each network are shown, with thicker and darker lines indicating greater weight, and only the 15 individuals with the highest degree are labeled. Because tie strength differs widely across document types, the strongest 10% is determined separately for each network, so the drawings show each network's own strongest ties rather than a shared threshold between all of the networks. All networks use the same stress layout, scales, and styling so they can be compared visually.
+
+The correspondence network shows a dense core around Jeffrey Epstein, surrounded by his staff and advisors, including Lesley Groff, Richard Kahn, and Ghislaine Maxwell, who are tied through many small repeated exchanges, identified through their higher weights. A periphery of individuals with few strong ties spread out around the core, connected most to the network mainly through Epstein. This matches the network's high centralization, with 90.7% of shortest paths passing through Epstein.
+
+### **Financial Document Network**
+
+Top 10 actors by degree, the degree distribution, and top 10 betweenness centrality are depicted below for the financial document network. All other metrics can be found in the final table.
+
+```{r}
+L <- "financial"
+
+v <- nodes %>% filter(layer == L, !legal_actor)
+e <- edges %>%
+  filter(layer == L, from %in% v$person_id, to %in% v$person_id) %>%
+  select(from, to, weight = weight_size)
+
+financial <- graph_from_data_frame(e, directed = FALSE,
+                                   vertices = v %>% select(person_id, person_name, hub))
+V(financial)$name <- V(financial)$person_name
+```
+
+**Top 10 Actors By Degree:**
+
+```{r}
+sort(degree(financial), decreasing = TRUE)[1:10]
+```
+
+**Degree Distribution:**
+
+```{r}
+h <- hist(degree(financial), breaks = 50, plot = FALSE)
+
+plot(h, col = "darkred",
+     main = "Financial: Degree Distribution", xlab = "Degree", ylab = "Number of nodes")
+
+tail <- h$counts > 0 & h$counts <= 2
+text(h$mids[tail], h$counts[tail], labels = h$counts[tail],
+     pos = 3, cex = 0.7, col = "gray20")
+```
+
+**Top Ten Actors by Betweenness Centrality**
+
+```{r}
+financial_btw <- betweenness(financial, weights = 1 / E(financial)$weight, normalized = TRUE)
+round(sort(financial_btw, decreasing = TRUE)[1:10], 3)
+```
+
+**Financial Network Visualization:\**
+
+```{r, fig.width=9, fig.height=7}
+g     <- financial
+title <- "Financial Network"
+
+comp  <- components(g)
+g     <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+g_top <- induced_subgraph(g, order(degree(g), decreasing = TRUE)[1:min(150, vcount(g))])
+
+V(g_top)$degree   <- degree(g_top)
+V(g_top)$strength <- strength(g_top, weights = E(g_top)$weight)
+V(g_top)$label    <- ifelse(rank(-V(g_top)$degree, ties.method = "first") <= 15,
+                            V(g_top)$name, NA)
+cutoff <- quantile(E(g_top)$weight, 0.9)
+
+set.seed(43)
+ggraph(g_top, layout = "stress") +
+  geom_edge_arc(aes(width = weight, alpha = weight, filter = weight >= cutoff),
+                strength = 0.15, color = "gray50", show.legend = FALSE) +
+  geom_node_point(aes(fill = strength, size = degree),
+                  shape = 21, color = "white", stroke = 0.4) +
+  geom_node_label(aes(label = label), size = 2.4, family = "serif",
+                  repel = TRUE, linewidth = 0, fill = alpha("white", 0.75),
+                  label.padding = unit(0.1, "lines"), max.overlaps = Inf, box.padding = 0.5, force = 2) +
+  scale_edge_width(range = c(0.3, 1.4), trans = "log10") +
+  scale_edge_alpha(range = c(0.25, 0.7), trans = "log10") +
+  scale_fill_viridis_c(option = "rocket", direction = -1, begin = 0.2, end = 0.9,
+                       trans = "log10", labels = scales::comma, name = "Strength") +
+  scale_size(range = c(1.5, 10), name = "Degree") +
+  labs(title = title,
+       subtitle = paste0("Top ", vcount(g_top), " people by degree; size = degree; color = strength (log scale); strongest 10% of ties shown"),
+       caption = "Ties reflect co-appearance in the same document.") +
+  guides(size = guide_legend(override.aes = list(fill = "#5c1e51"))) +
+  theme_graph(base_family = "serif") +
+  theme(legend.position = "right",
+        plot.title = element_text(size = 16, face = "bold"),
+        plot.subtitle = element_text(size = 9, color = "gray30"),
+        plot.caption = element_text(size = 8, color = "gray40"))
+```
+
+The financial network is centered on Epstein and the individuals who managed his accounts and transactions. As in correspondence, connections are highly centralized, with 82.0% of shortest paths passing through Epstein, but ties are far weaker on average (mean strength of 21.7), reflecting records such as statements and invoices that each name just a few people.
+
+### **Court Document Network:**
+
+Top 10 actors by degree, the degree distribution, and top 10 betweenness centrality are depicted below for the court document network. All other metrics can be found in the final table.
+
+```{r}
+L <- "court"
+
+v <- nodes %>% filter(layer == L, !legal_actor)
+e <- edges %>%
+  filter(layer == L, from %in% v$person_id, to %in% v$person_id) %>%
+  select(from, to, weight = weight_size)
+
+court <- graph_from_data_frame(e, directed = FALSE,
+                               vertices = v %>% select(person_id, person_name, hub))
+V(court)$name <- V(court)$person_name
+```
+
+**Top 10 Actors By Degree for the Court Network:**
+
+```{r}
+sort(degree(court), decreasing = TRUE)[1:10]
+```
+
+**Degree Distribution for the Court Network:**
+
+```{r}
+h <- hist(degree(court), breaks = 50, plot = FALSE)
+
+plot(h, col = "darkred",
+     main = "Court: Degree Distribution", xlab = "Degree", ylab = "Number of nodes")
+
+tail <- h$counts > 0 & h$counts <= 2
+text(h$mids[tail], h$counts[tail], labels = h$counts[tail],
+     pos = 3, cex = 0.7, col = "gray20")
+```
+
+**Top Ten Actors by Betweenness Centrality for the Court Network:**
+
+```{r}
+court_btw <- betweenness(court, weights = 1 / E(court)$weight, normalized = TRUE)
+round(sort(court_btw, decreasing = TRUE)[1:10], 3)
+```
+
+**Court Network Visualization:**
+
+```{r, fig.width=9, fig.height=7}
+g     <- court
+title <- "Court Network"
+
+comp  <- components(g)
+g     <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+g_top <- induced_subgraph(g, order(degree(g), decreasing = TRUE)[1:min(150, vcount(g))])
+
+V(g_top)$degree   <- degree(g_top)
+V(g_top)$strength <- strength(g_top, weights = E(g_top)$weight)
+V(g_top)$label    <- ifelse(rank(-V(g_top)$degree, ties.method = "first") <= 15,
+                            V(g_top)$name, NA)
+cutoff <- quantile(E(g_top)$weight, 0.9)
+
+set.seed(43)
+ggraph(g_top, layout = "stress") +
+  geom_edge_arc(aes(width = weight, alpha = weight, filter = weight >= cutoff),
+                strength = 0.15, color = "gray50", show.legend = FALSE) +
+  geom_node_point(aes(fill = strength, size = degree),
+                  shape = 21, color = "white", stroke = 0.4) +
+  geom_node_label(aes(label = label), size = 2.4, family = "serif",
+                  repel = TRUE, linewidth = 0, fill = alpha("white", 0.75),
+                  label.padding = unit(0.1, "lines"), max.overlaps = Inf, box.padding = 0.5, force = 2) +
+  scale_edge_width(range = c(0.3, 1.4), trans = "log10") +
+  scale_edge_alpha(range = c(0.25, 0.7), trans = "log10") +
+  scale_fill_viridis_c(option = "rocket", direction = -1, begin = 0.2, end = 0.9,
+                       trans = "log10", labels = scales::comma, name = "Strength") +
+  scale_size(range = c(1.5, 10), name = "Degree") +
+  labs(title = title,
+       subtitle = paste0("Top ", vcount(g_top), " people by degree; size = degree; color = strength (log scale); strongest 10% of ties shown"),
+       caption = "Ties reflect co-appearance in the same document.") +
+  guides(size = guide_legend(override.aes = list(fill = "#5c1e51"))) +
+  theme_graph(base_family = "serif") +
+  theme(legend.position = "right",
+        plot.title = element_text(size = 16, face = "bold"),
+        plot.subtitle = element_text(size = 9, color = "gray30"),
+        plot.caption = element_text(size = 8, color = "gray40"))
+```
+
+The court network has a dense core of public figures named together in filings, including Bill Clinton, Donald Trump, Prince Andrew, Ghislaine Maxwell, and Sarah Kellen. Unlike correspondence, centrality is shared across several individuals rather than concentrated in Epstein alone (here, Epstein only accounts for 56.9% of shortest paths). A ring of lightly colored individuals at the edge appears with few visible ties, as they are connected mostly through weak ties from single appearances in large filings, which fall below the strongest 10% shown.
+
+### **Testimony Document Network**
+
+Top 10 actors by degree, the degree distribution, and top 10 betweenness centrality are depicted below for the testimony document network. All other metrics can be found in the final table.
+
+```{r}
+L <- "testimony"
+
+v <- nodes %>% filter(layer == L, !legal_actor)
+e <- edges %>%
+  filter(layer == L, from %in% v$person_id, to %in% v$person_id) %>%
+  select(from, to, weight = weight_size)
+
+testimony <- graph_from_data_frame(e, directed = FALSE,
+                                   vertices = v %>% select(person_id, person_name, hub))
+V(testimony)$name <- V(testimony)$person_name
+```
+
+**Top 10 Actors By Degree for the Testimony Network:**
+
+```{r}
+sort(degree(testimony), decreasing = TRUE)[1:10]
+```
+
+**Degree Distribution for the Testimony Network:**
+
+```{r}
+h <- hist(degree(testimony), breaks = 50, plot = FALSE)
+
+plot(h, col = "darkred",
+     main = "Testimony: Degree Distribution", xlab = "Degree", ylab = "Number of nodes")
+
+tail <- h$counts > 0 & h$counts <= 2
+text(h$mids[tail], h$counts[tail], labels = h$counts[tail],
+     pos = 3, cex = 0.7, col = "gray20")
+```
+
+**Betweenness Centrality for the Testimony Network:**
+
+```{r}
+testimony_btw <- betweenness(testimony, weights = 1 / E(testimony)$weight, normalized = TRUE)
+round(sort(testimony_btw, decreasing = TRUE)[1:10], 3)
+```
+
+**Testimony Network Visualization:**
+
+```{r, fig.width=9, fig.height=7}
+g     <- testimony
+title <- "Testimony Network"
+
+comp  <- components(g)
+g     <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+g_top <- induced_subgraph(g, order(degree(g), decreasing = TRUE)[1:min(150, vcount(g))])
+
+V(g_top)$degree   <- degree(g_top)
+V(g_top)$strength <- strength(g_top, weights = E(g_top)$weight)
+V(g_top)$label    <- ifelse(rank(-V(g_top)$degree, ties.method = "first") <= 15,
+                            V(g_top)$name, NA)
+cutoff <- quantile(E(g_top)$weight, 0.9)
+
+set.seed(43)
+ggraph(g_top, layout = "stress") +
+  geom_edge_arc(aes(width = weight, alpha = weight, filter = weight >= cutoff),
+                strength = 0.15, color = "gray50", show.legend = FALSE) +
+  geom_node_point(aes(fill = strength, size = degree),
+                  shape = 21, color = "white", stroke = 0.4) +
+  geom_node_label(aes(label = label), size = 2.4, family = "serif",
+                  repel = TRUE, linewidth = 0, fill = alpha("white", 0.75),
+                  label.padding = unit(0.1, "lines"), max.overlaps = Inf, box.padding = 0.5, force = 2) +
+  scale_edge_width(range = c(0.3, 1.4), trans = "log10") +
+  scale_edge_alpha(range = c(0.25, 0.7), trans = "log10") +
+  scale_fill_viridis_c(option = "rocket", direction = -1, begin = 0.2, end = 0.9,
+                       trans = "log10", labels = scales::comma, name = "Strength") +
+  scale_size(range = c(1.5, 10), name = "Degree") +
+  labs(title = title,
+       subtitle = paste0("Top ", vcount(g_top), " people by degree; size = degree; color = strength (log scale); strongest 10% of ties shown"),
+       caption = "Ties reflect co-appearance in the same document.") +
+  guides(size = guide_legend(override.aes = list(fill = "#5c1e51"))) +
+  theme_graph(base_family = "serif") +
+  theme(legend.position = "right",
+        plot.title = element_text(size = 16, face = "bold"),
+        plot.subtitle = element_text(size = 9, color = "gray30"),
+        plot.caption = element_text(size = 8, color = "gray40"))
+```
+
+The testimony network is the least centralized of all five networks, with only 32.3% of shortest paths passing through Epstein, so control is spread across more individuals. It is also the most fragmented, with 83.2% of individuals in the largest component.
+
+### **Law Enforcement Document Network**
+
+Top 10 actors by degree, the degree distribution, and top 10 betweenness centrality are depicted below for the law enforcement document network. All other metrics can be found in the final table.
+
+```{r}
+L <- "law_enforcement"
+
+v <- nodes %>% filter(layer == L, !legal_actor)
+e <- edges %>%
+  filter(layer == L, from %in% v$person_id, to %in% v$person_id) %>%
+  select(from, to, weight = weight_size)
+
+law_enforcement <- graph_from_data_frame(e, directed = FALSE,
+                                         vertices = v %>% select(person_id, person_name, hub))
+V(law_enforcement)$name <- V(law_enforcement)$person_name
+```
+
+**Top 10 Actors By Degree for the Law Enforcement Network:**
+
+```{r}
+sort(degree(law_enforcement), decreasing = TRUE)[1:10]
+```
+
+**Degree Distribution for the Law Enforcement Network:**
+
+```{r}
+h <- hist(degree(law_enforcement), breaks = 50, plot = FALSE)
+
+plot(h, col = "darkred",
+     main = "Law Enforcement: Degree Distribution", xlab = "Degree", ylab = "Number of nodes")
+
+tail <- h$counts > 0 & h$counts <= 2
+text(h$mids[tail], h$counts[tail], labels = h$counts[tail],
+     pos = 3, cex = 0.7, col = "gray20")
+```
+
+**Betweenness Centrality for the Law Enforcement Network:**
+
+```{r}
+law_enforcement_btw <- betweenness(law_enforcement, weights = 1 / E(law_enforcement)$weight, normalized = TRUE)
+round(sort(law_enforcement_btw, decreasing = TRUE)[1:10], 3)
+```
+
+**Law Enforcement Network Visualization:**
+
+```{r, fig.width=9, fig.height=7}
+g     <- law_enforcement
+title <- "Law Enforcement Network"
+
+comp  <- components(g)
+g     <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+g_top <- induced_subgraph(g, order(degree(g), decreasing = TRUE)[1:min(150, vcount(g))])
+
+V(g_top)$degree   <- degree(g_top)
+V(g_top)$strength <- strength(g_top, weights = E(g_top)$weight)
+V(g_top)$label    <- ifelse(rank(-V(g_top)$degree, ties.method = "first") <= 15,
+                            V(g_top)$name, NA)
+cutoff <- quantile(E(g_top)$weight, 0.9)
+
+set.seed(43)
+ggraph(g_top, layout = "stress") +
+  geom_edge_arc(aes(width = weight, alpha = weight, filter = weight >= cutoff),
+                strength = 0.15, color = "gray50", show.legend = FALSE) +
+  geom_node_point(aes(fill = strength, size = degree),
+                  shape = 21, color = "white", stroke = 0.4) +
+  geom_node_label(aes(label = label), size = 2.4, family = "serif",
+                  repel = TRUE, linewidth = 0, fill = alpha("white", 0.75),
+                  label.padding = unit(0.1, "lines"), max.overlaps = Inf, box.padding = 0.5, force = 2) +
+  scale_edge_width(range = c(0.3, 1.4), trans = "log10") +
+  scale_edge_alpha(range = c(0.25, 0.7), trans = "log10") +
+  scale_fill_viridis_c(option = "rocket", direction = -1, begin = 0.2, end = 0.9,
+                       trans = "log10", labels = scales::comma, name = "Strength") +
+  scale_size(range = c(1.5, 10), name = "Degree") +
+  labs(title = title,
+       subtitle = paste0("Top ", vcount(g_top), " people by degree; size = degree; color = strength (log scale); strongest 10% of ties shown"),
+       caption = "Ties reflect co-appearance in the same document.") +
+  guides(size = guide_legend(override.aes = list(fill = "#5c1e51"))) +
+  theme_graph(base_family = "serif") +
+  theme(legend.position = "right",
+        plot.title = element_text(size = 16, face = "bold"),
+        plot.subtitle = element_text(size = 9, color = "gray30"),
+        plot.caption = element_text(size = 8, color = "gray40"))
+```
+
+The law enforcement network is the smallest and most dense, and nearly all of its individuals (95.6%) belong to one component. Investigative records tie individuals around Epstein (who monopolizes 65.0% of shortest paths in the network), reflecting the people investigators considered relevant to the varying cases present in the documents.
+
+### **Network Measures by Document type:**
+
+**Jaccard Similarity Table:**
+
+```{r}
+nets <- list(Correspondence = correspondence,
+             Financial = financial,
+             Court = court,
+             Testimony = testimony,
+             `Law enforcement` = law_enforcement)
+
+pairs <- combn(names(nets), 2)
+
+jaccard_table <- tibble()
+
+for (i in 1:ncol(pairs)) {
+  a <- V(nets[[pairs[1, i]]])$name
+  b <- V(nets[[pairs[2, i]]])$name
+  shared <- length(intersect(a, b))
+  total <- length(union(a, b))
+  jaccard_table <- bind_rows(jaccard_table,
+                             tibble(network_1 = pairs[1, i],
+                                    network_2 = pairs[2, i],
+                                    shared = shared,
+                                    total = total,
+                                    jaccard = shared / total))
+}
+
+jaccard_table %>%
+  arrange(desc(jaccard)) %>%
+  gt() %>%
+  cols_move(columns = total, after = network_2) %>%
+  tab_header(title = "Node Overlap Between Document Types") %>%
+  cols_label(network_1 = "Network 1",
+             network_2 = "Network 2",
+             shared = "Shared People",
+             total = "Total People",
+             jaccard = "Jaccard") %>%
+  fmt_number(columns = jaccard, decimals = 3) %>%
+  fmt_number(columns = c(shared, total), decimals = 0) %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60), table.font.size = 14, table.font.color = "black",
+              column_labels.font.weight = "bold", data_row.padding = px(4))
+```
+
+Jaccard similarity measures how many actors are shared between two networks, relative to the total number of people across both networks (Jaccard 1912, 39). The scores range from 0.104 (between correspondence and law enforcement) to 0.569 (between correspondence and financial), so no two document types contain identical sets of actors. Low scores, though, mostly reflect the difference in network size. Actors in small networks are largely contained within the correspondence network. Every pair shares at least 57 actors, making this data set a good candidate for QAP.
+
+```{r}
+nets <- list(Correspondence    = correspondence,
+             Financial         = financial,
+             Court             = court,
+             Testimony         = testimony,
+             `Law enforcement` = law_enforcement)
+
+results <- list()
+
+for (name in names(nets)) {
+  g <- nets[[name]]
+  comp <- components(g)
+  lcc  <- induced_subgraph(g, comp$membership == which.max(comp$csize))
+  btw  <- betweenness(g, weights = 1 / E(g)$weight, normalized = TRUE)
+  
+  results[[name]] <- tibble(
+    `Document type`             = name,
+    Nodes                       = vcount(g),
+    Edges                       = ecount(g),
+    Density                     = round(edge_density(g), 3),
+    `Mean degree`               = round(mean(degree(g)), 1),
+    `Mean strength`             = round(mean(strength(g, weights = E(g)$weight)), 1),
+    Isolates                    = sum(degree(g) == 0),
+    Components                  = comp$no,
+    `% in largest component`    = round(100 * max(comp$csize) / vcount(g), 1),
+    Diameter                    = diameter(lcc, weights = NA),
+    `Avg. path length`          = round(mean_distance(lcc, weights = NA), 2),
+    `Weighted clustering`       = round(mean(transitivity(g, type = "barrat",
+                                                          weights = E(g)$weight), na.rm = TRUE), 3),
+    `Top broker`                = names(which.max(btw)),
+    `Top broker betweenness`    = round(max(btw), 3)
+  )
+}
+
+bind_rows(results) %>%
+  mutate(across(c(Nodes, Edges), ~ format(.x, big.mark = ","))) %>%
+  pivot_longer(-`Document type`, names_to = "Measure",
+               values_transform = as.character) %>%
+  pivot_wider(names_from = `Document type`, values_from = value) %>%
+  gt() %>%
+  tab_header(title = "Network Measures by Document Type") %>%
+  opt_table_font(font = "Times New Roman") %>%
+  tab_options(table.width = pct(60),
+              table.font.size = 14,
+              table.font.color = "black",
+              column_labels.font.weight = "bold",
+              data_row.padding = px(4))
+```
+
+All five networks are highly connected, with 83.2% to 96.1% of individuals in a single large component within each network. All networks are also compact, with an average path length of about two steps among all networks. Differences in density, such as the rise between correspondence (0.037) and law enforcement (0.167) can be attributed largely to network size (Luke 2015, 19). Mean degree can be used to compare the networks more fairly. Court records match correspondence (46.4 vs. 46.0) despite being a third of the size. This is likely because filings that name many people create many ties at once (Uzzi and Spiro 2005, 453).
+
+The clearest difference between networks is tie strength. Correspondence has an average strength of 539.3, built from many small, repeated exchanges, while court, testimony, and law enforcement networks fall below 5, meaning their ties mostly come from single appearances in large documents. Clustering is high throughout all the networks, spanning from 0.788 to 0.895, consistently above density, indicating that all networks are highly clustered (Watts and Strogatz 1998, 440).
+
+Epstein is the top broker in every network, but dependence on him varies greatly between networks. 90.7% of the shortest paths move through Epstein in the correspondence networks, compared to only 32.3% that move through him in the testimony network. Document types agree, then, on the central actor within each of the networks, but differ in tie strength and centralization, which the following structural analysis tests directly.
+
+## References
+
+Barabási, Albert-László, and Eric Bonabeau. 2003. "Scale-Free Networks." *Scientific American* 288 (5): 60–69.
+
+Barrat, Alain, Marc Barthélemy, Romualdo Pastor-Satorras, and Alessandro Vespignani. 2004. "The Architecture of Complex Weighted Networks." *Proceedings of the National Academy of Sciences* 101 (11): 3747–3752.
+
+Borgatti, Stephen P. 2005. "Centrality and Network Flow." *Social Networks* 27 (1): 55–71.
+
+Jaccard, Paul. 1912. "The Distribution of the Flora in the Alpine Zone." *New Phytologist* 11 (2): 37–50.
+
+Luke, Douglas A. 2015. *A User's Guide to Network Analysis in R*. New York: Springer.
+
+Magnani, Matteo, Luca Rossi, and Davide Vega. 2021. "Analysis of Multiplex Social Networks with R." Journal of Statistical Software 98 (8): 1–30.
+
+Newman, M. E. J. 2001. "Scientific Collaboration Networks. II. Shortest Paths, Weighted Networks, and Centrality." *Physical Review E* 64 (1): 016132.
+
+Opsahl, Tore, Filip Agneessens, and John Skvoretz. 2010. "Node Centrality in Weighted Networks: Generalizing Degree and Shortest Paths." *Social Networks* 32 (3): 245–251.
+
+Rawlings, Craig M., Jeffrey A. Smith, James Moody, and Daniel A. McFarland. 2023. *Network Analysis: Integrating Social Network Theory, Method, and Application with R*. Cambridge: Cambridge University Press.
+
+Uzzi, Brian, and Jarrett Spiro. 2005. "Collaboration and Creativity: The Small World Problem." *American Journal of Sociology* 111 (2): 447–504.
+
+Wasserman, Stanley, and Katherine Faust. 1994. *Social Network Analysis: Methods and Applications*. Cambridge: Cambridge University Press.
+
+Watts, Duncan J., and Steven H. Strogatz. 1998. "Collective Dynamics of 'Small-World' Networks." *Nature* 393: 440–442.

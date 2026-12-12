@@ -1,0 +1,1641 @@
+person_id,slug,person_name,person_category,url,linked_documents,legal_actor,hub
+p-001,ghislaine-maxwell,Ghislaine Maxwell,associate,https://epsteinexposed.com/persons/ghislaine-maxwell,12265,False,True
+p-002,jean-luc-brunel,Jean-Luc Brunel,associate,https://epsteinexposed.com/persons/jean-luc-brunel,1859,False,False
+p-003,sarah-kellen,Sarah Kellen,associate,https://epsteinexposed.com/persons/sarah-kellen,496,False,False
+p-004,nadia-marcinkova,Nadia Marcinkova,associate,https://epsteinexposed.com/persons/nadia-marcinkova,275,False,False
+p-005,lesley-groff,Lesley Groff,associate,https://epsteinexposed.com/persons/lesley-groff,152973,False,False
+p-006,adriana-ross,Adriana Ross,associate,https://epsteinexposed.com/persons/adriana-ross,124,False,False
+p-007,steve-scully,Steve Scully,associate,https://epsteinexposed.com/persons/steve-scully,16,False,False
+p-008,larry-visoski,Larry Visoski,associate,https://epsteinexposed.com/persons/larry-visoski,21493,False,False
+p-009,igor-zinoviev,Igor Zinoviev,associate,https://epsteinexposed.com/persons/igor-zinoviev,105,False,False
+p-010,juan-alessi,Juan Alessi,associate,https://epsteinexposed.com/persons/juan-alessi,267,False,False
+p-011,eva-andersson-dubin,Eva Andersson-Dubin,socialite,https://epsteinexposed.com/persons/eva-andersson-dubin,5809,False,False
+p-012,peter-listerman,Peter Listerman,associate,https://epsteinexposed.com/persons/peter-listerman,6,False,False
+p-013,mark-epstein,Mark Epstein,associate,https://epsteinexposed.com/persons/mark-epstein,1298,False,False
+p-014,emmy-tayler,Emmy Tayler,associate,https://epsteinexposed.com/persons/emmy-tayler,38,False,False
+p-016,alfredo-rodriguez,Alfredo Rodriguez,associate,https://epsteinexposed.com/persons/alfredo-rodriguez,912,False,False
+p-019,darren-indyke,Darren Indyke,associate,https://epsteinexposed.com/persons/darren-indyke,22674,False,False
+p-020,richard-kahn,Richard Kahn,associate,https://epsteinexposed.com/persons/richard-kahn,52918,False,False
+p-021,gwendolyn-beck,Gwendolyn Beck,associate,https://epsteinexposed.com/persons/gwendolyn-beck,22,False,False
+p-022,celina-midelfart,Celina Midelfart,socialite,https://epsteinexposed.com/persons/celina-midelfart,3,False,False
+p-023,shelley-lewis,Shelley Lewis,associate,https://epsteinexposed.com/persons/shelley-lewis,32,False,False
+p-025,miles-alexander,Miles Alexander,associate,https://epsteinexposed.com/persons/miles-alexander,273,False,False
+p-026,bill-clinton,Bill Clinton,politician,https://epsteinexposed.com/persons/bill-clinton,2806,False,False
+p-027,donald-trump,Donald Trump,politician,https://epsteinexposed.com/persons/donald-trump,3299,False,False
+p-028,tony-blair,Tony Blair,politician,https://epsteinexposed.com/persons/tony-blair,376,False,False
+p-029,ehud-barak,Ehud Barak,politician,https://epsteinexposed.com/persons/ehud-barak,3941,False,False
+p-030,bill-richardson,Bill Richardson,politician,https://epsteinexposed.com/persons/bill-richardson,955,False,False
+p-031,george-mitchell,George Mitchell,politician,https://epsteinexposed.com/persons/george-mitchell,435,False,False
+p-032,andrew-cuomo,Andrew Cuomo,politician,https://epsteinexposed.com/persons/andrew-cuomo,114,False,False
+p-033,larry-summers,Larry Summers,politician,https://epsteinexposed.com/persons/larry-summers,5389,False,False
+p-034,john-kerry,John Kerry,politician,https://epsteinexposed.com/persons/john-kerry,416,False,False
+p-035,chris-dodd,Chris Dodd,politician,https://epsteinexposed.com/persons/chris-dodd,31,False,False
+p-036,teddy-forstmann,Teddy Forstmann,business,https://epsteinexposed.com/persons/teddy-forstmann,26,False,False
+p-037,david-koch,David Koch,business,https://epsteinexposed.com/persons/david-koch,162,False,False
+p-038,terje-roed-larsen,Terje Roed-Larsen,politician,https://epsteinexposed.com/persons/terje-roed-larsen,1057,False,False
+p-039,jose-maria-aznar,Jose Maria Aznar,politician,https://epsteinexposed.com/persons/jose-maria-aznar,4,False,False
+p-040,peter-mandelson,Peter Mandelson,politician,https://epsteinexposed.com/persons/peter-mandelson,5115,False,False
+p-041,ed-tuttle,Ed Tuttle,politician,https://epsteinexposed.com/persons/ed-tuttle,27,False,False
+p-042,tomas-pritzker,Thomas Pritzker,business,https://epsteinexposed.com/persons/tomas-pritzker,1770,False,False
+p-043,doug-band,Doug Band,politician,https://epsteinexposed.com/persons/doug-band,213,False,False
+p-044,robert-menendez,Robert Menendez,politician,https://epsteinexposed.com/persons/robert-menendez,54,False,False
+p-045,burt-minkoff,Burt Minkoff,politician,https://epsteinexposed.com/persons/burt-minkoff,1,False,False
+p-047,michael-bloomberg,Michael Bloomberg,politician,https://epsteinexposed.com/persons/michael-bloomberg,176,False,False
+p-048,bill-gates,Bill Gates,business,https://epsteinexposed.com/persons/bill-gates,2483,False,False
+p-049,leon-black,Leon Black,business,https://epsteinexposed.com/persons/leon-black,7919,False,False
+p-050,leslie-wexner,Les Wexner,business,https://epsteinexposed.com/persons/leslie-wexner,896,False,False
+p-051,jes-staley,Jes Staley,business,https://epsteinexposed.com/persons/jes-staley,7358,False,False
+p-053,mort-zuckerman,Mort Zuckerman,business,https://epsteinexposed.com/persons/mort-zuckerman,1292,False,False
+p-054,reid-hoffman,Reid Hoffman,business,https://epsteinexposed.com/persons/reid-hoffman,2598,False,False
+p-055,steve-bannon,Steve Bannon,business,https://epsteinexposed.com/persons/steve-bannon,2356,False,False
+p-056,elon-musk,Elon Musk,business,https://epsteinexposed.com/persons/elon-musk,1126,False,False
+p-057,peter-soros,Peter Soros,business,https://epsteinexposed.com/persons/peter-soros,4,False,False
+p-058,edgar-bronfman-sr,Edgar Bronfman Sr.,business,https://epsteinexposed.com/persons/edgar-bronfman-sr,65,False,False
+p-059,rupert-murdoch,Rupert Murdoch,business,https://epsteinexposed.com/persons/rupert-murdoch,145,False,False
+p-060,woody-allen,Woody Allen,celebrity,https://epsteinexposed.com/persons/woody-allen,6407,False,False
+p-061,richard-branson,Richard Branson,business,https://epsteinexposed.com/persons/richard-branson,714,False,False
+p-062,lynn-forester-de-rothschild,Lynn Forester de Rothschild,business,https://epsteinexposed.com/persons/lynn-forester-de-rothschild,14,False,False
+p-063,sandy-weill,Sandy Weill,business,https://epsteinexposed.com/persons/sandy-weill,9,False,False
+p-064,michael-ovitz,Michael Ovitz,business,https://epsteinexposed.com/persons/michael-ovitz,168,False,False
+p-065,ronald-perelman,Ronald Perelman,business,https://epsteinexposed.com/persons/ronald-perelman,107,False,False
+p-066,reid-weingarten,Reid Weingarten,legal,https://epsteinexposed.com/persons/reid-weingarten,2084,True,False
+p-067,brett-ratner,Brett Ratner,celebrity,https://epsteinexposed.com/persons/brett-ratner,108,False,False
+p-068,sergey-brin,Sergey Brin,business,https://epsteinexposed.com/persons/sergey-brin,303,False,False
+p-069,pepe-fanjul,Pepe Fanjul,business,https://epsteinexposed.com/persons/pepe-fanjul,82,False,False
+p-070,conrad-black,Conrad Black,business,https://epsteinexposed.com/persons/conrad-black,107,False,False
+p-074,prince-andrew,Prince Andrew,royalty,https://epsteinexposed.com/persons/prince-andrew,3064,False,False
+p-075,sarah-ferguson,Sarah Ferguson,royalty,https://epsteinexposed.com/persons/sarah-ferguson,209,False,False
+p-076,prince-michael-of-kent,Prince Michael of Kent,royalty,https://epsteinexposed.com/persons/prince-michael-of-kent,2,False,False
+p-077,prince-salman,Mohammed bin Salman,royalty,https://epsteinexposed.com/persons/prince-salman,70,False,False
+p-078,prince-albert-of-monaco,Prince Albert of Monaco,royalty,https://epsteinexposed.com/persons/prince-albert-of-monaco,9,False,False
+p-079,prince-andrew-of-greece,Prince Pavlos of Greece,royalty,https://epsteinexposed.com/persons/prince-andrew-of-greece,8,False,False
+p-080,kevin-spacey,Kevin Spacey,celebrity,https://epsteinexposed.com/persons/kevin-spacey,301,False,False
+p-081,chris-tucker,Chris Tucker,celebrity,https://epsteinexposed.com/persons/chris-tucker,212,False,False
+p-082,naomi-campbell,Naomi Campbell,celebrity,https://epsteinexposed.com/persons/naomi-campbell,345,False,False
+p-083,courtney-love,Courtney Love,celebrity,https://epsteinexposed.com/persons/courtney-love,41,False,False
+p-084,mick-jagger,Mick Jagger,celebrity,https://epsteinexposed.com/persons/mick-jagger,145,False,False
+p-085,alec-baldwin,Alec Baldwin,celebrity,https://epsteinexposed.com/persons/alec-baldwin,103,False,False
+p-086,ralph-fiennes,Ralph Fiennes,celebrity,https://epsteinexposed.com/persons/ralph-fiennes,30,False,False
+p-087,dustin-hoffman,Dustin Hoffman,celebrity,https://epsteinexposed.com/persons/dustin-hoffman,83,False,False
+p-088,david-blaine,David Blaine,celebrity,https://epsteinexposed.com/persons/david-blaine,1379,False,False
+p-089,bruce-willis,Bruce Willis,celebrity,https://epsteinexposed.com/persons/bruce-willis,23,False,False
+p-090,itzhak-perlman,Itzhak Perlman,celebrity,https://epsteinexposed.com/persons/itzhak-perlman,68,False,False
+p-091,mike-wallace,Mike Wallace,celebrity,https://epsteinexposed.com/persons/mike-wallace,9,False,False
+p-092,charlie-rose,Charlie Rose,celebrity,https://epsteinexposed.com/persons/charlie-rose,451,False,False
+p-093,barbara-walters,Barbara Walters,celebrity,https://epsteinexposed.com/persons/barbara-walters,82,False,False
+p-094,katie-couric,Katie Couric,celebrity,https://epsteinexposed.com/persons/katie-couric,277,False,False
+p-095,chelsea-handler,Chelsea Handler,celebrity,https://epsteinexposed.com/persons/chelsea-handler,18,False,False
+p-096,alan-dershowitz,Alan Dershowitz,legal,https://epsteinexposed.com/persons/alan-dershowitz,3050,True,False
+p-097,kenneth-starr,Kenneth Starr,legal,https://epsteinexposed.com/persons/kenneth-starr,1508,True,False
+p-098,alexander-acosta,Alexander Acosta,legal,https://epsteinexposed.com/persons/alexander-acosta,1765,True,False
+p-099,robert-mueller,Robert Mueller,legal,https://epsteinexposed.com/persons/robert-mueller,261,True,False
+p-100,cy-vance,Cy Vance,legal,https://epsteinexposed.com/persons/cy-vance,34,True,False
+p-1000,frederic-chaslin,Frederic Chaslin,associate,https://epsteinexposed.com/persons/frederic-chaslin,390,False,False
+p-1001,stephen-a-cozen,Stephen A. Cozen,associate,https://epsteinexposed.com/persons/stephen-a-cozen,13,False,False
+p-1002,john-m-eaves,John M. Eaves,associate,https://epsteinexposed.com/persons/john-m-eaves,1,False,False
+p-1003,pia-salazar,Pia Salazar,associate,https://epsteinexposed.com/persons/pia-salazar,1,False,False
+p-1004,orville-d-mcdonald,Orville D. McDonald,associate,https://epsteinexposed.com/persons/orville-d-mcdonald,1,False,False
+p-1005,dennis-m-langley,Dennis M. Langley,associate,https://epsteinexposed.com/persons/dennis-m-langley,1,False,False
+p-1006,paul-e-cook,Paul E. Cook,associate,https://epsteinexposed.com/persons/paul-e-cook,1,False,False
+p-1007,tommy-hughes,Tommy Hughes,associate,https://epsteinexposed.com/persons/tommy-hughes,1,False,False
+p-1008,arnold-j-rael,Arnold J. Rael,associate,https://epsteinexposed.com/persons/arnold-j-rael,1,False,False
+p-1009,thomas-m-valenzuela,Thomas M. Valenzuela,associate,https://epsteinexposed.com/persons/thomas-m-valenzuela,1,False,False
+p-101,barry-krischer,Barry Krischer,legal,https://epsteinexposed.com/persons/barry-krischer,393,True,False
+p-1010,leo-sims,Leo Sims,associate,https://epsteinexposed.com/persons/leo-sims,1,False,False
+p-1012,james-peterson,James Peterson,associate,https://epsteinexposed.com/persons/james-peterson,1,False,False
+p-1013,solomon-d-trujillo,Solomon D. Trujillo,associate,https://epsteinexposed.com/persons/solomon-d-trujillo,1,False,False
+p-1014,katherine-slick,Katherine Slick,associate,https://epsteinexposed.com/persons/katherine-slick,1,False,False
+p-1015,leonard-a-lauder,Leonard A. Lauder,associate,https://epsteinexposed.com/persons/leonard-a-lauder,13,False,False
+p-1017,dashawn-robertson,Dashawn Robertson,associate,https://epsteinexposed.com/persons/dashawn-robertson,2,False,False
+p-1019,rosa-monckton,Rosa Monckton,associate,https://epsteinexposed.com/persons/rosa-monckton,25,False,False
+p-102,michael-reiter,Michael Reiter,legal,https://epsteinexposed.com/persons/michael-reiter,468,True,False
+p-1020,leah-kleman,Leah Kleman,associate,https://epsteinexposed.com/persons/leah-kleman,18,False,False
+p-1021,robert-a-katzmann,Robert A. Katzmann,associate,https://epsteinexposed.com/persons/robert-a-katzmann,5,False,False
+p-1022,roy-black,Roy Black,legal,https://epsteinexposed.com/persons/roy-black,1677,True,False
+p-1023,barbara-burns,Barbara Burns,associate,https://epsteinexposed.com/persons/barbara-burns,61,False,False
+p-103,joseph-recarey,Joseph Recarey,legal,https://epsteinexposed.com/persons/joseph-recarey,366,True,False
+p-1035,melissa-desori,Melissa Desori,associate,https://epsteinexposed.com/persons/melissa-desori,3,False,False
+p-1036,david-elbaum,David Elbaum,associate,https://epsteinexposed.com/persons/david-elbaum,3,False,False
+p-1038,jenson-smith,Jenson Smith,associate,https://epsteinexposed.com/persons/jenson-smith,2,False,False
+p-1039,ariel-stoddard,Ariel Stoddard,associate,https://epsteinexposed.com/persons/ariel-stoddard,2,False,False
+p-104,geoffrey-berman,Geoffrey Berman,legal,https://epsteinexposed.com/persons/geoffrey-berman,184,True,False
+p-1040,nancy-ma,Nancy Ma,associate,https://epsteinexposed.com/persons/nancy-ma,2,False,False
+p-1043,michael-hammer,Michael Hammer,associate,https://epsteinexposed.com/persons/michael-hammer,1,False,False
+p-1045,catherine-conrad-rosa,Catherine Conrad/Rosa,associate,https://epsteinexposed.com/persons/catherine-conrad-rosa,3,False,False
+p-1047,ellen-brockman,Ellen Brockman,associate,https://epsteinexposed.com/persons/ellen-brockman,18,False,False
+p-1048,mark-demarco,Mark DeMarco,associate,https://epsteinexposed.com/persons/mark-demarco,4,False,False
+p-105,maurene-comey,Maurene Comey,legal,https://epsteinexposed.com/persons/maurene-comey,75,True,False
+p-1050,djamel-beghal,Djamel Beghal,associate,https://epsteinexposed.com/persons/djamel-beghal,5,False,False
+p-1052,ghislaine-maxwell-s-spouse,Ghislaine Maxwell's spouse,associate,https://epsteinexposed.com/persons/ghislaine-maxwell-s-spouse,5,False,False
+p-1056,andy-dios,Andy Dios,associate,https://epsteinexposed.com/persons/andy-dios,4,False,False
+p-1058,gary-mckinnon,Gary McKinnon,associate,https://epsteinexposed.com/persons/gary-mckinnon,2,False,False
+p-106,alison-moe,Alison Moe,legal,https://epsteinexposed.com/persons/alison-moe,91,True,False
+p-1060,suann-ingle,Suann Ingle,associate,https://epsteinexposed.com/persons/suann-ingle,1,False,False
+p-1064,robert-w-sweet,ROBERT W. SWEET,associate,https://epsteinexposed.com/persons/robert-w-sweet,93,False,False
+p-107,jack-scarola,Jack Scarola,legal,https://epsteinexposed.com/persons/jack-scarola,1485,True,False
+p-1070,rina-danielson,Rina Danielson,associate,https://epsteinexposed.com/persons/rina-danielson,1,False,False
+p-1071,mariana-braylovskiy,Mariana Braylovskiy,associate,https://epsteinexposed.com/persons/mariana-braylovskiy,1,False,False
+p-1077,kaytlyn-marie,KAYTLYN MARIE,associate,https://epsteinexposed.com/persons/kaytlyn-marie,1,False,False
+p-1078,ashley-davis,Ashley Davis,associate,https://epsteinexposed.com/persons/ashley-davis,9,False,False
+p-1079,regina-chacon,Regina Chacon,associate,https://epsteinexposed.com/persons/regina-chacon,12,False,False
+p-108,bradley-edwards,Bradley Edwards,legal,https://epsteinexposed.com/persons/bradley-edwards,4193,True,False
+p-1082,ash-lorinda,"Ash, Lorinda",associate,https://epsteinexposed.com/persons/ash-lorinda,26,False,False
+p-1083,dana-burns,Dana Burns,associate,https://epsteinexposed.com/persons/dana-burns,13,False,False
+p-1084,james-l-brochin,James L. Brochin,associate,https://epsteinexposed.com/persons/james-l-brochin,9,False,False
+p-1088,bruce-castor,Bruce Castor,associate,https://epsteinexposed.com/persons/bruce-castor,1,False,False
+p-109,david-boies,David Boies,legal,https://epsteinexposed.com/persons/david-boies,495,True,False
+p-1090,joseph-pecorino,Joseph Pecorino,associate,https://epsteinexposed.com/persons/joseph-pecorino,8,False,False
+p-1091,katielynn-boyd-townsend,Katielynn Boyd Townsend,associate,https://epsteinexposed.com/persons/katielynn-boyd-townsend,10,False,False
+p-1092,john-m-leventhal,JOHN M. LEVENTHAL,associate,https://epsteinexposed.com/persons/john-m-leventhal,9,False,False
+p-1093,kenneth-a-polite-jr,"Kenneth A. Polite, Jr.",associate,https://epsteinexposed.com/persons/kenneth-a-polite-jr,6,False,False
+p-1095,natalie-bennett,Natalie Bennett,associate,https://epsteinexposed.com/persons/natalie-bennett,14,False,False
+p-1096,larry-laudan,Larry Laudan,associate,https://epsteinexposed.com/persons/larry-laudan,2,False,False
+p-1097,ramona-alaggia,Ramona Alaggia,associate,https://epsteinexposed.com/persons/ramona-alaggia,2,False,False
+p-1099,rusan-lateef,Rusan Lateef,associate,https://epsteinexposed.com/persons/rusan-lateef,2,False,False
+p-110,sigrid-mccawley,Sigrid McCawley,legal,https://epsteinexposed.com/persons/sigrid-mccawley,770,True,False
+p-1100,norman-k-moon,Norman K. Moon,associate,https://epsteinexposed.com/persons/norman-k-moon,3,False,False
+p-1102,dottie-wilson,Dottie Wilson,associate,https://epsteinexposed.com/persons/dottie-wilson,28,False,False
+p-1103,valdson-cotrin,Valdson Cotrin,associate,https://epsteinexposed.com/persons/valdson-cotrin,1648,False,False
+p-1106,alan-stopeck,Alan Stopeck,associate,https://epsteinexposed.com/persons/alan-stopeck,13,False,False
+p-1108,francisco-villacis,Francisco Villacis,business,https://epsteinexposed.com/persons/francisco-villacis,1173,False,False
+p-1109,melissa-dalton,Melissa Dalton,associate,https://epsteinexposed.com/persons/melissa-dalton,68,False,False
+p-111,laura-menninger,Laura Menninger,legal,https://epsteinexposed.com/persons/laura-menninger,734,True,False
+p-1110,jeffrey-m-herman,Jeffrey M. Herman,associate,https://epsteinexposed.com/persons/jeffrey-m-herman,221,False,False
+p-1111,diana-fabi-samson,Diana Fabi Samson,associate,https://epsteinexposed.com/persons/diana-fabi-samson,8,False,False
+p-1113,bruce-a-green,Bruce A. Green,associate,https://epsteinexposed.com/persons/bruce-a-green,14,False,False
+p-1114,michael-salnick,Michael Salnick,associate,https://epsteinexposed.com/persons/michael-salnick,32,False,False
+p-1116,todd-a-spodek,TODD A. SPODEK,associate,https://epsteinexposed.com/persons/todd-a-spodek,6,False,False
+p-1118,abbe-david-lowell,Abbe David Lowell,associate,https://epsteinexposed.com/persons/abbe-david-lowell,3,False,False
+p-112,martin-weinberg,Martin Weinberg,legal,https://epsteinexposed.com/persons/martin-weinberg,3107,True,False
+p-1122,jeffrey-oestericher,Jeffrey Oestericher,associate,https://epsteinexposed.com/persons/jeffrey-oestericher,2,False,False
+p-113,noam-chomsky,Noam Chomsky,academic,https://epsteinexposed.com/persons/noam-chomsky,3812,False,False
+p-1133,julie-blackman,Julie Blackman,associate,https://epsteinexposed.com/persons/julie-blackman,2,False,False
+p-1138,laura-edelstein,Laura Edelstein,associate,https://epsteinexposed.com/persons/laura-edelstein,2,False,False
+p-114,stephen-hawking,Stephen Hawking,academic,https://epsteinexposed.com/persons/stephen-hawking,371,False,False
+p-1140,mark-filip,Mark Filip,associate,https://epsteinexposed.com/persons/mark-filip,106,False,False
+p-1141,andrew-oosterbaan,Andrew Oosterbaan,associate,https://epsteinexposed.com/persons/andrew-oosterbaan,33,False,False
+p-1147,jeff-holman,Jeff Holman,associate,https://epsteinexposed.com/persons/jeff-holman,2,False,False
+p-1148,john-barrow,John Barrow,associate,https://epsteinexposed.com/persons/john-barrow,2,False,False
+p-115,lawrence-krauss,Lawrence Krauss,academic,https://epsteinexposed.com/persons/lawrence-krauss,5480,False,False
+p-1150,david-roth,David Roth,associate,https://epsteinexposed.com/persons/david-roth,16,False,False
+p-1154,francis-ward,Francis Ward,associate,https://epsteinexposed.com/persons/francis-ward,23,False,False
+p-1158,ivan-rosh,Ivan Rosh,associate,https://epsteinexposed.com/persons/ivan-rosh,1,False,False
+p-116,marvin-minsky,Marvin Minsky,academic,https://epsteinexposed.com/persons/marvin-minsky,765,False,False
+p-1165,gany-eric,"Gany, Eric",associate,https://epsteinexposed.com/persons/gany-eric,5,False,False
+p-1166,david-rockyn,David Rockyn,associate,https://epsteinexposed.com/persons/david-rockyn,2,False,False
+p-1167,david-r-rutledge,David R. Rutledge,associate,https://epsteinexposed.com/persons/david-r-rutledge,2,False,False
+p-1168,david-nodgyne,David Nodgyne,associate,https://epsteinexposed.com/persons/david-nodgyne,1,False,False
+p-1169,donald-p-parkyns,Donald P. Parkyns,associate,https://epsteinexposed.com/persons/donald-p-parkyns,2,False,False
+p-117,joi-ito,Joi Ito,academic,https://epsteinexposed.com/persons/joi-ito,8881,False,False
+p-1170,carl-roderfer,Carl Roderfer,associate,https://epsteinexposed.com/persons/carl-roderfer,1,False,False
+p-1171,david-hodge,David Hodge,associate,https://epsteinexposed.com/persons/david-hodge,2,False,False
+p-1172,david-malekian,David Malekian,associate,https://epsteinexposed.com/persons/david-malekian,2,False,False
+p-1174,david-ledefus,David Ledefus,associate,https://epsteinexposed.com/persons/david-ledefus,1,False,False
+p-1176,david-redeker,David Redeker,associate,https://epsteinexposed.com/persons/david-redeker,2,False,False
+p-1177,daniel-redefie,Daniel Redefie,associate,https://epsteinexposed.com/persons/daniel-redefie,2,False,False
+p-118,george-church,George Church,academic,https://epsteinexposed.com/persons/george-church,2000,False,False
+p-1180,jeff-schantz,Jeff Schantz,associate,https://epsteinexposed.com/persons/jeff-schantz,217,False,False
+p-1187,alexandra-dixon,Alexandra Dixon,associate,https://epsteinexposed.com/persons/alexandra-dixon,4,False,False
+p-119,seth-lloyd,Seth Lloyd,academic,https://epsteinexposed.com/persons/seth-lloyd,1118,False,False
+p-1195,matthew-i-menchel,Matthew I. Menchel,associate,https://epsteinexposed.com/persons/matthew-i-menchel,551,False,False
+p-1196,andrew-lourie,Andrew Lourie,associate,https://epsteinexposed.com/persons/andrew-lourie,62,False,False
+p-120,martin-nowak,Martin Nowak,academic,https://epsteinexposed.com/persons/martin-nowak,9091,False,False
+p-1200,sanchez-carlos,"Sanchez, Carlos",associate,https://epsteinexposed.com/persons/sanchez-carlos,13,False,False
+p-1201,lilly-ann-sanchez-esq,"Lilly Ann Sanchez, Esq.",associate,https://epsteinexposed.com/persons/lilly-ann-sanchez-esq,950,False,False
+p-1203,michael-baden,Michael Baden,associate,https://epsteinexposed.com/persons/michael-baden,31,False,False
+p-1204,darrin-howard,Darrin Howard,associate,https://epsteinexposed.com/persons/darrin-howard,2,False,False
+p-121,lisa-randall,Lisa Randall,academic,https://epsteinexposed.com/persons/lisa-randall,999,False,False
+p-1210,adam-johnson,Adam Johnson,associate,https://epsteinexposed.com/persons/adam-johnson,20,False,False
+p-1211,s-allen-counter,S. Allen Counter,associate,https://epsteinexposed.com/persons/s-allen-counter,3,False,False
+p-1212,dr-benedict-h-gross,Dr. Benedict H. Gross,associate,https://epsteinexposed.com/persons/dr-benedict-h-gross,13,False,False
+p-1219,c-iali,C. Iali,associate,https://epsteinexposed.com/persons/c-iali,1,False,False
+p-122,robert-trivers,Robert Trivers,academic,https://epsteinexposed.com/persons/robert-trivers,600,False,False
+p-123,danny-hillis,Danny Hillis,academic,https://epsteinexposed.com/persons/danny-hillis,1656,False,False
+p-1230,bernard-madoff,Bernard Madoff,associate,https://epsteinexposed.com/persons/bernard-madoff,88,False,False
+p-124,robert-maxwell,Robert Maxwell,military-intelligence,https://epsteinexposed.com/persons/robert-maxwell,623,False,False
+p-1243,l-n-diaye,L. N'Diaye,associate,https://epsteinexposed.com/persons/l-n-diaye,8,False,False
+p-1257,michael-carroll,Michael Carroll,associate,https://epsteinexposed.com/persons/michael-carroll,4,False,False
+p-126,william-barr,William Barr,legal,https://epsteinexposed.com/persons/william-barr,214,True,False
+p-1260,d-mebane,D. Mebane,associate,https://epsteinexposed.com/persons/d-mebane,4,False,False
+p-1262,ilan-epstein,Ilan Epstein,associate,https://epsteinexposed.com/persons/ilan-epstein,1,False,False
+p-127,donald-barr,Donald Barr,academic,https://epsteinexposed.com/persons/donald-barr,45,False,False
+p-1281,brad-nowell,Brad Nowell,associate,https://epsteinexposed.com/persons/brad-nowell,2,False,False
+p-1282,william-tucker,William Tucker,associate,https://epsteinexposed.com/persons/william-tucker,3,False,False
+p-1288,benham-opr-david,BENHAM OPR/DAVID,associate,https://epsteinexposed.com/persons/benham-opr-david,1,False,False
+p-1289,gerald-peters,Gerald Peters,associate,https://epsteinexposed.com/persons/gerald-peters,2,False,False
+p-129,nicole-junkermann,Nicole Junkermann,socialite,https://epsteinexposed.com/persons/nicole-junkermann,3389,False,False
+p-1290,diane-denish,Diane Denish,associate,https://epsteinexposed.com/persons/diane-denish,3,False,False
+p-1291,ed-romero,Ed Romero,associate,https://epsteinexposed.com/persons/ed-romero,1,False,False
+p-1292,david-steiner,David Steiner,associate,https://epsteinexposed.com/persons/david-steiner,4,False,False
+p-1293,garrett-thornburg,Garrett Thornburg,associate,https://epsteinexposed.com/persons/garrett-thornburg,1,False,False
+p-1294,john-turner,John Turner,associate,https://epsteinexposed.com/persons/john-turner,3,False,False
+p-1295,wayne-a-reaud,Wayne A. Reaud,associate,https://epsteinexposed.com/persons/wayne-a-reaud,1,False,False
+p-1296,odis-echols,Odis Echols,associate,https://epsteinexposed.com/persons/odis-echols,1,False,False
+p-1297,anita-de-domenico,Anita De Domenico,associate,https://epsteinexposed.com/persons/anita-de-domenico,1,False,False
+p-1298,guy-riordan,Guy Riordan,associate,https://epsteinexposed.com/persons/guy-riordan,3,False,False
+p-1299,daniel-d-villanueva,Daniel D. Villanueva,associate,https://epsteinexposed.com/persons/daniel-d-villanueva,1,False,False
+p-130,peggy-siegal,Peggy Siegal,socialite,https://epsteinexposed.com/persons/peggy-siegal,7082,False,False
+p-1300,bernard-l-schwartz,Bernard L. Schwartz,associate,https://epsteinexposed.com/persons/bernard-l-schwartz,3,False,False
+p-1301,bernard-rapoport,Bernard Rapoport,associate,https://epsteinexposed.com/persons/bernard-rapoport,1,False,False
+p-1302,brian-f-egolf,Brian F. Egolf,associate,https://epsteinexposed.com/persons/brian-f-egolf,1,False,False
+p-1303,billy-g-smith,Billy G. Smith,associate,https://epsteinexposed.com/persons/billy-g-smith,1,False,False
+p-1309,edward-r-broida,Edward R. Broida,associate,https://epsteinexposed.com/persons/edward-r-broida,1,False,False
+p-131,lady-ghislaine,Isabel Maxwell,socialite,https://epsteinexposed.com/persons/lady-ghislaine,215,False,False
+p-1310,frank-zaitshik,Frank Zaitshik,associate,https://epsteinexposed.com/persons/frank-zaitshik,1,False,False
+p-1311,antonio-villaraigosa,Antonio Villaraigosa,associate,https://epsteinexposed.com/persons/antonio-villaraigosa,25,False,False
+p-1312,maryon-davies-lewis,Maryon Davies Lewis,associate,https://epsteinexposed.com/persons/maryon-davies-lewis,1,False,False
+p-1313,oscar-s-wyatt-jr,Oscar S. Wyatt Jr.,associate,https://epsteinexposed.com/persons/oscar-s-wyatt-jr,1,False,False
+p-1314,nolan-h-brunson,Nolan H. Brunson,associate,https://epsteinexposed.com/persons/nolan-h-brunson,1,False,False
+p-1315,earl-iv,EARL IV,associate,https://epsteinexposed.com/persons/earl-iv,2,False,False
+p-132,christine-maxwell,Christine Maxwell,socialite,https://epsteinexposed.com/persons/christine-maxwell,126,False,False
+p-1320,stuart-s-mermelstein,Stuart S. Mermelstein,associate,https://epsteinexposed.com/persons/stuart-s-mermelstein,352,False,False
+p-1323,steve-anthony,Steve Anthony,associate,https://epsteinexposed.com/persons/steve-anthony,1,False,False
+p-1329,mike-edmondson,Mike Edmondson,associate,https://epsteinexposed.com/persons/mike-edmondson,92,False,False
+p-1331,vicky-ward,Vicky Ward,associate,https://epsteinexposed.com/persons/vicky-ward,263,False,False
+p-1335,jerry-goldsmith,Jerry Goldsmith,associate,https://epsteinexposed.com/persons/jerry-goldsmith,60,False,False
+p-1346,jennie-saunders,Jennie Saunders,associate,https://epsteinexposed.com/persons/jennie-saunders,1632,False,False
+p-1356,eric-anderson,Eric Anderson,associate,https://epsteinexposed.com/persons/eric-anderson,5,False,False
+p-1361,billy-barou,Billy Barou,associate,https://epsteinexposed.com/persons/billy-barou,1,False,False
+p-1365,timothy-j-ambrose,Timothy J. Ambrose,associate,https://epsteinexposed.com/persons/timothy-j-ambrose,2,False,False
+p-1366,harry-beller,Harry Beller,business,https://epsteinexposed.com/persons/harry-beller,5248,False,False
+p-137,julie-k-brown,Julie K. Brown,other,https://epsteinexposed.com/persons/julie-k-brown,161,False,False
+p-1371,martha-vazquez,MARTHA VAZQUEZ,associate,https://epsteinexposed.com/persons/martha-vazquez,1,False,False
+p-1373,chris-wagner,Chris Wagner,associate,https://epsteinexposed.com/persons/chris-wagner,6,False,False
+p-1377,gary-johnson,Gary Johnson,associate,https://epsteinexposed.com/persons/gary-johnson,6,False,False
+p-1378,ken-newton,Ken Newton,associate,https://epsteinexposed.com/persons/ken-newton,1,False,False
+p-1379,gavin-maloof,Gavin Maloof,associate,https://epsteinexposed.com/persons/gavin-maloof,1,False,False
+p-1380,anthony-correra,Anthony Correra,business,https://epsteinexposed.com/persons/anthony-correra,1,False,False
+p-1381,richard-l-fisher,Richard L. Fisher,associate,https://epsteinexposed.com/persons/richard-l-fisher,2,False,False
+p-1382,carlos-gallegos-jr,Carlos Gallegos Jr.,associate,https://epsteinexposed.com/persons/carlos-gallegos-jr,1,False,False
+p-1383,gerald-kessler,Gerald Kessler,associate,https://epsteinexposed.com/persons/gerald-kessler,1,False,False
+p-1384,edward-garcia,Edward Garcia,associate,https://epsteinexposed.com/persons/edward-garcia,1,False,False
+p-1385,edmund-healy,Edmund Healy,associate,https://epsteinexposed.com/persons/edmund-healy,1,False,False
+p-1386,maurine-dickey,Maurine Dickey,associate,https://epsteinexposed.com/persons/maurine-dickey,1,False,False
+p-1387,tom-worrell,Tom Worrell,associate,https://epsteinexposed.com/persons/tom-worrell,2,False,False
+p-1388,david-l-stone,David L. Stone,associate,https://epsteinexposed.com/persons/david-l-stone,6,False,False
+p-1389,diana-macarthur,Diana MacArthur,associate,https://epsteinexposed.com/persons/diana-macarthur,1,False,False
+p-139,jeffrey-epstein,Jeffrey Epstein,other,https://epsteinexposed.com/persons/jeffrey-epstein,491008,False,True
+p-1390,john-m-o-quinn,John M O'Quinn,associate,https://epsteinexposed.com/persons/john-m-o-quinn,1,False,False
+p-1391,ahmed-assed,Ahmed Assed,associate,https://epsteinexposed.com/persons/ahmed-assed,1,False,False
+p-1392,tom-rutherford,Tom Rutherford,associate,https://epsteinexposed.com/persons/tom-rutherford,1,False,False
+p-1393,trevor-loy,Trevor Loy,associate,https://epsteinexposed.com/persons/trevor-loy,1,False,False
+p-140,george-stephanopoulos,George Stephanopoulos,celebrity,https://epsteinexposed.com/persons/george-stephanopoulos,53,False,False
+p-1400,alan-greenspan,Alan Greenspan,associate,https://epsteinexposed.com/persons/alan-greenspan,69,False,False
+p-1401,barry-josephson,Barry Josephson,celebrity,https://epsteinexposed.com/persons/barry-josephson,1444,False,False
+p-1402,matt-groening,Matt Groening,celebrity,https://epsteinexposed.com/persons/matt-groening,25,False,False
+p-1403,diana-ross,Diana Ross,celebrity,https://epsteinexposed.com/persons/diana-ross,21,False,False
+p-1404,cameron-diaz,Cameron Diaz,celebrity,https://epsteinexposed.com/persons/cameron-diaz,83,False,False
+p-1405,leonardo-dicaprio,Leonardo DiCaprio,celebrity,https://epsteinexposed.com/persons/leonardo-dicaprio,90,False,False
+p-1406,cate-blanchett,Cate Blanchett,celebrity,https://epsteinexposed.com/persons/cate-blanchett,30,False,False
+p-1408,janice-dickinson,Janice Dickinson,celebrity,https://epsteinexposed.com/persons/janice-dickinson,8,False,False
+p-141,les-moonves,Les Moonves,business,https://epsteinexposed.com/persons/les-moonves,48,False,False
+p-1410,robert-f-kennedy-jr,Robert F. Kennedy Jr.,politician,https://epsteinexposed.com/persons/robert-f-kennedy-jr,34,False,False
+p-1411,john-glenn,John Glenn,politician,https://epsteinexposed.com/persons/john-glenn,16,False,False
+p-1412,chelsea-clinton,Chelsea Clinton,politician,https://epsteinexposed.com/persons/chelsea-clinton,120,False,False
+p-1413,thorbjorn-jagland,Thorbjorn Jagland,politician,https://epsteinexposed.com/persons/thorbjorn-jagland,150,False,False
+p-1414,crown-princess-mette-marit,Crown Princess Mette-Marit,royalty,https://epsteinexposed.com/persons/crown-princess-mette-marit,27,False,False
+p-1415,ira-magaziner,Ira Magaziner,politician,https://epsteinexposed.com/persons/ira-magaziner,22,False,False
+p-1416,howard-lutnick,Howard Lutnick,business,https://epsteinexposed.com/persons/howard-lutnick,188,False,False
+p-1417,steven-tisch,Steven Tisch,business,https://epsteinexposed.com/persons/steven-tisch,342,False,False
+p-1418,eric-schmidt,Eric Schmidt,business,https://epsteinexposed.com/persons/eric-schmidt,259,False,False
+p-1419,nathan-myhrvold,Nathan Myhrvold,business,https://epsteinexposed.com/persons/nathan-myhrvold,2005,False,False
+p-142,demi-moore,Demi Moore,celebrity,https://epsteinexposed.com/persons/demi-moore,75,False,False
+p-1420,john-paulson,John Paulson,business,https://epsteinexposed.com/persons/john-paulson,63,False,False
+p-1421,kathryn-ruemmler,Kathryn Ruemmler,legal,https://epsteinexposed.com/persons/kathryn-ruemmler,8643,True,False
+p-1422,peter-attia,Peter Attia,academic,https://epsteinexposed.com/persons/peter-attia,1677,False,False
+p-1423,mehmet-oz,Dr. Mehmet Oz,celebrity,https://epsteinexposed.com/persons/mehmet-oz,14,False,False
+p-1424,oliver-sacks,Oliver Sacks,academic,https://epsteinexposed.com/persons/oliver-sacks,78,False,False
+p-1425,daniel-dennett,Daniel Dennett,academic,https://epsteinexposed.com/persons/daniel-dennett,153,False,False
+p-1426,sandy-berger,Sandy Berger,politician,https://epsteinexposed.com/persons/sandy-berger,47,False,False
+p-1427,andres-pastrana,Andres Pastrana,politician,https://epsteinexposed.com/persons/andres-pastrana,24,False,False
+p-1428,tim-zagat,Tim Zagat,business,https://epsteinexposed.com/persons/tim-zagat,2085,False,False
+p-1429,nina-zagat,Nina Zagat,business,https://epsteinexposed.com/persons/nina-zagat,165,False,False
+p-143,flavio-briatore,Flavio Briatore,business,https://epsteinexposed.com/persons/flavio-briatore,26,False,False
+p-1430,forest-sawyer,Forrest Sawyer,celebrity,https://epsteinexposed.com/persons/forest-sawyer,7,False,False
+p-1432,katrina-vanden-heuvel,Katrina vanden Heuvel,celebrity,https://epsteinexposed.com/persons/katrina-vanden-heuvel,28,False,False
+p-1433,eileen-guggenheim,Eileen Guggenheim,academic,https://epsteinexposed.com/persons/eileen-guggenheim,213,False,False
+p-1434,warren-spector,Warren Spector,business,https://epsteinexposed.com/persons/warren-spector,50,False,False
+p-1436,frederic-fekkai,Frederic Fekkai,celebrity,https://epsteinexposed.com/persons/frederic-fekkai,1138,False,False
+p-1439,ariane-de-rothschild,Ariane de Rothschild,business,https://epsteinexposed.com/persons/ariane-de-rothschild,4307,False,False
+p-144,michael-jackson,Michael Jackson,celebrity,https://epsteinexposed.com/persons/michael-jackson,262,False,False
+p-1440,walter-cronkite,Walter Cronkite,celebrity,https://epsteinexposed.com/persons/walter-cronkite,29,False,False
+p-1441,soon-yi-previn,Soon-Yi Previn,other,https://epsteinexposed.com/persons/soon-yi-previn,2791,False,False
+p-1442,bill-hammond,Bill Hammond,associate,https://epsteinexposed.com/persons/bill-hammond,411,False,False
+p-1444,jennifer-kalin,Jennifer Kalin,associate,https://epsteinexposed.com/persons/jennifer-kalin,11,False,False
+p-1446,adam-back,Adam Back,business,https://epsteinexposed.com/persons/adam-back,15,False,False
+p-1447,austin-hill,Austin Hill,business,https://epsteinexposed.com/persons/austin-hill,524,False,False
+p-1449,brock-pierce,Brock Pierce,business,https://epsteinexposed.com/persons/brock-pierce,1768,False,False
+p-145,tom-barrack,Tom Barrack,business,https://epsteinexposed.com/persons/tom-barrack,621,False,False
+p-1450,gavin-andresen,Gavin Andresen,business,https://epsteinexposed.com/persons/gavin-andresen,35,False,False
+p-1451,jason-calacanis,Jason Calacanis,business,https://epsteinexposed.com/persons/jason-calacanis,50,False,False
+p-1452,jeremy-rubin,Jeremy Rubin,academic,https://epsteinexposed.com/persons/jeremy-rubin,656,False,False
+p-1453,bryan-bishop,Bryan Bishop,business,https://epsteinexposed.com/persons/bryan-bishop,66,False,False
+p-1454,deepak-chopra,Deepak Chopra,celebrity,https://epsteinexposed.com/persons/deepak-chopra,3370,False,False
+p-1455,josh-harris,Josh Harris,business,https://epsteinexposed.com/persons/josh-harris,449,False,False
+p-1456,marc-rowan,Marc Rowan,business,https://epsteinexposed.com/persons/marc-rowan,360,False,False
+p-1457,todd-boehly,Todd Boehly,business,https://epsteinexposed.com/persons/todd-boehly,75,False,False
+p-1458,john-phelan,John Phelan,politician,https://epsteinexposed.com/persons/john-phelan,1,False,False
+p-1459,martha-stewart,Martha Stewart,celebrity,https://epsteinexposed.com/persons/martha-stewart,334,False,False
+p-146,jean-georges-vongerichten,Jean-Georges Vongerichten,other,https://epsteinexposed.com/persons/jean-georges-vongerichten,4,False,False
+p-1460,al-seckel,Al Seckel,associate,https://epsteinexposed.com/persons/al-seckel,1351,False,False
+p-1461,michael-saylor,Michael Saylor,business,https://epsteinexposed.com/persons/michael-saylor,11,False,False
+p-1462,casey-wasserman,Casey Wasserman,business,https://epsteinexposed.com/persons/casey-wasserman,97,False,False
+p-1463,fred-ehrsam,Fred Ehrsam,business,https://epsteinexposed.com/persons/fred-ehrsam,12,False,False
+p-1465,miroslav-lajcak,Miroslav Lajcak,politician,https://epsteinexposed.com/persons/miroslav-lajcak,208,False,False
+p-1466,jack-lang,Jack Lang,politician,https://epsteinexposed.com/persons/jack-lang,674,False,False
+p-1467,caroline-lang,Caroline Lang,associate,https://epsteinexposed.com/persons/caroline-lang,974,False,False
+p-1468,joanna-rubinstein,Joanna Rubinstein,other,https://epsteinexposed.com/persons/joanna-rubinstein,40,False,False
+p-1469,borge-brende,Borge Brende,business,https://epsteinexposed.com/persons/borge-brende,67,False,False
+p-147,alan-grubman,Alan Grubman,legal,https://epsteinexposed.com/persons/alan-grubman,56,True,False
+p-1470,david-a-ross,David A. Ross,other,https://epsteinexposed.com/persons/david-a-ross,92,False,False
+p-1471,anil-ambani,Anil Ambani,business,https://epsteinexposed.com/persons/anil-ambani,97,False,False
+p-1472,hardeep-singh-puri,Hardeep Singh Puri,politician,https://epsteinexposed.com/persons/hardeep-singh-puri,149,False,False
+p-1473,kevin-rudd,Kevin Rudd,politician,https://epsteinexposed.com/persons/kevin-rudd,185,False,False
+p-1474,masha-drokova,Masha Drokova,business,https://epsteinexposed.com/persons/masha-drokova,1622,False,False
+p-1475,steven-sinofsky,Steven Sinofsky,business,https://epsteinexposed.com/persons/steven-sinofsky,1388,False,False
+p-1476,mark-zuckerberg,Mark Zuckerberg,business,https://epsteinexposed.com/persons/mark-zuckerberg,261,False,False
+p-1478,murray-gell-mann,Murray Gell-Mann,academic,https://epsteinexposed.com/persons/murray-gell-mann,132,False,False
+p-1479,nicholas-negroponte,Nicholas Negroponte,academic,https://epsteinexposed.com/persons/nicholas-negroponte,162,False,False
+p-148,steven-spielberg,Steven Spielberg,celebrity,https://epsteinexposed.com/persons/steven-spielberg,81,False,False
+p-1480,richard-dawkins,Richard Dawkins,academic,https://epsteinexposed.com/persons/richard-dawkins,374,False,False
+p-1481,stephen-kosslyn,Stephen Kosslyn,academic,https://epsteinexposed.com/persons/stephen-kosslyn,868,False,False
+p-1482,howard-gardner,Howard Gardner,academic,https://epsteinexposed.com/persons/howard-gardner,342,False,False
+p-1483,nicholas-christakis,Nicholas Christakis,academic,https://epsteinexposed.com/persons/nicholas-christakis,173,False,False
+p-1484,david-gelernter,David Gelernter,academic,https://epsteinexposed.com/persons/david-gelernter,333,False,False
+p-1485,corina-tarnita,Corina Tarnita,academic,https://epsteinexposed.com/persons/corina-tarnita,162,False,False
+p-1486,leon-botstein,Leon Botstein,academic,https://epsteinexposed.com/persons/leon-botstein,2467,False,False
+p-1487,nathan-wolfe,Nathan Wolfe,academic,https://epsteinexposed.com/persons/nathan-wolfe,547,False,False
+p-1488,mark-tramo,Mark Tramo,academic,https://epsteinexposed.com/persons/mark-tramo,1245,False,False
+p-1489,jack-horner,Jack Horner,academic,https://epsteinexposed.com/persons/jack-horner,252,False,False
+p-149,henry-kissinger,Henry Kissinger,politician,https://epsteinexposed.com/persons/henry-kissinger,240,False,False
+p-1490,antonio-damasio,Antonio Damasio,academic,https://epsteinexposed.com/persons/antonio-damasio,81,False,False
+p-1491,frank-wilczek,Frank Wilczek,academic,https://epsteinexposed.com/persons/frank-wilczek,216,False,False
+p-1492,kip-thorne,Kip Thorne,academic,https://epsteinexposed.com/persons/kip-thorne,70,False,False
+p-1493,christof-koch,Christof Koch,academic,https://epsteinexposed.com/persons/christof-koch,109,False,False
+p-1494,gerald-sussman,Gerald Sussman,academic,https://epsteinexposed.com/persons/gerald-sussman,42,False,False
+p-1495,david-gross,David Gross,academic,https://epsteinexposed.com/persons/david-gross,104,False,False
+p-1496,gerard-t-hooft,Gerard 't Hooft,academic,https://epsteinexposed.com/persons/gerard-t-hooft,27,False,False
+p-1497,elie-wiesel,Elie Wiesel,academic,https://epsteinexposed.com/persons/elie-wiesel,37,False,False
+p-1499,mira-nair,Mira Nair,celebrity,https://epsteinexposed.com/persons/mira-nair,12,False,False
+p-150,tiffany-gramza,Tiffany Gramza,associate,https://epsteinexposed.com/persons/tiffany-gramza,1,False,False
+p-1500,larry-page,Larry Page,business,https://epsteinexposed.com/persons/larry-page,340,False,False
+p-1501,bernie-steinberg,Bernie Steinberg,academic,https://epsteinexposed.com/persons/bernie-steinberg,1,False,False
+p-1502,alastair-campbell,Alastair Campbell,politician,https://epsteinexposed.com/persons/alastair-campbell,23,False,False
+p-1503,melanie-walker,Melanie Walker,academic,https://epsteinexposed.com/persons/melanie-walker,24,False,False
+p-1504,boris-nikolic,Boris Nikolic,academic,https://epsteinexposed.com/persons/boris-nikolic,13684,False,False
+p-1505,casey-tegreene,Casey Tegreene,business,https://epsteinexposed.com/persons/casey-tegreene,11,False,False
+p-1506,sultan-ahmed-bin-sulayem,Sultan Ahmed bin Sulayem,business,https://epsteinexposed.com/persons/sultan-ahmed-bin-sulayem,4532,False,False
+p-1507,amir-elichai,Amir Elichai,business,https://epsteinexposed.com/persons/amir-elichai,59,False,False
+p-1508,pinchas-buchris,Pinchas Buchris,military-intelligence,https://epsteinexposed.com/persons/pinchas-buchris,14,False,False
+p-1509,karyna-shuliak,Karyna Shuliak,associate,https://epsteinexposed.com/persons/karyna-shuliak,31503,False,False
+p-151,jean-marie-le-pen,Jean-Marie Le Pen,politician,https://epsteinexposed.com/persons/jean-marie-le-pen,3,False,False
+p-1510,mona-juul,Mona Juul,politician,https://epsteinexposed.com/persons/mona-juul,51,False,False
+p-1511,christian-kjaer,Christian Kjaer,associate,https://epsteinexposed.com/persons/christian-kjaer,31,False,False
+p-1512,ro-khanna,Ro Khanna,politician,https://epsteinexposed.com/persons/ro-khanna,8,False,False
+p-1513,thomas-massie,Thomas Massie,politician,https://epsteinexposed.com/persons/thomas-massie,6,False,False
+p-1514,bella-klein,Bella Klein,associate,https://epsteinexposed.com/persons/bella-klein,17384,False,False
+p-1515,natalya-malyshev,Natalya Malyshev,associate,https://epsteinexposed.com/persons/natalya-malyshev,1,False,False
+p-1516,ruslana-korshunova,Ruslana Korshunova,other,https://epsteinexposed.com/persons/ruslana-korshunova,4,False,False
+p-1518,lance-calloway,Lance Calloway,associate,https://epsteinexposed.com/persons/lance-calloway,71,False,False
+p-152,david-copperfield,David Copperfield,celebrity,https://epsteinexposed.com/persons/david-copperfield,364,False,False
+p-1523,billy-dimauro,Billy Dimauro,associate,https://epsteinexposed.com/persons/billy-dimauro,3,False,False
+p-1525,jim-worden,Jim Worden,associate,https://epsteinexposed.com/persons/jim-worden,2,False,False
+p-153,tony-randall,Tony Randall,celebrity,https://epsteinexposed.com/persons/tony-randall,14,False,False
+p-1531,hillary-clinton,Hillary Clinton,politician,https://epsteinexposed.com/persons/hillary-clinton,1251,False,False
+p-1532,ben-goertzel,Ben Goertzel,academic,https://epsteinexposed.com/persons/ben-goertzel,860,False,False
+p-1533,itamar-arel,Itamar Arel,academic,https://epsteinexposed.com/persons/itamar-arel,58,False,False
+p-1534,stacey-plaskett,Stacey Plaskett,politician,https://epsteinexposed.com/persons/stacey-plaskett,156,False,False
+p-1535,sebastian-kurz,Sebastian Kurz,politician,https://epsteinexposed.com/persons/sebastian-kurz,6,False,False
+p-1539,jennifer-jacquet,Jennifer Jacquet,academic,https://epsteinexposed.com/persons/jennifer-jacquet,265,False,False
+p-154,minnie-driver,Minnie Driver,celebrity,https://epsteinexposed.com/persons/minnie-driver,1,False,False
+p-1541,paolo-zampolli,Paolo Zampolli,associate,https://epsteinexposed.com/persons/paolo-zampolli,7,False,False
+p-1542,giuseppe-bersani,Giuseppe Bersani,academic,https://epsteinexposed.com/persons/giuseppe-bersani,100,False,False
+p-1543,amy-sacco,Amy Sacco,socialite,https://epsteinexposed.com/persons/amy-sacco,51,False,False
+p-1544,anthony-scaramucci,Anthony Scaramucci,politician,https://epsteinexposed.com/persons/anthony-scaramucci,64,False,False
+p-1545,arda-beskardes,Arda Beskardes,legal,https://epsteinexposed.com/persons/arda-beskardes,715,True,False
+p-1546,bran-ferren,Bran Ferren,business,https://epsteinexposed.com/persons/bran-ferren,60,False,False
+p-1547,bruce-moskowitz,Bruce Moskowitz,other,https://epsteinexposed.com/persons/bruce-moskowitz,1253,False,False
+p-1548,cathy-alexander,Cathy Alexander,associate,https://epsteinexposed.com/persons/cathy-alexander,70,False,False
+p-1549,eduardo-robles,Eduardo Robles,business,https://epsteinexposed.com/persons/eduardo-robles,126,False,False
+p-155,bob-weinstein,Bob Weinstein,business,https://epsteinexposed.com/persons/bob-weinstein,12,False,False
+p-1550,eduardo-teodorani,Eduardo Teodorani,business,https://epsteinexposed.com/persons/eduardo-teodorani,1147,False,False
+p-1551,edward-jay-epstein,Edward Jay Epstein,academic,https://epsteinexposed.com/persons/edward-jay-epstein,353,False,False
+p-1552,george-hw-bush,George H.W. Bush,politician,https://epsteinexposed.com/persons/george-hw-bush,240,False,False
+p-1553,gusneme-dalce,Gusneme Dalce,associate,https://epsteinexposed.com/persons/gusneme-dalce,63,False,False
+p-1554,ira-b-lamster,Ira B. Lamster,academic,https://epsteinexposed.com/persons/ira-b-lamster,181,False,False
+p-1555,ivanka-trump,Ivanka Trump,politician,https://epsteinexposed.com/persons/ivanka-trump,174,False,False
+p-1556,mark-landon,Mark Landon,academic,https://epsteinexposed.com/persons/mark-landon,6,False,False
+p-1557,melania-trump,Melania Trump,politician,https://epsteinexposed.com/persons/melania-trump,68,False,False
+p-1558,mitchell-webber,Mitchell Webber,legal,https://epsteinexposed.com/persons/mitchell-webber,2,True,False
+p-156,harvey-weinstein,Harvey Weinstein,business,https://epsteinexposed.com/persons/harvey-weinstein,558,False,False
+p-1560,ramon-linderman,Ramon Linderman,associate,https://epsteinexposed.com/persons/ramon-linderman,18,False,False
+p-1561,robin-leach,Robin Leach,celebrity,https://epsteinexposed.com/persons/robin-leach,31,False,False
+p-1563,ted-j-kaptchuk,Ted J. Kaptchuk,academic,https://epsteinexposed.com/persons/ted-j-kaptchuk,259,False,False
+p-1565,william-di-mauro,William Di Mauro,associate,https://epsteinexposed.com/persons/william-di-mauro,3,False,False
+p-1566,zubair-khan,Zubair Khan,business,https://epsteinexposed.com/persons/zubair-khan,153,False,False
+p-1567,joe-pagano,Joe Pagano,business,https://epsteinexposed.com/persons/joe-pagano,1162,False,False
+p-1568,joel-pashcow,Joel Pashcow,business,https://epsteinexposed.com/persons/joel-pashcow,49,False,False
+p-1569,linda-pinto,Linda Pinto,associate,https://epsteinexposed.com/persons/linda-pinto,968,False,False
+p-157,phil-collins,Phil Collins,celebrity,https://epsteinexposed.com/persons/phil-collins,32,False,False
+p-1570,nina-keita,Nina Keita,associate,https://epsteinexposed.com/persons/nina-keita,415,False,False
+p-1571,steve-miller,Steve Miller,academic,https://epsteinexposed.com/persons/steve-miller,21,False,False
+p-1573,alesia-riabenkova,Alesia Riabenkova,other,https://epsteinexposed.com/persons/alesia-riabenkova,3,False,False
+p-1574,andr-balazs,André Balazs,other,https://epsteinexposed.com/persons/andr-balazs,4,False,False
+p-1576,andy-biggs,Andy Biggs,politician,https://epsteinexposed.com/persons/andy-biggs,7,False,False
+p-1577,ann-rodriguez,Ann Rodriguez,associate,https://epsteinexposed.com/persons/ann-rodriguez,4622,False,False
+p-1578,ann-wojcicki,Ann Wojcicki,business,https://epsteinexposed.com/persons/ann-wojcicki,3,False,False
+p-1579,antoine-verglas,Antoine Verglas,other,https://epsteinexposed.com/persons/antoine-verglas,516,False,False
+p-158,carly-simon,Carly Simon,celebrity,https://epsteinexposed.com/persons/carly-simon,9,False,False
+p-1580,arline-m-toylo,Arline M. Toylo,other,https://epsteinexposed.com/persons/arline-m-toylo,9,False,False
+p-1581,barnaby-marsh,Barnaby Marsh,other,https://epsteinexposed.com/persons/barnaby-marsh,2356,False,False
+p-1582,basillia-morales-mercado,Basillia Morales-Mercado,associate,https://epsteinexposed.com/persons/basillia-morales-mercado,26,False,False
+p-1583,bill-berkman,Bill Berkman,business,https://epsteinexposed.com/persons/bill-berkman,28,False,False
+p-1584,bobby-kotick,Bobby Kotick,business,https://epsteinexposed.com/persons/bobby-kotick,148,False,False
+p-1585,brian-vickers,Brian Vickers,celebrity,https://epsteinexposed.com/persons/brian-vickers,110,False,False
+p-1586,carlos-rodriquez,Carlos Rodriquez,associate,https://epsteinexposed.com/persons/carlos-rodriquez,24,False,False
+p-1587,carluz-toylo,Carluz Toylo,associate,https://epsteinexposed.com/persons/carluz-toylo,1423,False,False
+p-1588,carmen-rodgers,Carmen Rodgers,associate,https://epsteinexposed.com/persons/carmen-rodgers,6,False,False
+p-159,bob-wright,Bob Wright,business,https://epsteinexposed.com/persons/bob-wright,4,False,False
+p-1590,cecilia-steen-duplicate,Cecilia Steen,associate,https://epsteinexposed.com/persons/cecilia-steen-duplicate,141,False,False
+p-1591,charles-althorp,Charles Althorp,other,https://epsteinexposed.com/persons/charles-althorp,3,False,False
+p-1592,christopher-sheehan,Christopher Sheehan,associate,https://epsteinexposed.com/persons/christopher-sheehan,36,False,False
+p-1593,clarence-thomas,Clarence Thomas,other,https://epsteinexposed.com/persons/clarence-thomas,31,False,False
+p-1594,cuthbert-titre,Cuthbert Titre,other,https://epsteinexposed.com/persons/cuthbert-titre,98,False,False
+p-1595,daniel-siad,Daniel Siad,associate,https://epsteinexposed.com/persons/daniel-siad,1755,False,False
+p-1596,danny-vicars,Danny Vicars,associate,https://epsteinexposed.com/persons/danny-vicars,1081,False,False
+p-1597,daphne-wallace,Daphne Wallace,associate,https://epsteinexposed.com/persons/daphne-wallace,11321,False,False
+p-1598,david-mitchell,David Mitchell,business,https://epsteinexposed.com/persons/david-mitchell,7735,False,False
+p-1599,david-stern,David Stern,other,https://epsteinexposed.com/persons/david-stern,6002,False,False
+p-160,peter-marino,Peter Marino,other,https://epsteinexposed.com/persons/peter-marino,49,False,False
+p-1601,dick-cavett,Dick Cavett,celebrity,https://epsteinexposed.com/persons/dick-cavett,688,False,False
+p-1602,dimitar-sasselov,Dimitar Sasselov,academic,https://epsteinexposed.com/persons/dimitar-sasselov,28,False,False
+p-1603,dupson-donissaint,Dupson Donissaint,associate,https://epsteinexposed.com/persons/dupson-donissaint,91,False,False
+p-1604,edward-roed-larsen,Edward Roed Larsen,other,https://epsteinexposed.com/persons/edward-roed-larsen,19,False,False
+p-1605,emad-hanna,Emad Hanna,associate,https://epsteinexposed.com/persons/emad-hanna,3881,False,False
+p-1606,emma-roed-larsen,Emma Roed Larsen,other,https://epsteinexposed.com/persons/emma-roed-larsen,7,False,False
+p-1607,erika-kellerhals,Erika Kellerhals,legal,https://epsteinexposed.com/persons/erika-kellerhals,3728,True,False
+p-1608,frank-gehry,Frank Gehry,other,https://epsteinexposed.com/persons/frank-gehry,104,False,False
+p-161,vera-wang,Vera Wang,business,https://epsteinexposed.com/persons/vera-wang,453,False,False
+p-1610,gerry-francis,Gerry Francis,associate,https://epsteinexposed.com/persons/gerry-francis,49,False,False
+p-1611,greg-wyler,Greg Wyler,other,https://epsteinexposed.com/persons/greg-wyler,1116,False,False
+p-1612,guy-vicars,Guy Vicars,other,https://epsteinexposed.com/persons/guy-vicars,79,False,False
+p-1613,harry-fisch,Harry Fisch,academic,https://epsteinexposed.com/persons/harry-fisch,411,False,False
+p-1614,hassanal-bolkiah,Hassanal Bolkiah,other,https://epsteinexposed.com/persons/hassanal-bolkiah,6,False,False
+p-1615,hilian-bedminister,Hilian Bedminister,associate,https://epsteinexposed.com/persons/hilian-bedminister,21,False,False
+p-1616,jamie-foxx,Jamie Foxx,celebrity,https://epsteinexposed.com/persons/jamie-foxx,26,False,False
+p-1617,jeanne-brennan-wiebracht,Jeanne Brennan Wiebracht,associate,https://epsteinexposed.com/persons/jeanne-brennan-wiebracht,352,False,False
+p-1618,jeffery-a-martin,Jeffery A. Martin,academic,https://epsteinexposed.com/persons/jeffery-a-martin,57,False,False
+p-1619,jeremy-cheung,Jeremy Cheung,other,https://epsteinexposed.com/persons/jeremy-cheung,1,False,False
+p-162,donna-karan,Donna Karan,business,https://epsteinexposed.com/persons/donna-karan,73,False,False
+p-1620,john-amerling,John Amerling,other,https://epsteinexposed.com/persons/john-amerling,21,False,False
+p-1621,john-podesta,John Podesta,associate,https://epsteinexposed.com/persons/john-podesta,25,False,False
+p-1622,kathy-lindeman,Kathy Lindeman,other,https://epsteinexposed.com/persons/kathy-lindeman,6,False,False
+p-1623,kenneth-mapp,Kenneth Mapp,politician,https://epsteinexposed.com/persons/kenneth-mapp,41,False,False
+p-1624,kimbal-musk,Kimbal Musk,business,https://epsteinexposed.com/persons/kimbal-musk,134,False,False
+p-1626,luciano-jojo-fontanilla,Luciano Jojo Fontanilla,associate,https://epsteinexposed.com/persons/luciano-jojo-fontanilla,1240,False,False
+p-1628,matthew-mellon,Matthew Mellon,business,https://epsteinexposed.com/persons/matthew-mellon,9,False,False
+p-1629,merwin-de-la-cruz,Merwin de la Cruz,associate,https://epsteinexposed.com/persons/merwin-de-la-cruz,8089,False,False
+p-163,simon-le-bon,Simon Le Bon,celebrity,https://epsteinexposed.com/persons/simon-le-bon,1,False,False
+p-1631,michelle-fern-saipher,Michelle Fern Saipher,other,https://epsteinexposed.com/persons/michelle-fern-saipher,28,False,False
+p-1632,misha-gramanov,Misha Gramanov,other,https://epsteinexposed.com/persons/misha-gramanov,1,False,False
+p-1634,neri-oxman,Neri Oxman,academic,https://epsteinexposed.com/persons/neri-oxman,192,False,False
+p-1635,nicholas-ribis,Nicholas Ribis,business,https://epsteinexposed.com/persons/nicholas-ribis,1928,False,False
+p-1636,onel-pierressaint,Onel Pierressaint,associate,https://epsteinexposed.com/persons/onel-pierressaint,14,False,False
+p-1637,paul-krassner,Paul Krassner,other,https://epsteinexposed.com/persons/paul-krassner,401,False,False
+p-1638,perry-bard,Perry Bard,other,https://epsteinexposed.com/persons/perry-bard,414,False,False
+p-1639,peter-st-omer,Peter St. Omer,associate,https://epsteinexposed.com/persons/peter-st-omer,71,False,False
+p-1640,pierre-james,Pierre James,associate,https://epsteinexposed.com/persons/pierre-james,1,False,False
+p-1641,reyna-amparo,Reyna Amparo,associate,https://epsteinexposed.com/persons/reyna-amparo,45,False,False
+p-1642,richard-axel,Richard Axel,academic,https://epsteinexposed.com/persons/richard-axel,880,False,False
+p-1643,richard-joslin,Richard Joslin,business,https://epsteinexposed.com/persons/richard-joslin,4610,False,False
+p-1646,ron-altbach,Ron Altbach,business,https://epsteinexposed.com/persons/ron-altbach,40,False,False
+p-1647,roy-romney,Roy Romney,associate,https://epsteinexposed.com/persons/roy-romney,29,False,False
+p-1648,sammy-sosa,Sammy Sosa,other,https://epsteinexposed.com/persons/sammy-sosa,5,False,False
+p-1649,sheridan-elizee,Sheridan Elizee,associate,https://epsteinexposed.com/persons/sheridan-elizee,19,False,False
+p-165,john-cleese,John Cleese,celebrity,https://epsteinexposed.com/persons/john-cleese,12,False,False
+p-1650,simona-petreike,Simona Petreike,associate,https://epsteinexposed.com/persons/simona-petreike,3,False,False
+p-1651,stuart-hameroff,Stuart Hameroff,academic,https://epsteinexposed.com/persons/stuart-hameroff,162,False,False
+p-1652,stuart-pivar,Stuart Pivar,other,https://epsteinexposed.com/persons/stuart-pivar,62,False,False
+p-1653,tancredi-marchiolo,Tancredi Marchiolo,associate,https://epsteinexposed.com/persons/tancredi-marchiolo,1148,False,False
+p-1655,tom-mcmillen,Tom McMillen,politician,https://epsteinexposed.com/persons/tom-mcmillen,8,False,False
+p-1656,tommy-mottola,Tommy Mottola,business,https://epsteinexposed.com/persons/tommy-mottola,712,False,False
+p-1657,una-pascal,Una Pascal,other,https://epsteinexposed.com/persons/una-pascal,368,False,False
+p-1658,vanessa-von-bismarck,Vanessa von Bismarck,other,https://epsteinexposed.com/persons/vanessa-von-bismarck,1,False,False
+p-1659,wallace-cunningham,Wallace Cunningham,other,https://epsteinexposed.com/persons/wallace-cunningham,84,False,False
+p-166,liz-hurley,Elizabeth Hurley,celebrity,https://epsteinexposed.com/persons/liz-hurley,6,False,False
+p-1660,william-elkus,William Elkus,other,https://epsteinexposed.com/persons/william-elkus,124,False,False
+p-1661,dean-kamen,Dean Kamen,business,https://epsteinexposed.com/persons/dean-kamen,733,False,False
+p-1662,stephanie-remington,Stephanie Remington,associate,https://epsteinexposed.com/persons/stephanie-remington,1639,False,False
+p-1663,glen-dubin,Glen Dubin,business,https://epsteinexposed.com/persons/glen-dubin,1137,False,False
+p-1664,ron-desantis,Ron DeSantis,politician,https://epsteinexposed.com/persons/ron-desantis,52,False,False
+p-1665,jacqui-safra,Jacqui Safra,business,https://epsteinexposed.com/persons/jacqui-safra,82,False,False
+p-1666,jean-doumanian,Jean Doumanian,business,https://epsteinexposed.com/persons/jean-doumanian,44,False,False
+p-1667,adam-perry-lang,Adam Perry Lang,celebrity,https://epsteinexposed.com/persons/adam-perry-lang,48,False,False
+p-1669,barry-berke,Barry H. Berke,legal,https://epsteinexposed.com/persons/barry-berke,4,True,False
+p-167,larry-gagosian,Larry Gagosian,business,https://epsteinexposed.com/persons/larry-gagosian,214,False,False
+p-1670,nicholas-tartaglione,Nicholas Tartaglione,other,https://epsteinexposed.com/persons/nicholas-tartaglione,137,False,False
+p-1674,lester-pollack,Lester Pollack,business,https://epsteinexposed.com/persons/lester-pollack,1,False,False
+p-1676,steve-hanson,Steve Hanson,business,https://epsteinexposed.com/persons/steve-hanson,6582,False,False
+p-1677,charles-johnson,Charles Johnson,other,https://epsteinexposed.com/persons/charles-johnson,6,False,False
+p-1678,arthur-schwartz,Arthur Schwartz,other,https://epsteinexposed.com/persons/arthur-schwartz,8,False,False
+p-1679,ezra-cohen-watnick,Ezra Cohen-Watnick,military-intelligence,https://epsteinexposed.com/persons/ezra-cohen-watnick,5,False,False
+p-168,michael-stroll,Michael Stroll,business,https://epsteinexposed.com/persons/michael-stroll,51,False,False
+p-1680,guo-wengui,Guo Wengui,business,https://epsteinexposed.com/persons/guo-wengui,19,False,False
+p-1681,sana-alajmovic,Sana Alajmovic,business,https://epsteinexposed.com/persons/sana-alajmovic,57,False,False
+p-1682,myla-trestiza,Myla Trestiza,associate,https://epsteinexposed.com/persons/myla-trestiza,799,False,False
+p-1683,barbro-ehnbom,Barbro Ehnbom,business,https://epsteinexposed.com/persons/barbro-ehnbom,1052,False,False
+p-1684,john-jack-kessler,John 'Jack' Kessler,business,https://epsteinexposed.com/persons/john-jack-kessler,148,False,False
+p-1685,gerald-jacobs,Gerald Jacobs,other,https://epsteinexposed.com/persons/gerald-jacobs,4,False,False
+p-1686,david-schoen,David Schoen,legal,https://epsteinexposed.com/persons/david-schoen,559,True,False
+p-1687,felicia-taylor,Felicia Taylor,celebrity,https://epsteinexposed.com/persons/felicia-taylor,297,False,False
+p-1688,ed-razek,Ed Razek,business,https://epsteinexposed.com/persons/ed-razek,48,False,False
+p-1689,zlata-rybarova,Zlata Rybarova,other,https://epsteinexposed.com/persons/zlata-rybarova,21,False,False
+p-169,philip-barden,Philip Barden,associate,https://epsteinexposed.com/persons/philip-barden,95,False,False
+p-1690,shaher-abdulhak,Shaher Abdulhak,business,https://epsteinexposed.com/persons/shaher-abdulhak,480,False,False
+p-1691,francisco-dagostino,Francisco D'Agostino,business,https://epsteinexposed.com/persons/francisco-dagostino,716,False,False
+p-1692,hosain-rahman,Hosain Rahman,business,https://epsteinexposed.com/persons/hosain-rahman,435,False,False
+p-1694,stephen-feinberg,Stephen Feinberg,business,https://epsteinexposed.com/persons/stephen-feinberg,18,False,False
+p-1695,michael-milken,Michael Milken,business,https://epsteinexposed.com/persons/michael-milken,234,False,False
+p-1696,michael-cohen,Michael Cohen,legal,https://epsteinexposed.com/persons/michael-cohen,228,True,False
+p-1697,howard-lorber,Howard Lorber,business,https://epsteinexposed.com/persons/howard-lorber,29,False,False
+p-1698,kevin-warsh,Kevin Warsh,business,https://epsteinexposed.com/persons/kevin-warsh,5,False,False
+p-1699,eliot-spitzer,Eliot Spitzer,politician,https://epsteinexposed.com/persons/eliot-spitzer,116,False,False
+p-170,al-gore,Al Gore,politician,https://epsteinexposed.com/persons/al-gore,532,False,False
+p-1700,patrick-byrne,Patrick Byrne,business,https://epsteinexposed.com/persons/patrick-byrne,11,False,False
+p-1701,keir-starmer,Keir Starmer,politician,https://epsteinexposed.com/persons/keir-starmer,23,False,False
+p-1702,joe-biden,Joe Biden,politician,https://epsteinexposed.com/persons/joe-biden,503,False,False
+p-1703,benjamin-netanyahu,Benjamin Netanyahu,politician,https://epsteinexposed.com/persons/benjamin-netanyahu,536,False,False
+p-1704,george-soros,George Soros,business,https://epsteinexposed.com/persons/george-soros,211,False,False
+p-1705,tucker-carlson,Tucker Carlson,celebrity,https://epsteinexposed.com/persons/tucker-carlson,37,False,False
+p-1706,dick-cheney,Dick Cheney,politician,https://epsteinexposed.com/persons/dick-cheney,134,False,False
+p-1707,jeff-zucker,Jeff Zucker,business,https://epsteinexposed.com/persons/jeff-zucker,23,False,False
+p-1708,kamala-harris,Kamala Harris,politician,https://epsteinexposed.com/persons/kamala-harris,49,False,False
+p-1709,mike-pence,Mike Pence,politician,https://epsteinexposed.com/persons/mike-pence,92,False,False
+p-171,david-rockefeller,David Rockefeller,business,https://epsteinexposed.com/persons/david-rockefeller,58,False,False
+p-1710,jd-vance,JD Vance,politician,https://epsteinexposed.com/persons/jd-vance,18,False,False
+p-1711,marco-rubio,Marco Rubio,politician,https://epsteinexposed.com/persons/marco-rubio,168,False,False
+p-1712,chuck-schumer,Chuck Schumer,politician,https://epsteinexposed.com/persons/chuck-schumer,104,False,False
+p-1713,nancy-pelosi,Nancy Pelosi,politician,https://epsteinexposed.com/persons/nancy-pelosi,142,False,False
+p-1714,adam-schiff,Adam Schiff,politician,https://epsteinexposed.com/persons/adam-schiff,68,False,False
+p-1715,lindsey-graham,Lindsey Graham,politician,https://epsteinexposed.com/persons/lindsey-graham,148,False,False
+p-1716,mike-pompeo,Mike Pompeo,politician,https://epsteinexposed.com/persons/mike-pompeo,103,False,False
+p-1717,mitt-romney,Mitt Romney,politician,https://epsteinexposed.com/persons/mitt-romney,347,False,False
+p-1718,alexandria-ocasio-cortez,Alexandria Ocasio-Cortez,politician,https://epsteinexposed.com/persons/alexandria-ocasio-cortez,27,False,False
+p-172,evelyn-de-rothschild,Evelyn de Rothschild,business,https://epsteinexposed.com/persons/evelyn-de-rothschild,15,False,False
+p-1720,mike-huckabee,Mike Huckabee,politician,https://epsteinexposed.com/persons/mike-huckabee,33,False,False
+p-1721,antony-blinken,Antony Blinken,politician,https://epsteinexposed.com/persons/antony-blinken,12,False,False
+p-1722,gavin-newsom,Gavin Newsom,politician,https://epsteinexposed.com/persons/gavin-newsom,34,False,False
+p-1723,michael-flynn,Michael Flynn,military-intelligence,https://epsteinexposed.com/persons/michael-flynn,270,False,False
+p-1725,monica-lewinsky,Monica Lewinsky,other,https://epsteinexposed.com/persons/monica-lewinsky,154,False,False
+p-1727,alex-jones,Alex Jones,celebrity,https://epsteinexposed.com/persons/alex-jones,23,False,False
+p-1729,nikki-haley,Nikki Haley,politician,https://epsteinexposed.com/persons/nikki-haley,38,False,False
+p-173,nelson-shanks,Nelson Shanks,other,https://epsteinexposed.com/persons/nelson-shanks,13,False,False
+p-1730,hunter-biden,Hunter Biden,other,https://epsteinexposed.com/persons/hunter-biden,97,False,False
+p-1731,jill-biden,Jill Biden,politician,https://epsteinexposed.com/persons/jill-biden,8,False,False
+p-1732,jens-stoltenberg,Jens Stoltenberg,politician,https://epsteinexposed.com/persons/jens-stoltenberg,7,False,False
+p-1733,theresa-may,Theresa May,politician,https://epsteinexposed.com/persons/theresa-may,45,False,False
+p-1737,glenn-straub,Glenn Straub,business,https://epsteinexposed.com/persons/glenn-straub,12,False,False
+p-1738,jared-kushner,Jared Kushner,politician,https://epsteinexposed.com/persons/jared-kushner,241,False,False
+p-1739,stephen-schwarzman,Stephen Schwarzman,business,https://epsteinexposed.com/persons/stephen-schwarzman,61,False,False
+p-174,paul-tudor-jones,Paul Tudor Jones,business,https://epsteinexposed.com/persons/paul-tudor-jones,70,False,False
+p-1740,james-comey,James Comey,legal,https://epsteinexposed.com/persons/james-comey,204,True,False
+p-1741,john-bolton,John Bolton,politician,https://epsteinexposed.com/persons/john-bolton,81,False,False
+p-1742,jeff-sessions,Jeff Sessions,politician,https://epsteinexposed.com/persons/jeff-sessions,176,False,False
+p-1743,merrick-garland,Merrick Garland,legal,https://epsteinexposed.com/persons/merrick-garland,68,True,False
+p-1744,rod-rosenstein,Rod Rosenstein,legal,https://epsteinexposed.com/persons/rod-rosenstein,136,True,False
+p-1745,loretta-lynch,Loretta Lynch,legal,https://epsteinexposed.com/persons/loretta-lynch,20,True,False
+p-1746,eric-holder,Eric Holder,legal,https://epsteinexposed.com/persons/eric-holder,150,True,False
+p-1747,john-brennan,John Brennan,military-intelligence,https://epsteinexposed.com/persons/john-brennan,87,False,False
+p-1748,susan-rice,Susan Rice,politician,https://epsteinexposed.com/persons/susan-rice,119,False,False
+p-1749,mark-meadows,Mark Meadows,politician,https://epsteinexposed.com/persons/mark-meadows,54,False,False
+p-175,henry-kravis,Henry Kravis,business,https://epsteinexposed.com/persons/henry-kravis,95,False,False
+p-1750,kash-patel,Kash Patel,legal,https://epsteinexposed.com/persons/kash-patel,77,True,False
+p-1751,john-ratcliffe,John Ratcliffe,military-intelligence,https://epsteinexposed.com/persons/john-ratcliffe,26,False,False
+p-1753,edward-snowden,Edward Snowden,other,https://epsteinexposed.com/persons/edward-snowden,546,False,False
+p-1754,dan-quayle,Dan Quayle,politician,https://epsteinexposed.com/persons/dan-quayle,32,False,False
+p-1755,paul-ryan,Paul Ryan,politician,https://epsteinexposed.com/persons/paul-ryan,173,False,False
+p-1756,karl-rove,Karl Rove,politician,https://epsteinexposed.com/persons/karl-rove,81,False,False
+p-1757,jamie-raskin,Jamie Raskin,politician,https://epsteinexposed.com/persons/jamie-raskin,14,False,False
+p-1758,nancy-mace,Nancy Mace,politician,https://epsteinexposed.com/persons/nancy-mace,5,False,False
+p-1759,lauren-book,Lauren Book,politician,https://epsteinexposed.com/persons/lauren-book,13,False,False
+p-176,lloyd-blankfein,Lloyd Blankfein,business,https://epsteinexposed.com/persons/lloyd-blankfein,115,False,False
+p-1760,cory-booker,Cory Booker,politician,https://epsteinexposed.com/persons/cory-booker,44,False,False
+p-1761,george-clooney,George Clooney,celebrity,https://epsteinexposed.com/persons/george-clooney,102,False,False
+p-1762,barbra-streisand,Barbra Streisand,celebrity,https://epsteinexposed.com/persons/barbra-streisand,57,False,False
+p-1763,bruce-springsteen,Bruce Springsteen,celebrity,https://epsteinexposed.com/persons/bruce-springsteen,250,False,False
+p-1767,amy-schumer,Amy Schumer,celebrity,https://epsteinexposed.com/persons/amy-schumer,22,False,False
+p-1768,alyssa-milano,Alyssa Milano,celebrity,https://epsteinexposed.com/persons/alyssa-milano,2,False,False
+p-1769,janet-reno,Janet Reno,legal,https://epsteinexposed.com/persons/janet-reno,15,True,False
+p-1770,lisa-monaco,Lisa Monaco,legal,https://epsteinexposed.com/persons/lisa-monaco,17,True,False
+p-1771,ron-paul,Ron Paul,politician,https://epsteinexposed.com/persons/ron-paul,89,False,False
+p-1772,samantha-power,Samantha Power,politician,https://epsteinexposed.com/persons/samantha-power,57,False,False
+p-1773,bobby-slayton,Bobby Slayton,celebrity,https://epsteinexposed.com/persons/bobby-slayton,735,False,False
+p-1774,olivier-colom,Olivier Colom,politician,https://epsteinexposed.com/persons/olivier-colom,1070,False,False
+p-1775,stewart-oldfield,Stewart Oldfield,business,https://epsteinexposed.com/persons/stewart-oldfield,9563,False,False
+p-1776,benjamin-wegg-prosser,Benjamin Wegg-Prosser,business,https://epsteinexposed.com/persons/benjamin-wegg-prosser,46,False,False
+p-1778,daniel-kahneman,Daniel Kahneman,academic,https://epsteinexposed.com/persons/daniel-kahneman,290,False,False
+p-1779,katherine-keating,Katherine Keating,socialite,https://epsteinexposed.com/persons/katherine-keating,1173,False,False
+p-178,alan-greenberg,Alan Greenberg,business,https://epsteinexposed.com/persons/alan-greenberg,280,False,False
+p-1780,sam-jaradeh,Sam Jaradeh,associate,https://epsteinexposed.com/persons/sam-jaradeh,586,False,False
+p-1781,landon-thomas-jr,Landon Thomas Jr.,associate,https://epsteinexposed.com/persons/landon-thomas-jr,1607,False,False
+p-1782,yfke-sturm,Yfke Sturm,associate,https://epsteinexposed.com/persons/yfke-sturm,219,False,False
+p-1783,joseph-thakuria,Joseph Thakuria,academic,https://epsteinexposed.com/persons/joseph-thakuria,457,False,False
+p-1784,gene-kral-sr,Gene Kral Sr.,business,https://epsteinexposed.com/persons/gene-kral-sr,44,False,False
+p-1786,jide-zeitlin,Jide Zeitlin,business,https://epsteinexposed.com/persons/jide-zeitlin,273,False,False
+p-1787,robin-solomon,Robin Solomon,associate,https://epsteinexposed.com/persons/robin-solomon,260,False,False
+p-1789,robert-kuhn,Robert Kuhn,academic,https://epsteinexposed.com/persons/robert-kuhn,881,False,False
+p-179,peter-brant,Peter Brant,business,https://epsteinexposed.com/persons/peter-brant,108,False,False
+p-1790,etienne-binant,Etienne Binant,associate,https://epsteinexposed.com/persons/etienne-binant,362,False,False
+p-1791,dan-dubno,Dan Dubno,business,https://epsteinexposed.com/persons/dan-dubno,416,False,False
+p-1792,simon-winthrop,Simon Winthrop,celebrity,https://epsteinexposed.com/persons/simon-winthrop,12,False,False
+p-1793,ian-osborne,Ian Osborne,business,https://epsteinexposed.com/persons/ian-osborne,3990,False,False
+p-1794,thomas-magnani,Thomas Magnani,academic,https://epsteinexposed.com/persons/thomas-magnani,559,False,False
+p-1795,paula-garrity,Paula Garrity,other,https://epsteinexposed.com/persons/paula-garrity,251,False,False
+p-1797,richard-connaughton,Richard Connaughton,associate,https://epsteinexposed.com/persons/richard-connaughton,7,False,False
+p-1798,dragana-connaughton,Dragana Connaughton,associate,https://epsteinexposed.com/persons/dragana-connaughton,6,False,False
+p-1799,gerald-edelman,Gerald Edelman,academic,https://epsteinexposed.com/persons/gerald-edelman,106,False,False
+p-180,arpad-busson,Arpad Busson,business,https://epsteinexposed.com/persons/arpad-busson,2,False,False
+p-1800,charlie-crist,Charlie Crist,politician,https://epsteinexposed.com/persons/charlie-crist,30,False,False
+p-1801,ted-kaczynski,Ted Kaczynski,other,https://epsteinexposed.com/persons/ted-kaczynski,11,False,False
+p-1802,story-cowles,Story Cowles,associate,https://epsteinexposed.com/persons/story-cowles,3744,False,False
+p-1803,philip-levine,Philip Levine,politician,https://epsteinexposed.com/persons/philip-levine,604,False,False
+p-1804,gordon-brown,Gordon Brown,politician,https://epsteinexposed.com/persons/gordon-brown,116,False,False
+p-1805,francis-jardine-deuss,Francis Jardine-Deuss,associate,https://epsteinexposed.com/persons/francis-jardine-deuss,150,False,False
+p-1806,arnold-paul-prosperi,Arnold Paul Prosperi,legal,https://epsteinexposed.com/persons/arnold-paul-prosperi,12,True,False
+p-1807,conchita-sarnoff,Conchita Sarnoff,other,https://epsteinexposed.com/persons/conchita-sarnoff,106,False,False
+p-1808,christina-pryor,Christina Pryor,military-intelligence,https://epsteinexposed.com/persons/christina-pryor,46,False,False
+p-1809,craig-venter,Craig Venter,academic,https://epsteinexposed.com/persons/craig-venter,231,False,False
+p-181,elle-macpherson,Elle Macpherson,celebrity,https://epsteinexposed.com/persons/elle-macpherson,3,False,False
+p-1810,roman-abramovich,Roman Abramovich,business,https://epsteinexposed.com/persons/roman-abramovich,49,False,False
+p-1811,scott-rothstein,Scott Rothstein,legal,https://epsteinexposed.com/persons/scott-rothstein,1812,True,False
+p-1812,karim-wade,Karim Wade,politician,https://epsteinexposed.com/persons/karim-wade,520,False,False
+p-1813,lyndon-lea,Lyndon Lea,business,https://epsteinexposed.com/persons/lyndon-lea,346,False,False
+p-1814,eric-lander,Eric Lander,academic,https://epsteinexposed.com/persons/eric-lander,411,False,False
+p-1816,dite-anata,Dite Anata,associate,https://epsteinexposed.com/persons/dite-anata,398,False,False
+p-1817,marty-seligman,Marty Seligman,academic,https://epsteinexposed.com/persons/marty-seligman,73,False,False
+p-1818,dangene-mckay-bailey,Dangene McKay-Bailey,business,https://epsteinexposed.com/persons/dangene-mckay-bailey,6,False,False
+p-1819,clint-hope,Clint Hope,other,https://epsteinexposed.com/persons/clint-hope,10,False,False
+p-182,claudia-schiffer,Claudia Schiffer,celebrity,https://epsteinexposed.com/persons/claudia-schiffer,4,False,False
+p-1820,george-reenstra,George Reenstra,business,https://epsteinexposed.com/persons/george-reenstra,331,False,False
+p-1821,dr-steven-r-alexander,Dr. Steven R. Alexander,academic,https://epsteinexposed.com/persons/dr-steven-r-alexander,17,False,False
+p-1822,robert-couri-hay,Robert Couri Hay,socialite,https://epsteinexposed.com/persons/robert-couri-hay,7,False,False
+p-1823,filippo-cassinelli,Filippo Cassinelli,business,https://epsteinexposed.com/persons/filippo-cassinelli,24,False,False
+p-1824,kevin-law,Kevin Law,business,https://epsteinexposed.com/persons/kevin-law,874,False,False
+p-1825,annabelle-neilson,Annabelle Neilson,socialite,https://epsteinexposed.com/persons/annabelle-neilson,182,False,False
+p-1826,giles-deacon,Giles Deacon,socialite,https://epsteinexposed.com/persons/giles-deacon,27,False,False
+p-1827,nicholas-haigh,Nicholas Haigh,other,https://epsteinexposed.com/persons/nicholas-haigh,44,False,False
+p-1828,stefan-kaluzny,Stefan Kaluzny,business,https://epsteinexposed.com/persons/stefan-kaluzny,45,False,False
+p-1829,joshua-kushner,Joshua Kushner,business,https://epsteinexposed.com/persons/joshua-kushner,6,False,False
+p-183,carol-alt,Carol Alt,celebrity,https://epsteinexposed.com/persons/carol-alt,2,False,False
+p-1830,eric-salama,Eric Salama,business,https://epsteinexposed.com/persons/eric-salama,2,False,False
+p-1831,janis-hartley,Janis Hartley,politician,https://epsteinexposed.com/persons/janis-hartley,24,False,False
+p-1832,nick-pritzker,Nick Pritzker,business,https://epsteinexposed.com/persons/nick-pritzker,203,False,False
+p-1833,nicole-miller,Nicole Miller,legal,https://epsteinexposed.com/persons/nicole-miller,47,True,False
+p-1834,marcel-amon-tanoh,Marcel Amon Tanoh,politician,https://epsteinexposed.com/persons/marcel-amon-tanoh,9,False,False
+p-1835,jenna-mulhall-brereton,Jenna Mulhall-Brereton,other,https://epsteinexposed.com/persons/jenna-mulhall-brereton,14,False,False
+p-1836,mazher-mahmood,Mazher Mahmood,other,https://epsteinexposed.com/persons/mazher-mahmood,1,False,False
+p-1837,fay-schlesinger,Fay Schlesinger,other,https://epsteinexposed.com/persons/fay-schlesinger,1,False,False
+p-1838,phillip-diaz,Phillip Diaz,other,https://epsteinexposed.com/persons/phillip-diaz,17,False,False
+p-1839,fang-fang,Fang Fang,business,https://epsteinexposed.com/persons/fang-fang,40,False,False
+p-184,joan-rivers,Joan Rivers,celebrity,https://epsteinexposed.com/persons/joan-rivers,28,False,False
+p-1840,terry-kafka,Terry Kafka,business,https://epsteinexposed.com/persons/terry-kafka,809,False,False
+p-1841,xenia-tchoumitcheva,Xenia Tchoumitcheva,celebrity,https://epsteinexposed.com/persons/xenia-tchoumitcheva,71,False,False
+p-1842,geoffrey-west,Geoffrey West,academic,https://epsteinexposed.com/persons/geoffrey-west,246,False,False
+p-1843,avi-wigderson,Avi Wigderson,academic,https://epsteinexposed.com/persons/avi-wigderson,2,False,False
+p-1844,erez-lieberman,Erez Lieberman,academic,https://epsteinexposed.com/persons/erez-lieberman,20,False,False
+p-1846,david-donoho,David Donoho,academic,https://epsteinexposed.com/persons/david-donoho,6,False,False
+p-1847,mel-slater,Mel Slater,academic,https://epsteinexposed.com/persons/mel-slater,13,False,False
+p-1848,essi-viding,Essi Viding,academic,https://epsteinexposed.com/persons/essi-viding,12,False,False
+p-1849,bert-sakmann,Bert Sakmann,academic,https://epsteinexposed.com/persons/bert-sakmann,2,False,False
+p-185,bob-colacello,Bob Colacello,other,https://epsteinexposed.com/persons/bob-colacello,39,False,False
+p-1850,marc-hauser,Marc Hauser,academic,https://epsteinexposed.com/persons/marc-hauser,341,False,False
+p-1851,charles-harper,Charles Harper,academic,https://epsteinexposed.com/persons/charles-harper,130,False,False
+p-1852,john-cacioppo,John Cacioppo,academic,https://epsteinexposed.com/persons/john-cacioppo,89,False,False
+p-1853,victor-nee,Victor Nee,academic,https://epsteinexposed.com/persons/victor-nee,8,False,False
+p-1854,peter-norvig,Peter Norvig,academic,https://epsteinexposed.com/persons/peter-norvig,45,False,False
+p-1855,jim-coleman,Jim Coleman,other,https://epsteinexposed.com/persons/jim-coleman,56,False,False
+p-1856,patricia-neville,Patricia Neville,other,https://epsteinexposed.com/persons/patricia-neville,68,False,False
+p-1857,alice-jacobs,Alice Jacobs,business,https://epsteinexposed.com/persons/alice-jacobs,139,False,False
+p-1858,scott-denett,Scott Denett,associate,https://epsteinexposed.com/persons/scott-denett,2643,False,False
+p-1859,keith-frankel,Keith Frankel,business,https://epsteinexposed.com/persons/keith-frankel,447,False,False
+p-186,viscount-william-astor,William Astor,socialite,https://epsteinexposed.com/persons/viscount-william-astor,30,False,False
+p-1860,nick-lambros,Nick Lambros,business,https://epsteinexposed.com/persons/nick-lambros,419,False,False
+p-1861,warwick-wicksman,Warwick Wicksman,business,https://epsteinexposed.com/persons/warwick-wicksman,1093,False,False
+p-1862,stephen-caplinger,Stephen Caplinger,other,https://epsteinexposed.com/persons/stephen-caplinger,566,False,False
+p-1864,paul-kedrosky,Paul Kedrosky,other,https://epsteinexposed.com/persons/paul-kedrosky,5,False,False
+p-1865,michael-douglas,Michael Douglas,celebrity,https://epsteinexposed.com/persons/michael-douglas,162,False,False
+p-1866,herbert-allen,Herbert Allen,business,https://epsteinexposed.com/persons/herbert-allen,6,False,False
+p-1867,jordan-dubin,Jordan Dubin,other,https://epsteinexposed.com/persons/jordan-dubin,6,False,False
+p-1868,steven-victor,Steven Victor,business,https://epsteinexposed.com/persons/steven-victor,346,False,False
+p-1869,james-palumbo,James Palumbo,politician,https://epsteinexposed.com/persons/james-palumbo,55,False,False
+p-1870,peter-power,Peter Power,other,https://epsteinexposed.com/persons/peter-power,12,False,False
+p-1871,samuel-klagsbrun,Samuel Klagsbrun,academic,https://epsteinexposed.com/persons/samuel-klagsbrun,4,False,False
+p-1872,mary-small,Mary Small,other,https://epsteinexposed.com/persons/mary-small,1,False,False
+p-1873,charles-edward-small,Charles Edward Small,other,https://epsteinexposed.com/persons/charles-edward-small,1,False,False
+p-1874,john-markoff,John Markoff,other,https://epsteinexposed.com/persons/john-markoff,89,False,False
+p-1875,canning-fok,Canning Fok,business,https://epsteinexposed.com/persons/canning-fok,37,False,False
+p-1876,adam-bly,Adam Bly,academic,https://epsteinexposed.com/persons/adam-bly,1666,False,False
+p-1877,richard-snyder,Richard Snyder,business,https://epsteinexposed.com/persons/richard-snyder,108,False,False
+p-1878,anna-miller,Anna Miller,other,https://epsteinexposed.com/persons/anna-miller,2,False,False
+p-1879,susan-hamblin,Susan Hamblin,associate,https://epsteinexposed.com/persons/susan-hamblin,57,False,False
+p-1880,megane-lemiel,Megane Lemiel,celebrity,https://epsteinexposed.com/persons/megane-lemiel,39,False,False
+p-1881,roger-schank,Roger Schank,academic,https://epsteinexposed.com/persons/roger-schank,1536,False,False
+p-1882,ricardo-salinas-pliego,Ricardo Salinas Pliego,business,https://epsteinexposed.com/persons/ricardo-salinas-pliego,20,False,False
+p-1883,victoria-stodden,Victoria Stodden,academic,https://epsteinexposed.com/persons/victoria-stodden,238,False,False
+p-1884,gary-kerney,Gary Kerney,associate,https://epsteinexposed.com/persons/gary-kerney,5601,False,False
+p-1885,william-riley,William Riley,associate,https://epsteinexposed.com/persons/william-riley,368,False,False
+p-1886,reinaldo-avila-da-silva,Reinaldo Avila da Silva,socialite,https://epsteinexposed.com/persons/reinaldo-avila-da-silva,92,False,False
+p-1887,andrew-mcafee,Andrew McAfee,academic,https://epsteinexposed.com/persons/andrew-mcafee,19,False,False
+p-1888,roy-hodges,Roy Hodges,associate,https://epsteinexposed.com/persons/roy-hodges,1838,False,False
+p-1889,stephanie-hodges,Stephanie Hodges,associate,https://epsteinexposed.com/persons/stephanie-hodges,1551,False,False
+p-189,graydon-carter,Graydon Carter,other,https://epsteinexposed.com/persons/graydon-carter,253,False,False
+p-1890,julian-leese,Julian Leese,associate,https://epsteinexposed.com/persons/julian-leese,283,False,False
+p-1891,douglas-leese,Douglas Leese,associate,https://epsteinexposed.com/persons/douglas-leese,34,False,False
+p-1892,henry-jarecki,Henry Jarecki,associate,https://epsteinexposed.com/persons/henry-jarecki,514,False,False
+p-1893,tenzin-priyadarshi,Tenzin Priyadarshi,academic,https://epsteinexposed.com/persons/tenzin-priyadarshi,68,False,False
+p-1894,louis-freeh,Louis Freeh,legal,https://epsteinexposed.com/persons/louis-freeh,75,True,False
+p-1895,joscha-bach,Joscha Bach,academic,https://epsteinexposed.com/persons/joscha-bach,1267,False,False
+p-1898,sarah-kazemy,Sarah Kazemy,celebrity,https://epsteinexposed.com/persons/sarah-kazemy,33,False,False
+p-1899,reichart-von-wolfsheild,Reichart Von Wolfsheild,associate,https://epsteinexposed.com/persons/reichart-von-wolfsheild,16,False,False
+p-190,david-remnick,David Remnick,other,https://epsteinexposed.com/persons/david-remnick,34,False,False
+p-1900,wendy-martinez,Wendy Martinez,associate,https://epsteinexposed.com/persons/wendy-martinez,167,False,False
+p-1901,julie-taymor,Julie Taymor,celebrity,https://epsteinexposed.com/persons/julie-taymor,248,False,False
+p-1902,tom-melnick,Tom Melnick,associate,https://epsteinexposed.com/persons/tom-melnick,385,False,False
+p-1903,dominic-lawson,Dominic Lawson,associate,https://epsteinexposed.com/persons/dominic-lawson,20,False,False
+p-1904,arun-nanda,Arun Nanda,legal,https://epsteinexposed.com/persons/arun-nanda,18,True,False
+p-1905,shadi-shahrokhi,Shadi Shahrokhi,associate,https://epsteinexposed.com/persons/shadi-shahrokhi,4,False,False
+p-1906,lana-zakocela,Lana Zakocela,associate,https://epsteinexposed.com/persons/lana-zakocela,553,False,False
+p-1907,jonathan-fascitelli,Jonathan Fascitelli,business,https://epsteinexposed.com/persons/jonathan-fascitelli,5,False,False
+p-1909,mehmet-beskardes,Mehmet Beskardes,legal,https://epsteinexposed.com/persons/mehmet-beskardes,2,True,False
+p-191,william-styron,William Styron,other,https://epsteinexposed.com/persons/william-styron,2,False,False
+p-1910,dasha-zhukova,Dasha Zhukova,socialite,https://epsteinexposed.com/persons/dasha-zhukova,67,False,False
+p-1911,trent-steele,Trent Steele,legal,https://epsteinexposed.com/persons/trent-steele,122,True,False
+p-1912,ike-perlmutter,Ike Perlmutter,business,https://epsteinexposed.com/persons/ike-perlmutter,3,False,False
+p-1913,marc-sherman,Marc Sherman,legal,https://epsteinexposed.com/persons/marc-sherman,9,True,False
+p-1914,maritza-vasquez,Maritza Vasquez,associate,https://epsteinexposed.com/persons/maritza-vasquez,34,False,False
+p-1915,hugh-herr,Hugh Herr,academic,https://epsteinexposed.com/persons/hugh-herr,138,False,False
+p-1916,gaddo-cardini,Gaddo Cardini,associate,https://epsteinexposed.com/persons/gaddo-cardini,71,False,False
+p-1917,brad-wechsler,Brad Wechsler,business,https://epsteinexposed.com/persons/brad-wechsler,4576,False,False
+p-1918,guerman-aliev,Guerman Aliev,business,https://epsteinexposed.com/persons/guerman-aliev,8,False,False
+p-1919,sergei-belyakov,Sergei Belyakov,military-intelligence,https://epsteinexposed.com/persons/sergei-belyakov,48,False,False
+p-1920,greg-bledsoe,Greg Bledsoe,other,https://epsteinexposed.com/persons/greg-bledsoe,9,False,False
+p-1921,rodney-slater,Rodney Slater,politician,https://epsteinexposed.com/persons/rodney-slater,16,False,False
+p-1922,gayle-smith,Gayle Smith,politician,https://epsteinexposed.com/persons/gayle-smith,5,False,False
+p-1923,jim-kennedy,Jim Kennedy,associate,https://epsteinexposed.com/persons/jim-kennedy,35,False,False
+p-1924,eric-nonacs,Eric Nonacs,associate,https://epsteinexposed.com/persons/eric-nonacs,11,False,False
+p-1925,laura-wasserman,Laura Wasserman,associate,https://epsteinexposed.com/persons/laura-wasserman,3,False,False
+p-1926,david-mullen,David Mullen,associate,https://epsteinexposed.com/persons/david-mullen,57,False,False
+p-1927,neal-kassell,Neal Kassell,academic,https://epsteinexposed.com/persons/neal-kassell,48,False,False
+p-1928,jackie-kalin,Jackie Kalin,associate,https://epsteinexposed.com/persons/jackie-kalin,20,False,False
+p-1929,mark-kaminski,Mark Kaminski,other,https://epsteinexposed.com/persons/mark-kaminski,4,False,False
+p-193,mandy-ellison,Mandy Ellison,associate,https://epsteinexposed.com/persons/mandy-ellison,11,False,False
+p-1930,carl-sputh,Carl Sputh,associate,https://epsteinexposed.com/persons/carl-sputh,3,False,False
+p-1931,melanie-spinella,Melanie Spinella,staff,https://epsteinexposed.com/persons/melanie-spinella,2571,False,False
+p-1932,james-ce,James Ce,associate,https://epsteinexposed.com/persons/james-ce,517,False,False
+p-1933,ashley-hull,Ashley Hull,associate,https://epsteinexposed.com/persons/ashley-hull,391,False,False
+p-1935,louella-rabuyo,Louella Rabuyo,associate,https://epsteinexposed.com/persons/louella-rabuyo,68,False,False
+p-1936,jennifer-turner,Jennifer Turner,associate,https://epsteinexposed.com/persons/jennifer-turner,15,False,False
+p-1937,ed-boyden,Ed Boyden,academic,https://epsteinexposed.com/persons/ed-boyden,952,False,False
+p-1938,nili-priell,Nili Priell,associate,https://epsteinexposed.com/persons/nili-priell,2722,False,False
+p-1939,david-gergen,David Gergen,politician,https://epsteinexposed.com/persons/david-gergen,744,False,False
+p-194,mark-getty,Mark Getty,business,https://epsteinexposed.com/persons/mark-getty,11,False,False
+p-1940,gino-yu,Gino Yu,academic,https://epsteinexposed.com/persons/gino-yu,1069,False,False
+p-1941,kathryn-sigismund,Kathryn Sigismund,associate,https://epsteinexposed.com/persons/kathryn-sigismund,664,False,False
+p-1943,hind-alowais,Hind Alowais,associate,https://epsteinexposed.com/persons/hind-alowais,447,False,False
+p-1944,donna-air,Donna Air,celebrity,https://epsteinexposed.com/persons/donna-air,219,False,False
+p-1946,bebe-avdiu,Bebe Avdiu,associate,https://epsteinexposed.com/persons/bebe-avdiu,3228,False,False
+p-1947,dave-rodgers,David Rodgers,associate,https://epsteinexposed.com/persons/dave-rodgers,1324,False,False
+p-1948,marius-fortelni,Marius Fortelni,other,https://epsteinexposed.com/persons/marius-fortelni,34,False,False
+p-1949,eva-dichand,Eva Dichand,business,https://epsteinexposed.com/persons/eva-dichand,17,False,False
+p-195,alberto-pinto,Alberto Pinto,other,https://epsteinexposed.com/persons/alberto-pinto,888,False,False
+p-1950,francis-derby,Francis Derby,associate,https://epsteinexposed.com/persons/francis-derby,977,False,False
+p-1951,catherine-schmid-maybach,Catherine Schmid-Maybach,other,https://epsteinexposed.com/persons/catherine-schmid-maybach,1,False,False
+p-1953,rupert-sheldrake,Rupert Sheldrake,academic,https://epsteinexposed.com/persons/rupert-sheldrake,251,False,False
+p-1954,polina-sikorska,Polina Sikorska,associate,https://epsteinexposed.com/persons/polina-sikorska,71,False,False
+p-1959,celina-dubin,Celina Dubin,social,https://epsteinexposed.com/persons/celina-dubin,1,False,False
+p-196,stavros-niarchos,Stavros Niarchos IV,socialite,https://epsteinexposed.com/persons/stavros-niarchos,8,False,False
+p-1961,michael-liffman,Michael Liffman,other,https://epsteinexposed.com/persons/michael-liffman,2,False,False
+p-1962,pete-rathgeb,Pete Rathgeb,staff,https://epsteinexposed.com/persons/pete-rathgeb,8,False,False
+p-1964,tatiana-kovylina,Tatiana Kovylina,social,https://epsteinexposed.com/persons/tatiana-kovylina,3,False,False
+p-1965,ryan-dionne,Ryan Dionne,associate,https://epsteinexposed.com/persons/ryan-dionne,71,False,False
+p-1966,vahe-stepanian,Vahe Stepanian,business,https://epsteinexposed.com/persons/vahe-stepanian,6107,False,False
+p-1967,natalia-molotkova,Natalia Molotkova,associate,https://epsteinexposed.com/persons/natalia-molotkova,6851,False,False
+p-1968,daniel-sabba,Daniel Sabba,business,https://epsteinexposed.com/persons/daniel-sabba,3335,False,False
+p-1969,eileen-alexanderson,Eileen Alexanderson,business,https://epsteinexposed.com/persons/eileen-alexanderson,5166,False,False
+p-197,gianni-agnelli,Gianni Agnelli,business,https://epsteinexposed.com/persons/gianni-agnelli,7,False,False
+p-1970,tazia-smith,Tazia Smith,business,https://epsteinexposed.com/persons/tazia-smith,4456,False,False
+p-1971,amanda-kirby,Amanda Kirby,business,https://epsteinexposed.com/persons/amanda-kirby,1072,False,False
+p-1972,cynthia-rodriguez,Cynthia Rodriguez,business,https://epsteinexposed.com/persons/cynthia-rodriguez,2183,False,False
+p-1973,jj-litchford,JJ Litchford,business,https://epsteinexposed.com/persons/jj-litchford,436,False,False
+p-1974,eric-roth-iji,Eric Roth,business,https://epsteinexposed.com/persons/eric-roth-iji,5243,False,False
+p-1975,paul-s-barrett,Paul Barrett,business,https://epsteinexposed.com/persons/paul-s-barrett,917,False,False
+p-1976,clare-probert,Clare Probert,associate,https://epsteinexposed.com/persons/clare-probert,936,False,False
+p-1977,bradley-gillin,Bradley Gillin,business,https://epsteinexposed.com/persons/bradley-gillin,2313,False,False
+p-1978,brigid-macias,Brigid Macias,business,https://epsteinexposed.com/persons/brigid-macias,40,False,False
+p-1979,martin-zeman,Martin Zeman,business,https://epsteinexposed.com/persons/martin-zeman,1433,False,False
+p-198,nat-rothschild,Nat Rothschild,business,https://epsteinexposed.com/persons/nat-rothschild,16,False,False
+p-1980,chip-packard,Chip Packard,business,https://epsteinexposed.com/persons/chip-packard,89,False,False
+p-1981,caroline-kitidis,Caroline Kitidis,business,https://epsteinexposed.com/persons/caroline-kitidis,274,False,False
+p-1982,liam-osullivan,Liam O'Sullivan,business,https://epsteinexposed.com/persons/liam-osullivan,342,False,False
+p-1983,camilla-reksten-monsen,Camilla Reksten-Monsen,associate,https://epsteinexposed.com/persons/camilla-reksten-monsen,302,False,False
+p-1984,ellis-rubinstein,Ellis Rubinstein,academic,https://epsteinexposed.com/persons/ellis-rubinstein,129,False,False
+p-1985,marko-ahtisaari,Marko Ahtisaari,academic,https://epsteinexposed.com/persons/marko-ahtisaari,8,False,False
+p-1986,bojana-banjac,Bojana Banjac,person-of-interest,https://epsteinexposed.com/persons/bojana-banjac,12,False,False
+p-1987,joey-hunter,Joey Hunter,associate,https://epsteinexposed.com/persons/joey-hunter,50,False,False
+p-1988,renato-lacson,Renato Lacson,associate,https://epsteinexposed.com/persons/renato-lacson,367,False,False
+p-1989,john-heah,John Heah,business,https://epsteinexposed.com/persons/john-heah,177,False,False
+p-199,jessica-rothschild,Jessica de Rothschild,socialite,https://epsteinexposed.com/persons/jessica-rothschild,8,False,False
+p-1990,tim-peck,Tim Peck,business,https://epsteinexposed.com/persons/tim-peck,88,False,False
+p-1992,karen-gordon,Karen Gordon,associate,https://epsteinexposed.com/persons/karen-gordon,141,False,False
+p-1993,delfina-giannattasio,Delfina Giannattasio,other,https://epsteinexposed.com/persons/delfina-giannattasio,14,False,False
+p-1994,kristofer-knutson,Kristofer Knutson,associate,https://epsteinexposed.com/persons/kristofer-knutson,70,False,False
+p-1995,herick-rodriguez,Herick Rodriguez,other,https://epsteinexposed.com/persons/herick-rodriguez,15,False,False
+p-1996,marvin-flax,Marvin Flax,other,https://epsteinexposed.com/persons/marvin-flax,11,False,False
+p-1997,ramon-alonso,Ramon Alonso Ocejo,business,https://epsteinexposed.com/persons/ramon-alonso,874,False,False
+p-1998,arthur-casas,Arthur Casas,business,https://epsteinexposed.com/persons/arthur-casas,255,False,False
+p-1999,pierre-jules,Pierre Jules,associate,https://epsteinexposed.com/persons/pierre-jules,107,False,False
+p-2000,johanna-thuringer,Johanna Thuringer,associate,https://epsteinexposed.com/persons/johanna-thuringer,86,False,False
+p-2001,julia-stepanova,Julia Stepanova,associate,https://epsteinexposed.com/persons/julia-stepanova,30,False,False
+p-2002,arthur-tendler,Arthur Tendler,business,https://epsteinexposed.com/persons/arthur-tendler,582,False,False
+p-2003,lyle-casriel,Lyle Casriel,business,https://epsteinexposed.com/persons/lyle-casriel,494,False,False
+p-2004,marisa-frank,Marisa Frank,associate,https://epsteinexposed.com/persons/marisa-frank,138,False,False
+p-2005,paula-heil-fisher,Paula A. Heil Fisher,associate,https://epsteinexposed.com/persons/paula-heil-fisher,342,False,False
+p-2006,todd-meister,Todd Meister,business,https://epsteinexposed.com/persons/todd-meister,526,False,False
+p-2008,debra-black,Debra Black,socialite,https://epsteinexposed.com/persons/debra-black,380,False,False
+p-2009,barry-cohen,Barry Cohen,business,https://epsteinexposed.com/persons/barry-cohen,489,False,False
+p-201,mary-erdoes,Mary Erdoes,business,https://epsteinexposed.com/persons/mary-erdoes,405,False,False
+p-2010,ralph-e-lerner,Ralph E Lerner,legal,https://epsteinexposed.com/persons/ralph-e-lerner,183,True,False
+p-2011,abigail-wexner,Abigail Wexner,socialite,https://epsteinexposed.com/persons/abigail-wexner,103,False,False
+p-2013,pierre-omidyar,Pierre Omidyar,business,https://epsteinexposed.com/persons/pierre-omidyar,81,False,False
+p-2014,dennis-hersch,Dennis Hersch,legal,https://epsteinexposed.com/persons/dennis-hersch,12,True,False
+p-2015,peg-ugland,Peg Ugland,business,https://epsteinexposed.com/persons/peg-ugland,169,False,False
+p-2017,julia-santos,Julia Santos,associate,https://epsteinexposed.com/persons/julia-santos,120,False,False
+p-2018,michel-hazanavicius,Michel Hazanavicius,celebrity,https://epsteinexposed.com/persons/michel-hazanavicius,284,False,False
+p-2019,fabrice-aidan,Fabrice Aidan,military-intelligence,https://epsteinexposed.com/persons/fabrice-aidan,223,False,False
+p-202,jamie-dimon,Jamie Dimon,business,https://epsteinexposed.com/persons/jamie-dimon,223,False,False
+p-2020,marie-joseph-experton,Marie-Joseph Experton,legal,https://epsteinexposed.com/persons/marie-joseph-experton,251,True,False
+p-2021,jean-huguen,Jean Huguen,associate,https://epsteinexposed.com/persons/jean-huguen,1135,False,False
+p-2022,cedric-villani,Cédric Villani,academic,https://epsteinexposed.com/persons/cedric-villani,1,False,False
+p-2023,bruno-le-maire,Bruno Le Maire,politician,https://epsteinexposed.com/persons/bruno-le-maire,37,False,False
+p-2024,stanislas-dehaene,Stanislas Dehaene,academic,https://epsteinexposed.com/persons/stanislas-dehaene,33,False,False
+p-2025,johnny-el-hachem,Johnny El Hachem,business,https://epsteinexposed.com/persons/johnny-el-hachem,79,False,False
+p-2026,kifah-laham,Kifah Laham,associate,https://epsteinexposed.com/persons/kifah-laham,197,False,False
+p-2027,patrick-ochin,Patrick Ochin,associate,https://epsteinexposed.com/persons/patrick-ochin,17,False,False
+p-2028,eyal-tiberger,Eyal Tiberger,associate,https://epsteinexposed.com/persons/eyal-tiberger,14,False,False
+p-2029,steven-hoffenberg,Steven Hoffenberg,associate,https://epsteinexposed.com/persons/steven-hoffenberg,389,False,False
+p-203,john-duffy,John Duffy,business,https://epsteinexposed.com/persons/john-duffy,160,False,False
+p-2030,aziza-alahmadi,Aziza Alahmadi,associate,https://epsteinexposed.com/persons/aziza-alahmadi,956,False,False
+p-2031,katya-gusarova,Katya Gusarova,associate,https://epsteinexposed.com/persons/katya-gusarova,240,False,False
+p-2032,valdas-petreikis,Valdas Petreikis,associate,https://epsteinexposed.com/persons/valdas-petreikis,35,False,False
+p-2033,ekaterina-mitr,Ekaterina Mitr,associate,https://epsteinexposed.com/persons/ekaterina-mitr,98,False,False
+p-2034,dmitry-rybolovlev,Dmitry Rybolovlev,business,https://epsteinexposed.com/persons/dmitry-rybolovlev,34,False,False
+p-2035,oleg-deripaska,Oleg Deripaska,business,https://epsteinexposed.com/persons/oleg-deripaska,40,False,False
+p-2036,mikhail-prokhorov,Mikhail Prokhorov,business,https://epsteinexposed.com/persons/mikhail-prokhorov,3,False,False
+p-2037,charles-mcgonigal,Charles McGonigal,military-intelligence,https://epsteinexposed.com/persons/charles-mcgonigal,9,False,False
+p-2038,marc-rich,Marc Rich,business,https://epsteinexposed.com/persons/marc-rich,90,False,False
+p-2039,yoni-koren,Yoni Koren,military-intelligence,https://epsteinexposed.com/persons/yoni-koren,103,False,False
+p-204,rosemary-vrablic,Rosemary Vrablic,business,https://epsteinexposed.com/persons/rosemary-vrablic,164,False,False
+p-2040,rafi-shlomo,Rafi Shlomo,military-intelligence,https://epsteinexposed.com/persons/rafi-shlomo,17,False,False
+p-2042,pavel-gurvich,Pavel Gurvich,military-intelligence,https://epsteinexposed.com/persons/pavel-gurvich,1,False,False
+p-2043,boris-collardi,Boris Collardi,business,https://epsteinexposed.com/persons/boris-collardi,381,False,False
+p-2044,vladislav-doronin,Vladislav Doronin,business,https://epsteinexposed.com/persons/vladislav-doronin,8,False,False
+p-2046,vitaly-churkin,Vitaly Churkin,politician,https://epsteinexposed.com/persons/vitaly-churkin,104,False,False
+p-2047,marc-leon,Marc Leon,business,https://epsteinexposed.com/persons/marc-leon,413,False,False
+p-2048,daria-burak,Daria Burak,associate,https://epsteinexposed.com/persons/daria-burak,1,False,False
+p-205,paul-morris,Paul Morris,business,https://epsteinexposed.com/persons/paul-morris,12138,False,False
+p-2053,alex-reznik,Alex Reznik,business,https://epsteinexposed.com/persons/alex-reznik,5,False,False
+p-2054,kati-wanek-forsythe,Kati Wanek-Forsythe,business,https://epsteinexposed.com/persons/kati-wanek-forsythe,339,False,False
+p-2055,rudy-giuliani,Rudy Giuliani,politician,https://epsteinexposed.com/persons/rudy-giuliani,203,False,False
+p-2056,tim-cook,Tim Cook,business,https://epsteinexposed.com/persons/tim-cook,117,False,False
+p-2057,dawn-rofrano,Dawn Rofrano,associate,https://epsteinexposed.com/persons/dawn-rofrano,89,False,False
+p-206,marie-villafana,Marie Villafana,legal,https://epsteinexposed.com/persons/marie-villafana,300,True,False
+p-207,jay-lefkowitz,Jay Lefkowitz,legal,https://epsteinexposed.com/persons/jay-lefkowitz,1227,True,False
+p-208,gerald-lefcourt,Gerald Lefcourt,legal,https://epsteinexposed.com/persons/gerald-lefcourt,573,True,False
+p-209,guy-lewis,Guy Lewis,legal,https://epsteinexposed.com/persons/guy-lewis,188,True,False
+p-2095,harold-koplewicz,Harold Koplewicz,academic,https://epsteinexposed.com/persons/harold-koplewicz,2,False,False
+p-2096,ahmet-mucahid-oren,Ahmet Mucahid Oren,business,https://epsteinexposed.com/persons/ahmet-mucahid-oren,1,False,False
+p-2097,mikhael-gromov,Mikhael Gromov,academic,https://epsteinexposed.com/persons/mikhael-gromov,741,False,False
+p-2098,alan-dlugash,Alan Dlugash,business,https://epsteinexposed.com/persons/alan-dlugash,708,False,False
+p-2099,gina-magliocco,Gina Magliocco,business,https://epsteinexposed.com/persons/gina-magliocco,2291,False,False
+p-210,alison-nathan,Alison Nathan,legal,https://epsteinexposed.com/persons/alison-nathan,943,True,False
+p-2100,ariane-dwyer,Ariane Dwyer,business,https://epsteinexposed.com/persons/ariane-dwyer,248,False,False
+p-2101,ada-clapp,Ada Clapp,business,https://epsteinexposed.com/persons/ada-clapp,2288,False,False
+p-2102,gedeon-pinedo,Gedeon Pinedo,business,https://epsteinexposed.com/persons/gedeon-pinedo,780,False,False
+p-2103,joshua-shoshan,Joshua Shoshan,business,https://epsteinexposed.com/persons/joshua-shoshan,746,False,False
+p-2104,jermaine-ruan,Jermaine Ruan,associate,https://epsteinexposed.com/persons/jermaine-ruan,1427,False,False
+p-2105,nav-gupta,Nav Gupta,business,https://epsteinexposed.com/persons/nav-gupta,572,False,False
+p-2106,thomas-turrin,Thomas Turrin,associate,https://epsteinexposed.com/persons/thomas-turrin,601,False,False
+p-2107,simon-ghraichy,Simon Ghraichy,celebrity,https://epsteinexposed.com/persons/simon-ghraichy,557,False,False
+p-2108,mark-whyman,Mark Whyman,business,https://epsteinexposed.com/persons/mark-whyman,428,False,False
+p-2109,patrick-gerschel,Patrick Gerschel,business,https://epsteinexposed.com/persons/patrick-gerschel,383,False,False
+p-211,richard-berman,Richard Berman,legal,https://epsteinexposed.com/persons/richard-berman,50,True,False
+p-2110,ian-salters,Ian Salters,business,https://epsteinexposed.com/persons/ian-salters,202,False,False
+p-2111,zack-bunimovich,Zack Bunimovich,business,https://epsteinexposed.com/persons/zack-bunimovich,172,False,False
+p-2112,james-gladwin,James Gladwin,business,https://epsteinexposed.com/persons/james-gladwin,27,False,False
+p-2113,jesse-j-cruz,Jesse-J Cruz,business,https://epsteinexposed.com/persons/jesse-j-cruz,39,False,False
+p-2114,simon-nall,Simon Nall,business,https://epsteinexposed.com/persons/simon-nall,15,False,False
+p-2115,andrew-johnson-circumference,Andrew Johnson,business,https://epsteinexposed.com/persons/andrew-johnson-circumference,34,False,False
+p-2116,kirsten-le-pape,Kirsten Le Pape,business,https://epsteinexposed.com/persons/kirsten-le-pape,21,False,False
+p-2117,vanessa-barrett,Vanessa Barrett,business,https://epsteinexposed.com/persons/vanessa-barrett,19,False,False
+p-2118,alan-turner-cayman,Alan Turner,legal,https://epsteinexposed.com/persons/alan-turner-cayman,21,True,False
+p-2119,paul-byrne-nypd,Paul Byrne,legal,https://epsteinexposed.com/persons/paul-byrne-nypd,48,True,False
+p-212,loretta-preska,Loretta Preska,legal,https://epsteinexposed.com/persons/loretta-preska,89,True,False
+p-2120,adam-wyden,Adam Wyden,business,https://epsteinexposed.com/persons/adam-wyden,44,False,False
+p-2121,alexander-litvinenko,Alexander Litvinenko,military-intelligence,https://epsteinexposed.com/persons/alexander-litvinenko,16,False,False
+p-2122,matthew-oconnor,Matthew O'Connor,other,https://epsteinexposed.com/persons/matthew-oconnor,61,False,False
+p-2123,marc-newsam,Marc Newsam,associate,https://epsteinexposed.com/persons/marc-newsam,7,False,False
+p-2124,martin-omalley-md,Martin O'Malley,other,https://epsteinexposed.com/persons/martin-omalley-md,1,False,False
+p-2125,richard-keyworth,Richard Keyworth,other,https://epsteinexposed.com/persons/richard-keyworth,7,False,False
+p-2126,paul-barratt,Paul Barratt,business,https://epsteinexposed.com/persons/paul-barratt,3,False,False
+p-2127,mark-higgins-solicitor,Mark Higgins,legal,https://epsteinexposed.com/persons/mark-higgins-solicitor,8,True,False
+p-2128,louisa-chan,Louisa Chan,other,https://epsteinexposed.com/persons/louisa-chan,7,False,False
+p-2129,tawakol-karman,Tawakol Karman,politician,https://epsteinexposed.com/persons/tawakol-karman,4,False,False
+p-213,kenneth-marra,Kenneth Marra,legal,https://epsteinexposed.com/persons/kenneth-marra,841,True,False
+p-2130,sabrina-nunez,Sabrina Nunez,other,https://epsteinexposed.com/persons/sabrina-nunez,6,False,False
+p-2131,steve-tananbaum,Steve Tananbaum,business,https://epsteinexposed.com/persons/steve-tananbaum,4,False,False
+p-2132,robert-lighthizer,Robert Lighthizer,politician,https://epsteinexposed.com/persons/robert-lighthizer,12,False,False
+p-2136,fredrick-quinonez,Fredrick Quinonez,other,https://epsteinexposed.com/persons/fredrick-quinonez,1,False,False
+p-2138,dermot-kelly,Dermot Kelly,other,https://epsteinexposed.com/persons/dermot-kelly,1,False,False
+p-214,denise-george,Denise George,legal,https://epsteinexposed.com/persons/denise-george,46,True,False
+p-2140,michael-oregan,Michael O'Regan,other,https://epsteinexposed.com/persons/michael-oregan,1,False,False
+p-2141,gianni-serazzi,Gianni Serazzi,associate,https://epsteinexposed.com/persons/gianni-serazzi,680,False,False
+p-2143,marcus-forss,Marcus Forss,associate,https://epsteinexposed.com/persons/marcus-forss,27,False,False
+p-2146,rony-shimony,Rony Shimony,academic,https://epsteinexposed.com/persons/rony-shimony,208,False,False
+p-2147,somers-farkas,Somers Farkas,socialite,https://epsteinexposed.com/persons/somers-farkas,18,False,False
+p-2148,anastasiya-siroochenko,Anastasiya Siroochenko,associate,https://epsteinexposed.com/persons/anastasiya-siroochenko,217,False,False
+p-2149,israel-englander,Israel Englander,business,https://epsteinexposed.com/persons/israel-englander,6,False,False
+p-2150,elizabeth-irene,Elizabeth Irene,staff,https://epsteinexposed.com/persons/elizabeth-irene,125,False,False
+p-2151,lisa-joyce,Lisa Joyce,staff,https://epsteinexposed.com/persons/lisa-joyce,136,False,False
+p-2152,sharon-churcher,Sharon Churcher,associate,https://epsteinexposed.com/persons/sharon-churcher,189,False,False
+p-2153,elisa-new,Elisa New,academic,https://epsteinexposed.com/persons/elisa-new,677,False,False
+p-2154,linda-stone,Linda Stone,business,https://epsteinexposed.com/persons/linda-stone,123,False,False
+p-2155,david-pegg,David Pegg,associate,https://epsteinexposed.com/persons/david-pegg,42,False,False
+p-2156,kelly-friendly,Kelly Friendly,associate,https://epsteinexposed.com/persons/kelly-friendly,96,False,False
+p-2157,jakob-kollhofer,Jakob Kollhofer,academic,https://epsteinexposed.com/persons/jakob-kollhofer,11,False,False
+p-2158,david-grosof,David Grosof,associate,https://epsteinexposed.com/persons/david-grosof,298,False,False
+p-2159,banu-koluk-koylu,Banu Koluk-Koylu,associate,https://epsteinexposed.com/persons/banu-koluk-koylu,2,False,False
+p-216,andrea-mitrovich,Andrea Mitrovich,associate,https://epsteinexposed.com/persons/andrea-mitrovich,16,False,False
+p-2160,alexia-wallert,Alexia Wallert,associate,https://epsteinexposed.com/persons/alexia-wallert,2,False,False
+p-2161,paula-epstein,Paula Epstein,associate,https://epsteinexposed.com/persons/paula-epstein,41,False,False
+p-2162,christine-kenneally,Christine Kenneally,associate,https://epsteinexposed.com/persons/christine-kenneally,1,False,False
+p-2163,kristy-rodgers,Kristy Rodgers,associate,https://epsteinexposed.com/persons/kristy-rodgers,2,False,False
+p-2166,walter-isaacson,Walter Isaacson,academic,https://epsteinexposed.com/persons/walter-isaacson,89,False,False
+p-2167,mila-antonova,Mila Antonova,associate,https://epsteinexposed.com/persons/mila-antonova,1,False,False
+p-2168,lynn-fontanilla,Lynn Fontanilla,staff,https://epsteinexposed.com/persons/lynn-fontanilla,602,False,False
+p-2169,larry-delson,Larry Delson,associate,https://epsteinexposed.com/persons/larry-delson,851,False,False
+p-217,sean-koo,Sean Koo,business,https://epsteinexposed.com/persons/sean-koo,1,False,False
+p-2170,richard-saul-wurman,Richard Saul Wurman,associate,https://epsteinexposed.com/persons/richard-saul-wurman,1127,False,False
+p-2171,gerald-barton,Gerald Barton,business,https://epsteinexposed.com/persons/gerald-barton,444,False,False
+p-2172,patrick-campion,Patrick Campion,business,https://epsteinexposed.com/persons/patrick-campion,176,False,False
+p-2173,andrew-gallivan,Andrew Gallivan,business,https://epsteinexposed.com/persons/andrew-gallivan,596,False,False
+p-2174,philip-rosedale,Philip Rosedale,business,https://epsteinexposed.com/persons/philip-rosedale,114,False,False
+p-2175,tatum-miller,Tatum Miller,associate,https://epsteinexposed.com/persons/tatum-miller,60,False,False
+p-2176,andres-serrano,Andres Serrano,celebrity,https://epsteinexposed.com/persons/andres-serrano,350,False,False
+p-2179,fleur-perry-lang,Fleur Perry Lang,associate,https://epsteinexposed.com/persons/fleur-perry-lang,1,False,False
+p-218,robert-meister,Robert Meister,business,https://epsteinexposed.com/persons/robert-meister,58,False,False
+p-2180,john-stefanidis,John Stefanidis,associate,https://epsteinexposed.com/persons/john-stefanidis,9,False,False
+p-2182,inca-doerrig,Inca Doerrig,socialite,https://epsteinexposed.com/persons/inca-doerrig,1,False,False
+p-219,sheldon-adelson,Sheldon Adelson,business,https://epsteinexposed.com/persons/sheldon-adelson,74,False,False
+p-220,steven-mnuchin,Steven Mnuchin,politician,https://epsteinexposed.com/persons/steven-mnuchin,69,False,False
+p-2201,steve-tuckerman,Steve Tuckerman,business,https://epsteinexposed.com/persons/steve-tuckerman,4,False,False
+p-2204,heather-mann,Heather Mann,socialite,https://epsteinexposed.com/persons/heather-mann,13,False,False
+p-2205,dave-mann,Dave Mann,associate,https://epsteinexposed.com/persons/dave-mann,2,False,False
+p-2206,james-murphy,James Murphy,associate,https://epsteinexposed.com/persons/james-murphy,8,False,False
+p-221,jeffrey-sachs,Jeffrey Sachs,academic,https://epsteinexposed.com/persons/jeffrey-sachs,40,False,False
+p-2212,bob-gold,Bob Gold,legal,https://epsteinexposed.com/persons/bob-gold,63,True,False
+p-2213,robin-plant,Robin Plant,other,https://epsteinexposed.com/persons/robin-plant,2,False,False
+p-2217,amanda-thirsk,Amanda Thirsk,associate,https://epsteinexposed.com/persons/amanda-thirsk,63,False,False
+p-2218,ana-rogic,Ana Rogic,associate,https://epsteinexposed.com/persons/ana-rogic,2,False,False
+p-2219,bob-goldsamt,Bob Goldsamt,business,https://epsteinexposed.com/persons/bob-goldsamt,256,False,False
+p-2220,brad-karp,Brad Karp,legal,https://epsteinexposed.com/persons/brad-karp,1120,True,False
+p-2221,brent-tindall,Brent Tindall,associate,https://epsteinexposed.com/persons/brent-tindall,40,False,False
+p-2222,brian-basham,Brian Basham,associate,https://epsteinexposed.com/persons/brian-basham,64,False,False
+p-2223,brice-gordon,Brice Gordon,associate,https://epsteinexposed.com/persons/brice-gordon,10866,False,False
+p-2225,catherine-reynolds,Catherine Reynolds,socialite,https://epsteinexposed.com/persons/catherine-reynolds,9,False,False
+p-2226,jess-ting,Dr. Jess Ting,other,https://epsteinexposed.com/persons/jess-ting,440,False,False
+p-2227,eric-trump,Eric Trump,business,https://epsteinexposed.com/persons/eric-trump,26,False,False
+p-2228,faith-kates,Faith Kates,business,https://epsteinexposed.com/persons/faith-kates,5164,False,False
+p-223,steven-pinker,Steven Pinker,academic,https://epsteinexposed.com/persons/steven-pinker,344,False,False
+p-2230,gloria-allred,Gloria Allred,legal,https://epsteinexposed.com/persons/gloria-allred,245,True,False
+p-2231,ian-maxwell,Ian Maxwell,case-commentary,https://epsteinexposed.com/persons/ian-maxwell,96,False,False
+p-2232,ion-nicola,Ion Nicola,associate,https://epsteinexposed.com/persons/ion-nicola,2738,False,False
+p-2233,james-charlick,James Charlick,associate,https://epsteinexposed.com/persons/james-charlick,4,False,False
+p-2234,james-r-marsh,James R. Marsh,legal,https://epsteinexposed.com/persons/james-r-marsh,62,True,False
+p-2235,james-tisch,James Tisch,business,https://epsteinexposed.com/persons/james-tisch,3,False,False
+p-2237,jean-pigozzi,Jean Pigozzi,socialite,https://epsteinexposed.com/persons/jean-pigozzi,289,False,False
+p-2238,jean-todt,Jean Todt,business,https://epsteinexposed.com/persons/jean-todt,15,False,False
+p-2239,jena-masquelier,Jena Masquelier,associate,https://epsteinexposed.com/persons/jena-masquelier,158,False,False
+p-224,rafael-reif,L. Rafael Reif,academic,https://epsteinexposed.com/persons/rafael-reif,2,False,False
+p-2240,jessica-reed-kraus,Jessica Reed Kraus,other,https://epsteinexposed.com/persons/jessica-reed-kraus,25,False,False
+p-2241,jim-cayne,James Cayne,business,https://epsteinexposed.com/persons/jim-cayne,327,False,False
+p-2242,jonathan-farkas,Jonathan Farkas,other,https://epsteinexposed.com/persons/jonathan-farkas,1146,False,False
+p-2243,joseph-cothron,Joseph Cothron,legal,https://epsteinexposed.com/persons/joseph-cothron,141,True,False
+p-2244,joshua-chin-san,Joshua Chin-San,legal,https://epsteinexposed.com/persons/joshua-chin-san,3,True,False
+p-2245,joshua-cooper-ramo,Joshua Cooper Ramo,business,https://epsteinexposed.com/persons/joshua-cooper-ramo,1223,False,False
+p-2246,jude-hess,Jude Hess,other,https://epsteinexposed.com/persons/jude-hess,151,False,False
+p-2247,mariann-meier-wang,Mariann Meier Wang,legal,https://epsteinexposed.com/persons/mariann-meier-wang,4,True,False
+p-2248,marites-mccorquodale,Marites S. McCorquodale,associate,https://epsteinexposed.com/persons/marites-mccorquodale,3,False,False
+p-225,drew-faust,Drew Faust,academic,https://epsteinexposed.com/persons/drew-faust,17,False,False
+p-2250,mark-tollison,Mark Tollison,legal,https://epsteinexposed.com/persons/mark-tollison,1525,True,False
+p-2251,melinda-french-gates,Melinda French Gates,business,https://epsteinexposed.com/persons/melinda-french-gates,400,False,False
+p-2252,mike-hardman,Mike Hardman,business,https://epsteinexposed.com/persons/mike-hardman,62,False,False
+p-2254,paul-tweed,Paul Tweed,legal,https://epsteinexposed.com/persons/paul-tweed,353,True,False
+p-2255,ramsey-elkholy,Ramsey Elkholy,associate,https://epsteinexposed.com/persons/ramsey-elkholy,2155,False,False
+p-2257,richard-iarossi,Richard Iarossi,legal,https://epsteinexposed.com/persons/richard-iarossi,282,True,False
+p-2258,robert-kraft,Robert Kraft,business,https://epsteinexposed.com/persons/robert-kraft,35,False,False
+p-2259,ronald-lauder,Ronald Lauder,business,https://epsteinexposed.com/persons/ronald-lauder,470,False,False
+p-226,janusz-banasiak,Janusz Banasiak,associate,https://epsteinexposed.com/persons/janusz-banasiak,4587,False,False
+p-2260,sarah-mapes,Sarah Mapes,associate,https://epsteinexposed.com/persons/sarah-mapes,393,False,False
+p-2261,sophie-biddle,Sophie Biddle,associate,https://epsteinexposed.com/persons/sophie-biddle,17,False,False
+p-2263,vincenzo-iozzo,Vincenzo Iozzo,business,https://epsteinexposed.com/persons/vincenzo-iozzo,714,False,False
+p-2264,xavier-avila,Xavier Avila,legal,https://epsteinexposed.com/persons/xavier-avila,957,True,False
+p-2265,robert-nederlander,Robert Nederlander,business,https://epsteinexposed.com/persons/robert-nederlander,16,False,False
+p-2266,leonard-toboroff,Leonard Toboroff,legal,https://epsteinexposed.com/persons/leonard-toboroff,15,True,False
+p-2267,margo-nederlander,Margo Nederlander,socialite,https://epsteinexposed.com/persons/margo-nederlander,41,False,False
+p-2268,james-l-nederlander-jr,James L. Nederlander Jr.,business,https://epsteinexposed.com/persons/james-l-nederlander-jr,21,False,False
+p-2269,stephen-kiraly,Stephen Kiraly,associate,https://epsteinexposed.com/persons/stephen-kiraly,228,False,False
+p-227,tony-figueroa,Tony Figueroa,associate,https://epsteinexposed.com/persons/tony-figueroa,39,False,False
+p-2270,james-comer,James Comer,politician,https://epsteinexposed.com/persons/james-comer,48,False,False
+p-2271,john-connolly-author,John Connolly,other,https://epsteinexposed.com/persons/john-connolly-author,155,False,False
+p-2272,jed-rakoff,Jed Rakoff,legal,https://epsteinexposed.com/persons/jed-rakoff,90,True,False
+p-2273,paul-lavery,Paul Lavery,associate,https://epsteinexposed.com/persons/paul-lavery,37,False,False
+p-2274,brad-smith,Brad Smith,business,https://epsteinexposed.com/persons/brad-smith,44,False,False
+p-2275,sean-parker,Sean Parker,business,https://epsteinexposed.com/persons/sean-parker,349,False,False
+p-2276,sean-lancaster,Sean Lancaster,associate,https://epsteinexposed.com/persons/sean-lancaster,167,False,False
+p-2277,scott-j-link,Scott J. Link,legal,https://epsteinexposed.com/persons/scott-j-link,322,True,False
+p-2278,scott-kornspan,Scott Kornspan,legal,https://epsteinexposed.com/persons/scott-kornspan,53,True,False
+p-2280,fran-horner,Fran Horner,associate,https://epsteinexposed.com/persons/fran-horner,5,False,False
+p-2281,prince-laurent-of-belgium,Prince Laurent of Belgium,politician,https://epsteinexposed.com/persons/prince-laurent-of-belgium,6,False,False
+p-2282,henri-darmagnac,Henri d'Armagnac,legal,https://epsteinexposed.com/persons/henri-darmagnac,82,True,False
+p-2284,florence-hutner,Florence Hutner,legal,https://epsteinexposed.com/persons/florence-hutner,12,True,False
+p-2285,rebekah-donaleski,Rebekah Donaleski,legal,https://epsteinexposed.com/persons/rebekah-donaleski,39,True,False
+p-2286,omar-daza,Omar Daza,legal,https://epsteinexposed.com/persons/omar-daza,6,True,False
+p-2287,phillip-frost,Phillip Frost,business,https://epsteinexposed.com/persons/phillip-frost,14,False,False
+p-2288,howard-heiss,Howard Heiss,legal,https://epsteinexposed.com/persons/howard-heiss,14,True,False
+p-2289,david-bowdich,David Bowdich,military-intelligence,https://epsteinexposed.com/persons/david-bowdich,16,False,False
+p-229,cecile-de-jongh,Cecile de Jongh,associate,https://epsteinexposed.com/persons/cecile-de-jongh,6718,False,False
+p-2291,mark-foley,Mark Foley,politician,https://epsteinexposed.com/persons/mark-foley,2,False,False
+p-2292,jeb-bush,Jeb Bush,politician,https://epsteinexposed.com/persons/jeb-bush,70,False,False
+p-2293,timothy-geithner,Timothy Geithner,politician,https://epsteinexposed.com/persons/timothy-geithner,104,False,False
+p-2294,rahm-emanuel,Rahm Emanuel,politician,https://epsteinexposed.com/persons/rahm-emanuel,53,False,False
+p-2295,steny-hoyer,Steny Hoyer,politician,https://epsteinexposed.com/persons/steny-hoyer,22,False,False
+p-2296,diana-princess-of-wales,"Diana, Princess of Wales",royalty,https://epsteinexposed.com/persons/diana-princess-of-wales,87,False,False
+p-2297,keith-ellison,Keith Ellison,politician,https://epsteinexposed.com/persons/keith-ellison,10,False,False
+p-2298,dan-goldman,Dan Goldman,politician,https://epsteinexposed.com/persons/dan-goldman,2,False,False
+p-2299,sarah-huckabee-sanders,Sarah Huckabee Sanders,politician,https://epsteinexposed.com/persons/sarah-huckabee-sanders,26,False,False
+p-230,john-de-jongh,John de Jongh,politician,https://epsteinexposed.com/persons/john-de-jongh,56,False,False
+p-2300,george-economou,George Economou,business,https://epsteinexposed.com/persons/george-economou,12,False,False
+p-2301,pramila-jayapal,Pramila Jayapal,politician,https://epsteinexposed.com/persons/pramila-jayapal,6,False,False
+p-2302,mark-hosenball,Mark Hosenball,other,https://epsteinexposed.com/persons/mark-hosenball,22,False,False
+p-2303,stephen-calk,Stephen Calk,business,https://epsteinexposed.com/persons/stephen-calk,5,False,False
+p-2304,neil-gershenfeld,Neil Gershenfeld,academic,https://epsteinexposed.com/persons/neil-gershenfeld,398,False,False
+p-2305,richard-merkin,Richard Merkin,business,https://epsteinexposed.com/persons/richard-merkin,384,False,False
+p-2306,alan-halperin,Alan Halperin,legal,https://epsteinexposed.com/persons/alan-halperin,433,True,False
+p-2307,gary-siegal,Gary Siegal,associate,https://epsteinexposed.com/persons/gary-siegal,297,False,False
+p-2308,bruce-barket,Bruce Barket,legal,https://epsteinexposed.com/persons/bruce-barket,134,True,False
+p-2309,ross-gow,Ross Gow,associate,https://epsteinexposed.com/persons/ross-gow,139,False,False
+p-231,kevin-thompson,Kevin Thompson,associate,https://epsteinexposed.com/persons/kevin-thompson,10,False,False
+p-2310,gregory-riches,Gregory Riches,associate,https://epsteinexposed.com/persons/gregory-riches,496,False,False
+p-2311,john-christensen,John Christensen,associate,https://epsteinexposed.com/persons/john-christensen,404,False,False
+p-2312,julie-shample,Julie Shample,associate,https://epsteinexposed.com/persons/julie-shample,392,False,False
+p-2313,janet-young,Janet Young,business,https://epsteinexposed.com/persons/janet-young,232,False,False
+p-2314,brittany-henderson,Brittany Henderson,legal,https://epsteinexposed.com/persons/brittany-henderson,285,True,False
+p-2315,kimberly-hart,Kimberly Hart,business,https://epsteinexposed.com/persons/kimberly-hart,299,False,False
+p-2316,tonja-haddad-coleman,Tonja Haddad Coleman,legal,https://epsteinexposed.com/persons/tonja-haddad-coleman,521,True,False
+p-2317,amy-cassell,Amy Cassell,associate,https://epsteinexposed.com/persons/amy-cassell,413,False,False
+p-2318,anas-alrasheed,Anas Alrasheed,associate,https://epsteinexposed.com/persons/anas-alrasheed,446,False,False
+p-2319,gi-feather,Gi Feather,associate,https://epsteinexposed.com/persons/gi-feather,302,False,False
+p-232,rinaldo-rizzo,Rinaldo Rizzo,other,https://epsteinexposed.com/persons/rinaldo-rizzo,30,False,False
+p-2320,heather-gray,Heather Gray,legal,https://epsteinexposed.com/persons/heather-gray,469,True,False
+p-2321,catherine-luiggi,Catherine Luiggi,associate,https://epsteinexposed.com/persons/catherine-luiggi,373,False,False
+p-2322,andrea-pfanzelter,Andrea Pfanzelter,associate,https://epsteinexposed.com/persons/andrea-pfanzelter,336,False,False
+p-2323,shari-wagner,Shari Wagner,associate,https://epsteinexposed.com/persons/shari-wagner,304,False,False
+p-2324,bob-caffrey,Bob Caffrey,associate,https://epsteinexposed.com/persons/bob-caffrey,410,False,False
+p-2325,aida-leisenring,Aida Leisenring,legal,https://epsteinexposed.com/persons/aida-leisenring,67,True,False
+p-2326,rich-kahr,Rich Kahr,associate,https://epsteinexposed.com/persons/rich-kahr,147,False,False
+p-2327,russell-katulak,Russell Katulak,business,https://epsteinexposed.com/persons/russell-katulak,425,False,False
+p-2328,terri-sohrab,Terri Sohrab,business,https://epsteinexposed.com/persons/terri-sohrab,183,False,False
+p-2329,monica-gilkinson,Monica Gilkinson,business,https://epsteinexposed.com/persons/monica-gilkinson,171,False,False
+p-233,miles-taylor,Miles Taylor,associate,https://epsteinexposed.com/persons/miles-taylor,3,False,False
+p-2330,janice-franklin,Janice Franklin,business,https://epsteinexposed.com/persons/janice-franklin,250,False,False
+p-2331,desmond-shum,Desmond Shum,business,https://epsteinexposed.com/persons/desmond-shum,285,False,False
+p-2332,stephen-wolfram,Stephen Wolfram,academic,https://epsteinexposed.com/persons/stephen-wolfram,366,False,False
+p-2333,mortimer-zuckerman,Mortimer Zuckerman,business,https://epsteinexposed.com/persons/mortimer-zuckerman,410,False,False
+p-2334,lee-smolin,Lee Smolin,academic,https://epsteinexposed.com/persons/lee-smolin,193,False,False
+p-2335,peter-diamandis,Peter Diamandis,business,https://epsteinexposed.com/persons/peter-diamandis,253,False,False
+p-2336,spencer-kuvin,Spencer Kuvin,legal,https://epsteinexposed.com/persons/spencer-kuvin,184,True,False
+p-2337,mark-zeff,Mark Zeff,associate,https://epsteinexposed.com/persons/mark-zeff,440,False,False
+p-2338,valerie-post,Valerie Post,associate,https://epsteinexposed.com/persons/valerie-post,422,False,False
+p-2339,christina-galbraith,Christina Galbraith,associate,https://epsteinexposed.com/persons/christina-galbraith,37,False,False
+p-2340,leighton-allenby,Leighton Allenby,associate,https://epsteinexposed.com/persons/leighton-allenby,419,False,False
+p-2341,dominique-leimer,Dominique Leimer,business,https://epsteinexposed.com/persons/dominique-leimer,81,False,False
+p-2342,eric-gertler,Eric Gertler,business,https://epsteinexposed.com/persons/eric-gertler,211,False,False
+p-2343,kevin-slavin,Kevin Slavin,academic,https://epsteinexposed.com/persons/kevin-slavin,228,False,False
+p-2344,moshe-hoffman,Moshe Hoffman,academic,https://epsteinexposed.com/persons/moshe-hoffman,210,False,False
+p-2345,brian-boyd,Brian Boyd,academic,https://epsteinexposed.com/persons/brian-boyd,327,False,False
+p-2346,benny-shabtai,Benny Shabtai,business,https://epsteinexposed.com/persons/benny-shabtai,387,False,False
+p-2347,bob-crowe,Bob Crowe,politician,https://epsteinexposed.com/persons/bob-crowe,182,False,False
+p-2348,peter-thomas-roth,Peter Thomas Roth,business,https://epsteinexposed.com/persons/peter-thomas-roth,69,False,False
+p-2349,joana-vicente,Joana Vicente,business,https://epsteinexposed.com/persons/joana-vicente,145,False,False
+p-2350,helen-clarke-branson,Helen Clarke,associate,https://epsteinexposed.com/persons/helen-clarke-branson,149,False,False
+p-2351,rich-cortese,Rich Cortese,associate,https://epsteinexposed.com/persons/rich-cortese,338,False,False
+p-2352,allison-reddington,Allison Reddington,associate,https://epsteinexposed.com/persons/allison-reddington,288,False,False
+p-2353,sandrine-payet,Sandrine Payet,associate,https://epsteinexposed.com/persons/sandrine-payet,359,False,False
+p-2354,roza-kaktus,Roza Kaktus,associate,https://epsteinexposed.com/persons/roza-kaktus,309,False,False
+p-2355,amy-dempsey,Amy Dempsey,associate,https://epsteinexposed.com/persons/amy-dempsey,515,False,False
+p-2356,lila-walker,Lila Walker,associate,https://epsteinexposed.com/persons/lila-walker,217,False,False
+p-2357,cashkim-bussue,Cashkim Bussue,other,https://epsteinexposed.com/persons/cashkim-bussue,585,False,False
+p-2358,ike-groff,Ike Groff,business,https://epsteinexposed.com/persons/ike-groff,1047,False,False
+p-2359,robert-josefsberg,Robert Josefsberg,legal,https://epsteinexposed.com/persons/robert-josefsberg,826,True,False
+p-2360,adam-d-horowitz,Adam D. Horowitz,legal,https://epsteinexposed.com/persons/adam-d-horowitz,536,True,False
+p-2361,joseph-igala,Joseph Igala,staff,https://epsteinexposed.com/persons/joseph-igala,762,False,False
+p-2362,laurie-cameron,Laurie Cameron,business,https://epsteinexposed.com/persons/laurie-cameron,288,False,False
+p-2363,robert-critton,Robert Critton,legal,https://epsteinexposed.com/persons/robert-critton,376,True,False
+p-2364,ronnie-carey,Ronnie Carey,associate,https://epsteinexposed.com/persons/ronnie-carey,49,False,False
+p-2365,ryan-giunta,Ryan Giunta,associate,https://epsteinexposed.com/persons/ryan-giunta,88,False,False
+p-2366,raafat-alsabbagh,Raafat Al-Sabbagh,politician,https://epsteinexposed.com/persons/raafat-alsabbagh,202,False,False
+p-2367,meredith-schultz,Meredith Schultz,legal,https://epsteinexposed.com/persons/meredith-schultz,140,True,False
+p-2368,cimberly-espinosa,Cimberly Espinosa,associate,https://epsteinexposed.com/persons/cimberly-espinosa,69,False,False
+p-2369,michael-bachner,Michael Bachner,legal,https://epsteinexposed.com/persons/michael-bachner,32,True,False
+p-2370,nesbitt-kuyrkendall,Nesbitt Kuyrkendall,military-intelligence,https://epsteinexposed.com/persons/nesbitt-kuyrkendall,217,False,False
+p-2371,twiler-smith,Twiler Smith,legal,https://epsteinexposed.com/persons/twiler-smith,31,True,False
+p-2372,lauren-quitner,Lauren Quitner,staff,https://epsteinexposed.com/persons/lauren-quitner,2,False,False
+p-2373,leah-saxtein,Leah Saxtein,legal,https://epsteinexposed.com/persons/leah-saxtein,2,True,False
+p-2374,marcus-wakefield,Marcus Wakefield,military-intelligence,https://epsteinexposed.com/persons/marcus-wakefield,4,False,False
+p-2375,martin-anthony-jackson,Martin Anthony Jackson,military-intelligence,https://epsteinexposed.com/persons/martin-anthony-jackson,10,False,False
+p-2376,gypsy-gita,Gypsy Gita,associate,https://epsteinexposed.com/persons/gypsy-gita,4,False,False
+p-2377,gianfranco-cicogna-mozzoni,Gianfranco Cicogna Mozzoni,business,https://epsteinexposed.com/persons/gianfranco-cicogna-mozzoni,21,False,False
+p-2378,tim-malloy,Tim Malloy,other,https://epsteinexposed.com/persons/tim-malloy,28,False,False
+p-2379,rene-vandekatsey,Rene Vandekatsey,staff,https://epsteinexposed.com/persons/rene-vandekatsey,99,False,False
+p-2380,isidro-manuel-garcia,Isidro Manuel Garcia,legal,https://epsteinexposed.com/persons/isidro-manuel-garcia,313,True,False
+p-2381,sergio-gor,Sergio Gor,politician,https://epsteinexposed.com/persons/sergio-gor,2,False,False
+p-2382,dana-rohrabacher,Dana Rohrabacher,politician,https://epsteinexposed.com/persons/dana-rohrabacher,5,False,False
+p-2383,mark-furnish,Mark Furnish,legal,https://epsteinexposed.com/persons/mark-furnish,2,True,False
+p-2384,sean-mccance,Sean McCance,business,https://epsteinexposed.com/persons/sean-mccance,17,False,False
+p-2385,scott-kupor,Scott Kupor,politician,https://epsteinexposed.com/persons/scott-kupor,4,False,False
+p-2386,jaquelin-robertson,Jaquelin Robertson,business,https://epsteinexposed.com/persons/jaquelin-robertson,24,False,False
+p-2387,fred-haddad,Fred Haddad,legal,https://epsteinexposed.com/persons/fred-haddad,673,True,False
+p-2388,marc-nurik,Marc Nurik,legal,https://epsteinexposed.com/persons/marc-nurik,866,True,False
+p-2389,guy-fronstin,Guy Fronstin,legal,https://epsteinexposed.com/persons/guy-fronstin,104,True,False
+p-2390,bruce-reinhart,Bruce Reinhart,legal,https://epsteinexposed.com/persons/bruce-reinhart,492,True,False
+p-2391,katherine-ezell,Katherine Ezell,legal,https://epsteinexposed.com/persons/katherine-ezell,600,True,False
+p-2392,michael-pike,Michael Pike,legal,https://epsteinexposed.com/persons/michael-pike,873,True,False
+p-2393,richard-willits,Richard Willits,legal,https://epsteinexposed.com/persons/richard-willits,382,True,False
+p-2394,w-chester-brewer-jr,William Chester Brewer Jr.,legal,https://epsteinexposed.com/persons/w-chester-brewer-jr,371,True,False
+p-2395,russell-adler,Russell Adler,legal,https://epsteinexposed.com/persons/russell-adler,219,True,False
+p-2396,donnie-murrell,Donnie Murrell,legal,https://epsteinexposed.com/persons/donnie-murrell,27,True,False
+p-2397,sandra-musumeci,Sandra Musumeci,legal,https://epsteinexposed.com/persons/sandra-musumeci,60,True,False
+p-2398,jessica-arbour,Jessica Arbour,legal,https://epsteinexposed.com/persons/jessica-arbour,67,True,False
+p-2399,mark-luttier,Mark Luttier,legal,https://epsteinexposed.com/persons/mark-luttier,85,True,False
+p-2400,david-yarema,David Yarema,legal,https://epsteinexposed.com/persons/david-yarema,97,True,False
+p-2401,adam-langino,Adam Langino,legal,https://epsteinexposed.com/persons/adam-langino,21,True,False
+p-2402,dr-ryan-hall,Dr. Ryan Hall,other,https://epsteinexposed.com/persons/dr-ryan-hall,54,False,False
+p-2403,dr-gilbert-kliman,Dr. Gilbert Kliman,other,https://epsteinexposed.com/persons/dr-gilbert-kliman,15,False,False
+p-2404,dr-phillip-esplin,Dr. Phillip Esplin,other,https://epsteinexposed.com/persons/dr-phillip-esplin,13,False,False
+p-2405,robert-kelso,Robert Kelso,other,https://epsteinexposed.com/persons/robert-kelso,14,False,False
+p-2406,jennifer-naso,Jennifer Naso,other,https://epsteinexposed.com/persons/jennifer-naso,10,False,False
+p-2407,gerald-laporte,Gerald LaPorte,other,https://epsteinexposed.com/persons/gerald-laporte,9,False,False
+p-2408,richard-barnett,Richard Barnett,staff,https://epsteinexposed.com/persons/richard-barnett,4913,False,False
+p-2409,maria-alessi,Maria Alessi,staff,https://epsteinexposed.com/persons/maria-alessi,41,False,False
+p-2410,thomas-rofrano,Thomas Rofrano,other,https://epsteinexposed.com/persons/thomas-rofrano,62,False,False
+p-2411,douglas-schoettle,Douglas Schoettle,other,https://epsteinexposed.com/persons/douglas-schoettle,1158,False,False
+p-2412,hughwon-daniel,Hughwon Daniel,other,https://epsteinexposed.com/persons/hughwon-daniel,6,False,False
+p-2413,edward-garrison,Edward Garrison,legal,https://epsteinexposed.com/persons/edward-garrison,8,True,False
+p-2414,ted-waitt,Ted Waitt,business,https://epsteinexposed.com/persons/ted-waitt,350,False,False
+p-2415,john-casablancas,John Casablancas,business,https://epsteinexposed.com/persons/john-casablancas,22,False,False
+p-2416,michael-c-miller,Michael C. Miller,legal,https://epsteinexposed.com/persons/michael-c-miller,245,True,False
+p-2417,stacey-richman,Stacey Richman,legal,https://epsteinexposed.com/persons/stacey-richman,76,True,False
+p-2418,lisa-bloom,Lisa Bloom,legal,https://epsteinexposed.com/persons/lisa-bloom,80,True,False
+p-2419,ted-serure,Ted Serure,business,https://epsteinexposed.com/persons/ted-serure,74,False,False
+p-2420,frederick-adler,Frederick R. Adler,business,https://epsteinexposed.com/persons/frederick-adler,18,False,False
+p-2422,jean-pierre-oriol,Jean-Pierre Oriol,politician,https://epsteinexposed.com/persons/jean-pierre-oriol,256,False,False
+p-2423,alicia-barnes,Alicia Barnes,politician,https://epsteinexposed.com/persons/alicia-barnes,136,False,False
+p-2424,dawn-henry,Dawn Henry,politician,https://epsteinexposed.com/persons/dawn-henry,513,False,False
+p-2425,scott-borgerson,Scott Borgerson,associate,https://epsteinexposed.com/persons/scott-borgerson,146,False,False
+p-2426,michael-sitrick,Michael Sitrick,business,https://epsteinexposed.com/persons/michael-sitrick,289,False,False
+p-2427,lowell-wood,Lowell Wood,academic,https://epsteinexposed.com/persons/lowell-wood,38,False,False
+p-2428,philip-eckhoff,Philip Eckhoff,academic,https://epsteinexposed.com/persons/philip-eckhoff,11,False,False
+p-2429,jay-lombard,Jay Lombard,academic,https://epsteinexposed.com/persons/jay-lombard,57,False,False
+p-243,eric-fischl,Eric Fischl,other,https://epsteinexposed.com/persons/eric-fischl,36,False,False
+p-2430,bob-nelsen,Bob Nelsen,business,https://epsteinexposed.com/persons/bob-nelsen,6,False,False
+p-2431,stanley-rosenberg,Stanley Rosenberg,business,https://epsteinexposed.com/persons/stanley-rosenberg,73,False,False
+p-2432,lea-ardimento,Lea Ardimento,staff,https://epsteinexposed.com/persons/lea-ardimento,118,False,False
+p-2433,may-huang,May Huang,staff,https://epsteinexposed.com/persons/may-huang,58,False,False
+p-2434,ute-bourgi,Ute Bourgi,social,https://epsteinexposed.com/persons/ute-bourgi,86,False,False
+p-2435,alexa-staley,Alexa Staley,academic,https://epsteinexposed.com/persons/alexa-staley,170,False,False
+p-2436,kimberly-feierstein,Kimberly Feierstein,social,https://epsteinexposed.com/persons/kimberly-feierstein,291,False,False
+p-2437,fabrizio-cerina,Fabrizio Cerina,business,https://epsteinexposed.com/persons/fabrizio-cerina,50,False,False
+p-2438,miriam-blemur,Miriam Blemur,staff,https://epsteinexposed.com/persons/miriam-blemur,27,False,False
+p-2439,rosa-da-silva,Rosa da Silva,staff,https://epsteinexposed.com/persons/rosa-da-silva,752,False,False
+p-244,pat-benatar,Pat Benatar,celebrity,https://epsteinexposed.com/persons/pat-benatar,6,False,False
+p-2440,katie-johnson,Katie Johnson,other,https://epsteinexposed.com/persons/katie-johnson,83,False,False
+p-2441,neale-attenborough,Neale Attenborough,business,https://epsteinexposed.com/persons/neale-attenborough,183,False,False
+p-2442,chris-lawler,Chris Lawler,business,https://epsteinexposed.com/persons/chris-lawler,157,False,False
+p-2443,jeffrey-kogan,Jeffrey Kogan,business,https://epsteinexposed.com/persons/jeffrey-kogan,46,False,False
+p-2444,justin-dillon,Justin Dillon,legal,https://epsteinexposed.com/persons/justin-dillon,199,True,False
+p-2445,larry-cohen,Larry Cohen,business,https://epsteinexposed.com/persons/larry-cohen,356,False,False
+p-2446,brian-greene,Brian Greene,academic,https://epsteinexposed.com/persons/brian-greene,223,False,False
+p-2447,stephen-greenblatt,Stephen Greenblatt,academic,https://epsteinexposed.com/persons/stephen-greenblatt,22,False,False
+p-2449,howard-muchnick,Howard Muchnick,legal,https://epsteinexposed.com/persons/howard-muchnick,99,True,False
+p-245,ralph-nader,Ralph Nader,other,https://epsteinexposed.com/persons/ralph-nader,24,False,False
+p-2450,patrick-demarchelier,Patrick Demarchelier,celebrity,https://epsteinexposed.com/persons/patrick-demarchelier,23,False,False
+p-2451,ali-wentworth,Ali Wentworth,celebrity,https://epsteinexposed.com/persons/ali-wentworth,18,False,False
+p-2452,andrew-jarecki,Andrew Jarecki,celebrity,https://epsteinexposed.com/persons/andrew-jarecki,23,False,False
+p-2453,katie-ford,Katie Ford,business,https://epsteinexposed.com/persons/katie-ford,18,False,False
+p-2454,arianna-huffington,Arianna Huffington,business,https://epsteinexposed.com/persons/arianna-huffington,129,False,False
+p-2455,peter-dundas,Peter Dundas,celebrity,https://epsteinexposed.com/persons/peter-dundas,7,False,False
+p-2456,abdullah-bin-zayed,Abdullah bin Zayed Al Nahyan,royalty,https://epsteinexposed.com/persons/abdullah-bin-zayed,48,False,False
+p-2457,mohammed-bin-rashid,Mohammed bin Rashid Al Maktoum,royalty,https://epsteinexposed.com/persons/mohammed-bin-rashid,69,False,False
+p-2458,lawrence-stroll,Lawrence Stroll,business,https://epsteinexposed.com/persons/lawrence-stroll,16,False,False
+p-2459,david-rockwell,David Rockwell,business,https://epsteinexposed.com/persons/david-rockwell,12,False,False
+p-246,greg-norman,Greg Norman,celebrity,https://epsteinexposed.com/persons/greg-norman,25,False,False
+p-2460,princess-sofia-of-sweden,Princess Sofia of Sweden,royalty,https://epsteinexposed.com/persons/princess-sofia-of-sweden,2,False,False
+p-2461,dan-ariely,Dan Ariely,academic,https://epsteinexposed.com/persons/dan-ariely,626,False,False
+p-2462,carole-radziwill,Carole Radziwill,celebrity,https://epsteinexposed.com/persons/carole-radziwill,4,False,False
+p-2463,lea-black,Lea Black,celebrity,https://epsteinexposed.com/persons/lea-black,23,False,False
+p-2464,miriam-paluba,Miriam Paluba,staff,https://epsteinexposed.com/persons/miriam-paluba,9,False,False
+p-2465,victoria-housez,Victoria Housez,staff,https://epsteinexposed.com/persons/victoria-housez,15,False,False
+p-2466,nichole-segal,Nichole Segal,legal,https://epsteinexposed.com/persons/nichole-segal,119,True,False
+p-2467,david-p-vitale-jr,"David P. Vitale, Jr.",legal,https://epsteinexposed.com/persons/david-p-vitale-jr,89,True,False
+p-2468,steven-safra,Steven Safra,legal,https://epsteinexposed.com/persons/steven-safra,21,True,False
+p-2469,kenneth-sweder,Kenneth A. Sweder,legal,https://epsteinexposed.com/persons/kenneth-sweder,69,True,False
+p-247,henry-rosovsky,Henry Rosovsky,academic,https://epsteinexposed.com/persons/henry-rosovsky,307,False,False
+p-2470,nicole-a-richardson,Nicole A. Richardson,legal,https://epsteinexposed.com/persons/nicole-a-richardson,23,True,False
+p-2471,richard-simpson,Richard A. Simpson,legal,https://epsteinexposed.com/persons/richard-simpson,137,True,False
+p-2472,lisa-rivera,Lisa Rivera,legal,https://epsteinexposed.com/persons/lisa-rivera,23,True,False
+p-2473,david-gallo,David Gallo,academic,https://epsteinexposed.com/persons/david-gallo,168,False,False
+p-2474,alan-garten,Alan Garten,legal,https://epsteinexposed.com/persons/alan-garten,65,True,False
+p-2475,connie-collingsworth,Connie Collingsworth,legal,https://epsteinexposed.com/persons/connie-collingsworth,98,True,False
+p-2476,eduardo-guendelman,Eduardo Guendelman,academic,https://epsteinexposed.com/persons/eduardo-guendelman,65,False,False
+p-2477,hillary-hummel,Hillary Hummel,staff,https://epsteinexposed.com/persons/hillary-hummel,3,False,False
+p-2478,jenna-giacomo,Jenna Giacomo,staff,https://epsteinexposed.com/persons/jenna-giacomo,3,False,False
+p-2479,mila-abramova,Mila Abramova,legal,https://epsteinexposed.com/persons/mila-abramova,6,True,False
+p-248,alan-stone,Alan Stone,academic,https://epsteinexposed.com/persons/alan-stone,8,False,False
+p-2480,jed-garfield,Jed Garfield,business,https://epsteinexposed.com/persons/jed-garfield,470,False,False
+p-2481,rod-tinney,Rod Tinney,business,https://epsteinexposed.com/persons/rod-tinney,2,False,False
+p-2482,pedro-artidiello,Pedro Artidiello,business,https://epsteinexposed.com/persons/pedro-artidiello,1,False,False
+p-2483,warren-eisenstein,Warren Eisenstein,associate,https://epsteinexposed.com/persons/warren-eisenstein,983,False,False
+p-2484,irina-yablochnik,Irina Yablochnik,business,https://epsteinexposed.com/persons/irina-yablochnik,28,False,False
+p-2485,ola-maele,Ola Maele,associate,https://epsteinexposed.com/persons/ola-maele,3,False,False
+p-2486,terrence-rabsatt,Terrence Rabsatt,business,https://epsteinexposed.com/persons/terrence-rabsatt,160,False,False
+p-2487,michael-buchholtz,Michael Buchholtz,associate,https://epsteinexposed.com/persons/michael-buchholtz,231,False,False
+p-2488,anton-katz,Anton Katz,associate,https://epsteinexposed.com/persons/anton-katz,37,False,False
+p-2489,anthony-valenti,Anthony Valenti,business,https://epsteinexposed.com/persons/anthony-valenti,46,False,False
+p-2490,kim-steube,Kim Steube,business,https://epsteinexposed.com/persons/kim-steube,363,False,False
+p-2491,egon-durban,Egon Durban,business,https://epsteinexposed.com/persons/egon-durban,2,False,False
+p-2492,madars-virza,Madars Virza,academic,https://epsteinexposed.com/persons/madars-virza,120,False,False
+p-2493,roberta-kaplan,Roberta Kaplan,legal,https://epsteinexposed.com/persons/roberta-kaplan,88,True,False
+p-2494,bennet-moskowitz,Bennet Moskowitz,legal,https://epsteinexposed.com/persons/bennet-moskowitz,166,True,False
+p-2495,katherine-polk-failla,Katherine Polk Failla,legal,https://epsteinexposed.com/persons/katherine-polk-failla,10,True,False
+p-2496,ron-wanek,Ron Wanek,business,https://epsteinexposed.com/persons/ron-wanek,22,False,False
+p-2497,todd-wanek,Todd Wanek,business,https://epsteinexposed.com/persons/todd-wanek,774,False,False
+p-2498,alexandra-conlon,Alexandra Conlon,legal,https://epsteinexposed.com/persons/alexandra-conlon,52,True,False
+p-2499,kate-doniger,Kate Doniger,legal,https://epsteinexposed.com/persons/kate-doniger,25,True,False
+p-250,kellyanne-conway,Kellyanne Conway,politician,https://epsteinexposed.com/persons/kellyanne-conway,83,False,False
+p-2500,kendall-coffey,Kendall Coffey,legal,https://epsteinexposed.com/persons/kendall-coffey,115,True,False
+p-2501,philip-burlington,Philip Burlington,legal,https://epsteinexposed.com/persons/philip-burlington,105,True,False
+p-2502,kara-rockenbach-link,Kara Rockenbach Link,legal,https://epsteinexposed.com/persons/kara-rockenbach-link,166,True,False
+p-2503,jennifer-lettman,Jennifer Lettman,legal,https://epsteinexposed.com/persons/jennifer-lettman,1,True,False
+p-2504,donald-hafele,Donald Hafele,legal,https://epsteinexposed.com/persons/donald-hafele,229,True,False
+p-2505,joe-fonseca,Joe Fonseca,legal,https://epsteinexposed.com/persons/joe-fonseca,1,True,False
+p-2506,adam-castellani,Adam Castellani,business,https://epsteinexposed.com/persons/adam-castellani,26,False,False
+p-2507,sonja-d-hall,Sonja D. Hall,legal,https://epsteinexposed.com/persons/sonja-d-hall,20,True,False
+p-2508,terri-becker,Terri Becker,legal,https://epsteinexposed.com/persons/terri-becker,9,True,False
+p-2509,jacklyn-lisi,Jacklyn Lisi,legal,https://epsteinexposed.com/persons/jacklyn-lisi,2,True,False
+p-2510,manuel-santiago,Manuel Santiago,legal,https://epsteinexposed.com/persons/manuel-santiago,6,True,False
+p-2511,peter-ledwith,Peter Ledwith,legal,https://epsteinexposed.com/persons/peter-ledwith,2,True,False
+p-2512,joe-rovner,Joe Rovner,legal,https://epsteinexposed.com/persons/joe-rovner,6,True,False
+p-2513,haakon-gundersen,Haakon Gundersen,business,https://epsteinexposed.com/persons/haakon-gundersen,366,False,False
+p-2514,matthew-hiltzik,Matthew Hiltzik,business,https://epsteinexposed.com/persons/matthew-hiltzik,473,False,False
+p-2515,carlyn-mccaffrey,Carlyn McCaffrey,legal,https://epsteinexposed.com/persons/carlyn-mccaffrey,257,True,False
+p-2516,harry-susman,Harry Susman,legal,https://epsteinexposed.com/persons/harry-susman,151,True,False
+p-2517,jackie-perczek,Jackie Perczek,legal,https://epsteinexposed.com/persons/jackie-perczek,312,True,False
+p-2518,chris-kroblin,Chris Kroblin,legal,https://epsteinexposed.com/persons/chris-kroblin,59,True,False
+p-2519,richard-henriques,Richard Henriques,business,https://epsteinexposed.com/persons/richard-henriques,78,False,False
+p-252,mark-lloyd,Mark Lloyd,associate,https://epsteinexposed.com/persons/mark-lloyd,2248,False,False
+p-2520,gabrielle-fitzgerald,Gabrielle Fitzgerald,business,https://epsteinexposed.com/persons/gabrielle-fitzgerald,76,False,False
+p-2521,john-pinette,John Pinette,business,https://epsteinexposed.com/persons/john-pinette,88,False,False
+p-2522,whitfield-diffie,Whitfield Diffie,academic,https://epsteinexposed.com/persons/whitfield-diffie,84,False,False
+p-2523,donald-rubin,Donald Rubin,academic,https://epsteinexposed.com/persons/donald-rubin,196,False,False
+p-2524,helen-fisher,Helen Fisher,academic,https://epsteinexposed.com/persons/helen-fisher,163,False,False
+p-2525,steve-susman,Steve Susman,legal,https://epsteinexposed.com/persons/steve-susman,187,True,False
+p-2526,lisa-emelia-svensson,Lisa Emelia Svensson,politician,https://epsteinexposed.com/persons/lisa-emelia-svensson,371,False,False
+p-2527,joel-klein,Joel Klein,politician,https://epsteinexposed.com/persons/joel-klein,364,False,False
+p-2528,peter-fenwick,Peter Fenwick,academic,https://epsteinexposed.com/persons/peter-fenwick,450,False,False
+p-2529,lundeg-purevsuren,Lundeg Purevsuren,politician,https://epsteinexposed.com/persons/lundeg-purevsuren,26,False,False
+p-253,shelley-harrison,Shelley Harrison,socialite,https://epsteinexposed.com/persons/shelley-harrison,4,False,False
+p-2530,william-blum,William Blum,legal,https://epsteinexposed.com/persons/william-blum,104,True,False
+p-2531,david-hanson,David Hanson,academic,https://epsteinexposed.com/persons/david-hanson,364,False,False
+p-2532,eliezer-yudkowsky,Eliezer Yudkowsky,academic,https://epsteinexposed.com/persons/eliezer-yudkowsky,34,False,False
+p-2533,peter-cohen,Peter Cohen,academic,https://epsteinexposed.com/persons/peter-cohen,47,False,False
+p-2534,michael-tein,Michael Tein,legal,https://epsteinexposed.com/persons/michael-tein,54,True,False
+p-2535,james-p-mcgee,James P. McGee,associate,https://epsteinexposed.com/persons/james-p-mcgee,364,False,False
+p-2536,james-henderson,James Henderson,business,https://epsteinexposed.com/persons/james-henderson,182,False,False
+p-2538,cynthia-tobiano,Cynthia Tobiano,business,https://epsteinexposed.com/persons/cynthia-tobiano,86,False,False
+p-2539,juleanna-glover,Juleanna Glover,politician,https://epsteinexposed.com/persons/juleanna-glover,184,False,False
+p-2540,charlie-albright,Charlie Albright,celebrity,https://epsteinexposed.com/persons/charlie-albright,226,False,False
+p-2541,gordon-getty,Gordon Getty,business,https://epsteinexposed.com/persons/gordon-getty,143,False,False
+p-2542,merlin-sheldrake,Merlin Sheldrake,academic,https://epsteinexposed.com/persons/merlin-sheldrake,36,False,False
+p-2543,david-berlinski,David Berlinski,academic,https://epsteinexposed.com/persons/david-berlinski,47,False,False
+p-2544,oki-matsumoto,Oki Matsumoto,business,https://epsteinexposed.com/persons/oki-matsumoto,23,False,False
+p-2545,david-kratz,David Kratz,academic,https://epsteinexposed.com/persons/david-kratz,120,False,False
+p-2546,jacob-burda,Jacob Burda,business,https://epsteinexposed.com/persons/jacob-burda,148,False,False
+p-2547,karl-sigmund,Karl Sigmund,academic,https://epsteinexposed.com/persons/karl-sigmund,79,False,False
+p-2548,bjorn-lomborg,Bjorn Lomborg,academic,https://epsteinexposed.com/persons/bjorn-lomborg,33,False,False
+p-2549,luhan-yang,Luhan Yang,academic,https://epsteinexposed.com/persons/luhan-yang,93,False,False
+p-255,alberto-vilar,Alberto Vilar,business,https://epsteinexposed.com/persons/alberto-vilar,1,False,False
+p-2550,michael-vassar,Michael Vassar,academic,https://epsteinexposed.com/persons/michael-vassar,37,False,False
+p-2551,dmitry-itskov,Dmitry Itskov,business,https://epsteinexposed.com/persons/dmitry-itskov,68,False,False
+p-2552,dean-radin,Dean Radin,academic,https://epsteinexposed.com/persons/dean-radin,21,False,False
+p-2553,fabio-babiloni,Fabio Babiloni,academic,https://epsteinexposed.com/persons/fabio-babiloni,23,False,False
+p-2554,mohamed-waheed-hassan,Mohamed Waheed Hassan,politician,https://epsteinexposed.com/persons/mohamed-waheed-hassan,220,False,False
+p-2555,morits-skaugen,Morits Skaugen,business,https://epsteinexposed.com/persons/morits-skaugen,265,False,False
+p-2556,shahzad-shahbaz,Shahzad Shahbaz,business,https://epsteinexposed.com/persons/shahzad-shahbaz,129,False,False
+p-2557,mohammed-sharaf,Mohammed Sharaf,business,https://epsteinexposed.com/persons/mohammed-sharaf,75,False,False
+p-2558,bruce-lyons,Bruce Lyons,legal,https://epsteinexposed.com/persons/bruce-lyons,61,True,False
+p-2559,caleb-harper,Caleb Harper,academic,https://epsteinexposed.com/persons/caleb-harper,179,False,False
+p-2560,kjell-magne-bondevik,Kjell Magne Bondevik,politician,https://epsteinexposed.com/persons/kjell-magne-bondevik,62,False,False
+p-2561,gregory-l-poe,Gregory L. Poe,legal,https://epsteinexposed.com/persons/gregory-l-poe,71,True,False
+p-2562,william-j-burns,William J. Burns,military-intelligence,https://epsteinexposed.com/persons/william-j-burns,8,False,False
+p-2565,austin-hearst,Austin Hearst,business,https://epsteinexposed.com/persons/austin-hearst,350,False,False
+p-2566,robert-b-millard,Robert B. Millard,business,https://epsteinexposed.com/persons/robert-b-millard,5,False,False
+p-2567,sanjay-patel,Sanjay Patel,business,https://epsteinexposed.com/persons/sanjay-patel,9,False,False
+p-2568,sidi-tiemoko-toure,Sidi Tiémoko Touré,politician,https://epsteinexposed.com/persons/sidi-tiemoko-toure,5,False,False
+p-2569,qiufu-ma,Qiufu Ma,academic,https://epsteinexposed.com/persons/qiufu-ma,40,False,False
+p-257,gary-roxburgh,Gary Roxburgh,associate,https://epsteinexposed.com/persons/gary-roxburgh,51,False,False
+p-2570,ken-macdonald,Ken Macdonald,legal,https://epsteinexposed.com/persons/ken-macdonald,25,True,False
+p-2571,val-kilmer,Val Kilmer,celebrity,https://epsteinexposed.com/persons/val-kilmer,73,False,False
+p-2572,bruce-rogow,Bruce Rogow,legal,https://epsteinexposed.com/persons/bruce-rogow,31,True,False
+p-2574,valentino-braitenberg,Valentino Braitenberg,academic,https://epsteinexposed.com/persons/valentino-braitenberg,31,False,False
+p-2575,erik-viirre,Erik Viirre,academic,https://epsteinexposed.com/persons/erik-viirre,63,False,False
+p-2578,asim-abdullah,Asim Abdullah,business,https://epsteinexposed.com/persons/asim-abdullah,13,False,False
+p-2579,marc-packer,Marc Packer,business,https://epsteinexposed.com/persons/marc-packer,15,False,False
+p-2581,valdamier-collens,Valdamier Collens,politician,https://epsteinexposed.com/persons/valdamier-collens,5,False,False
+p-2583,allan-jones,Allan Jones,academic,https://epsteinexposed.com/persons/allan-jones,24,False,False
+p-2584,stephanie-thacker,Stephanie Thacker,legal,https://epsteinexposed.com/persons/stephanie-thacker,38,True,False
+p-2585,matt-zapotosky,Matt Zapotosky,other,https://epsteinexposed.com/persons/matt-zapotosky,22,False,False
+p-2586,bruce-colton,Bruce Colton,legal,https://epsteinexposed.com/persons/bruce-colton,6,True,False
+p-2587,david-aronberg,David Aronberg,legal,https://epsteinexposed.com/persons/david-aronberg,14,True,False
+p-2588,nicholas-maisel,Nicholas Maisel,legal,https://epsteinexposed.com/persons/nicholas-maisel,7,True,False
+p-2589,daliah-weiss,Daliah Weiss,legal,https://epsteinexposed.com/persons/daliah-weiss,47,True,False
+p-259,robert-bass,Robert Bass,business,https://epsteinexposed.com/persons/robert-bass,17,False,False
+p-2590,jason-richards,Jason Richards,military-intelligence,https://epsteinexposed.com/persons/jason-richards,95,False,False
+p-2591,michael-fisten,Michael Fisten,other,https://epsteinexposed.com/persons/michael-fisten,222,False,False
+p-2592,steven-jaffe,Steven Jaffe,legal,https://epsteinexposed.com/persons/steven-jaffe,47,True,False
+p-2593,alexis-stone,Alexis Stone,legal,https://epsteinexposed.com/persons/alexis-stone,3,True,False
+p-2594,john-koeltl,John Koeltl,legal,https://epsteinexposed.com/persons/john-koeltl,64,True,False
+p-2595,justin-chu,Justin Chu,legal,https://epsteinexposed.com/persons/justin-chu,16,True,False
+p-2596,ty-gee,Ty Gee,legal,https://epsteinexposed.com/persons/ty-gee,47,True,False
+p-2597,joseph-l-ackerman-jr,Joseph L. Ackerman Jr.,legal,https://epsteinexposed.com/persons/joseph-l-ackerman-jr,687,True,False
+p-2598,shani-pinney,Shani Pinney,other,https://epsteinexposed.com/persons/shani-pinney,158,False,False
+p-2599,cynthia-hopkins,Cynthia Hopkins,legal,https://epsteinexposed.com/persons/cynthia-hopkins,47,True,False
+p-260,mort-janklow,Mort Janklow,other,https://epsteinexposed.com/persons/mort-janklow,5,False,False
+p-2600,david-crow,David Crow,legal,https://epsteinexposed.com/persons/david-crow,329,True,False
+p-2601,gary-m-farmer-jr,Gary M. Farmer Jr.,legal,https://epsteinexposed.com/persons/gary-m-farmer-jr,214,True,False
+p-2602,christopher-e-knight,Christopher E. Knight,legal,https://epsteinexposed.com/persons/christopher-e-knight,682,True,False
+p-2603,beth-williamson,Beth Williamson,legal,https://epsteinexposed.com/persons/beth-williamson,58,True,False
+p-2604,randy-clum,Randy Clum,other,https://epsteinexposed.com/persons/randy-clum,58,False,False
+p-2605,frances-arnold,Frances Arnold,academic,https://epsteinexposed.com/persons/frances-arnold,115,False,False
+p-2606,william-haseltine,William Haseltine,academic,https://epsteinexposed.com/persons/william-haseltine,23,False,False
+p-262,wilbur-ross,Wilbur Ross,business,https://epsteinexposed.com/persons/wilbur-ross,113,False,False
+p-263,john-catsimatidis,John Catsimatidis,business,https://epsteinexposed.com/persons/john-catsimatidis,70,False,False
+p-264,ron-burkle,Ron Burkle,business,https://epsteinexposed.com/persons/ron-burkle,58,False,False
+p-265,nacho-figueras,Nacho Figueras,celebrity,https://epsteinexposed.com/persons/nacho-figueras,1,False,False
+p-266,jeffrey-jones,Jeffrey Jones,business,https://epsteinexposed.com/persons/jeffrey-jones,4,False,False
+p-267,paul-harris,Paul Harris,associate,https://epsteinexposed.com/persons/paul-harris,64,False,False
+p-268,thierry-despont,Thierry Despont,other,https://epsteinexposed.com/persons/thierry-despont,5,False,False
+p-271,giuseppe-cipriani,Giuseppe Cipriani,business,https://epsteinexposed.com/persons/giuseppe-cipriani,133,False,False
+p-275,ellen-spencer,Ellen Spencer,socialite,https://epsteinexposed.com/persons/ellen-spencer,4,False,False
+p-276,ehud-olmert,Ehud Olmert,politician,https://epsteinexposed.com/persons/ehud-olmert,90,False,False
+p-277,wendi-murdoch,Wendi Deng Murdoch,socialite,https://epsteinexposed.com/persons/wendi-murdoch,43,False,False
+p-279,tom-ford,Tom Ford,business,https://epsteinexposed.com/persons/tom-ford,135,False,False
+p-281,kevin-maxwell,Kevin Maxwell,socialite,https://epsteinexposed.com/persons/kevin-maxwell,121,False,False
+p-284,michael-wolff,Michael Wolff,other,https://epsteinexposed.com/persons/michael-wolff,5249,False,False
+p-287,ivana-trump,Ivana Trump,socialite,https://epsteinexposed.com/persons/ivana-trump,21,False,False
+p-288,blaine-trump,Blaine Trump,socialite,https://epsteinexposed.com/persons/blaine-trump,33,False,False
+p-289,robert-trump,Robert Trump,business,https://epsteinexposed.com/persons/robert-trump,1,False,False
+p-291,christopher-mason,Christopher Mason,other,https://epsteinexposed.com/persons/christopher-mason,23,False,False
+p-292,andrew-farkas,Andrew Farkas,business,https://epsteinexposed.com/persons/andrew-farkas,2104,False,False
+p-293,michael-Kennedy,Michael Kennedy,legal,https://epsteinexposed.com/persons/michael-Kennedy,9,True,False
+p-294,bernard-arnault,Bernard Arnault,business,https://epsteinexposed.com/persons/bernard-arnault,5,False,False
+p-295,nicholas-berggruen,Nicolas Berggruen,business,https://epsteinexposed.com/persons/nicholas-berggruen,62,False,False
+p-297,carl-icahn,Carl Icahn,business,https://epsteinexposed.com/persons/carl-icahn,84,False,False
+p-299,ken-griffin,Ken Griffin,business,https://epsteinexposed.com/persons/ken-griffin,31,False,False
+p-300,michael-steinhardt,Michael Steinhardt,business,https://epsteinexposed.com/persons/michael-steinhardt,5,False,False
+p-301,adnan-khashoggi,Adnan Khashoggi,business,https://epsteinexposed.com/persons/adnan-khashoggi,11,False,False
+p-302,wafic-said,Wafic Said,business,https://epsteinexposed.com/persons/wafic-said,2,False,False
+p-303,prince-bandar,Prince Bandar bin Sultan,royalty,https://epsteinexposed.com/persons/prince-bandar,29,False,False
+p-307,sophie-dahl,Sophie Dahl,celebrity,https://epsteinexposed.com/persons/sophie-dahl,8,False,False
+p-309,jacob-rothschild,Jacob Rothschild,business,https://epsteinexposed.com/persons/jacob-rothschild,36,False,False
+p-311,lady-victoria-hervey,Lady Victoria Hervey,socialite,https://epsteinexposed.com/persons/lady-victoria-hervey,38,False,False
+p-313,carla-bruni,Carla Bruni,celebrity,https://epsteinexposed.com/persons/carla-bruni,16,False,False
+p-314,richard-plepler,Richard Plepler,business,https://epsteinexposed.com/persons/richard-plepler,3,False,False
+p-315,peter-cook,Peter Cook,other,https://epsteinexposed.com/persons/peter-cook,4,False,False
+p-317,david-geffen,David Geffen,business,https://epsteinexposed.com/persons/david-geffen,552,False,False
+p-318,barry-diller,Barry Diller,business,https://epsteinexposed.com/persons/barry-diller,126,False,False
+p-319,diane-von-furstenberg,Diane von Furstenberg,business,https://epsteinexposed.com/persons/diane-von-furstenberg,104,False,False
+p-320,peter-thiel,Peter Thiel,business,https://epsteinexposed.com/persons/peter-thiel,2355,False,False
+p-321,jeff-bezos,Jeff Bezos,business,https://epsteinexposed.com/persons/jeff-bezos,239,False,False
+p-322,anna-wintour,Anna Wintour,other,https://epsteinexposed.com/persons/anna-wintour,71,False,False
+p-323,paul-allen,Paul Allen,business,https://epsteinexposed.com/persons/paul-allen,399,False,False
+p-324,carlos-slim,Carlos Slim,business,https://epsteinexposed.com/persons/carlos-slim,51,False,False
+p-325,aerin-lauder,Aerin Lauder,business,https://epsteinexposed.com/persons/aerin-lauder,8,False,False
+p-326,albert-bryan,Albert Bryan Jr.,politician,https://epsteinexposed.com/persons/albert-bryan,58,False,False
+p-327,lana-pozhidaeva,Lana Pozhidaeva,associate,https://epsteinexposed.com/persons/lana-pozhidaeva,4,False,False
+p-328,tatiana-sorokina,Tatiana Sorokina,associate,https://epsteinexposed.com/persons/tatiana-sorokina,1,False,False
+p-329,olga-kurylenko,Olga Kurylenko,celebrity,https://epsteinexposed.com/persons/olga-kurylenko,2,False,False
+p-330,helena-christensen,Helena Christensen,celebrity,https://epsteinexposed.com/persons/helena-christensen,6,False,False
+p-331,linda-evangelista,Linda Evangelista,celebrity,https://epsteinexposed.com/persons/linda-evangelista,18,False,False
+p-332,stephanie-seymour,Stephanie Seymour,celebrity,https://epsteinexposed.com/persons/stephanie-seymour,42,False,False
+p-333,john-brockman,John Brockman,other,https://epsteinexposed.com/persons/john-brockman,2532,False,False
+p-335,roberta-flack,Roberta Flack,celebrity,https://epsteinexposed.com/persons/roberta-flack,4,False,False
+p-336,michael-colhoun,Michael Colhoun,associate,https://epsteinexposed.com/persons/michael-colhoun,3,False,False
+p-337,juan-pablo-molyneux,Juan Pablo Molyneux,other,https://epsteinexposed.com/persons/juan-pablo-molyneux,73,False,False
+p-338,si-newhouse,Si Newhouse,business,https://epsteinexposed.com/persons/si-newhouse,1,False,False
+p-341,peter-nygard,Peter Nygard,business,https://epsteinexposed.com/persons/peter-nygard,32,False,False
+p-343,brian-roberts,Brian Roberts,business,https://epsteinexposed.com/persons/brian-roberts,80,False,False
+p-344,sumner-redstone,Sumner Redstone,business,https://epsteinexposed.com/persons/sumner-redstone,11,False,False
+p-345,cosmo-fry,Cosmo Fry,socialite,https://epsteinexposed.com/persons/cosmo-fry,3,False,False
+p-346,aga-khan-iv,Prince Karim Aga Khan IV,royalty,https://epsteinexposed.com/persons/aga-khan-iv,4,False,False
+p-347,larry-ellison,Larry Ellison,business,https://epsteinexposed.com/persons/larry-ellison,15,False,False
+p-352,rina-oh,Rina Oh,other,https://epsteinexposed.com/persons/rina-oh,1,False,False
+p-358,tony-bennett,Tony Bennett,celebrity,https://epsteinexposed.com/persons/tony-bennett,42,False,False
+p-361,helena-bonham-carter,Helena Bonham Carter,celebrity,https://epsteinexposed.com/persons/helena-bonham-carter,32,False,False
+p-362,oscar-de-la-renta,Oscar de la Renta,business,https://epsteinexposed.com/persons/oscar-de-la-renta,41,False,False
+p-365,david-pottruck,David Pottruck,business,https://epsteinexposed.com/persons/david-pottruck,2,False,False
+p-367,mark-fisher,Mark Fisher,other,https://epsteinexposed.com/persons/mark-fisher,229,False,False
+p-368,lenny-kravitz,Lenny Kravitz,celebrity,https://epsteinexposed.com/persons/lenny-kravitz,17,False,False
+p-371,francois-pinault,Francois Pinault,business,https://epsteinexposed.com/persons/francois-pinault,8,False,False
+p-372,bernie-ecclestone,Bernie Ecclestone,business,https://epsteinexposed.com/persons/bernie-ecclestone,4,False,False
+p-374,peter-gabriel,Peter Gabriel,celebrity,https://epsteinexposed.com/persons/peter-gabriel,48,False,False
+p-375,alberto-mugrabi,Alberto Mugrabi,business,https://epsteinexposed.com/persons/alberto-mugrabi,1,False,False
+p-376,michael-dell,Michael Dell,business,https://epsteinexposed.com/persons/michael-dell,21,False,False
+p-377,alfred-taubman,Alfred Taubman,business,https://epsteinexposed.com/persons/alfred-taubman,25,False,False
+p-378,eli-broad,Eli Broad,business,https://epsteinexposed.com/persons/eli-broad,2,False,False
+p-382,jeffrey-fuller,Jeffrey Fuller,associate,https://epsteinexposed.com/persons/jeffrey-fuller,189,False,False
+p-384,christie-brinkley,Christie Brinkley,celebrity,https://epsteinexposed.com/persons/christie-brinkley,40,False,False
+p-386,robert-de-niro,Robert De Niro,celebrity,https://epsteinexposed.com/persons/robert-de-niro,90,False,False
+p-387,jimmy-buffett,Jimmy Buffett,celebrity,https://epsteinexposed.com/persons/jimmy-buffett,27,False,False
+p-388,griffin-dunne,Griffin Dunne,celebrity,https://epsteinexposed.com/persons/griffin-dunne,1,False,False
+p-389,ben-stiller,Ben Stiller,celebrity,https://epsteinexposed.com/persons/ben-stiller,41,False,False
+p-390,jeff-koons,Jeff Koons,celebrity,https://epsteinexposed.com/persons/jeff-koons,373,False,False
+p-391,julian-schnabel,Julian Schnabel,other,https://epsteinexposed.com/persons/julian-schnabel,74,False,False
+p-392,rande-gerber,Rande Gerber,business,https://epsteinexposed.com/persons/rande-gerber,6,False,False
+p-393,cindy-crawford,Cindy Crawford,celebrity,https://epsteinexposed.com/persons/cindy-crawford,17,False,False
+p-394,richard-parsons,Richard Parsons,business,https://epsteinexposed.com/persons/richard-parsons,6,False,False
+p-395,ralph-lauren,Ralph Lauren,business,https://epsteinexposed.com/persons/ralph-lauren,470,False,False
+p-396,steve-wynn,Steve Wynn,business,https://epsteinexposed.com/persons/steve-wynn,75,False,False
+p-397,david-bowie,David Bowie,celebrity,https://epsteinexposed.com/persons/david-bowie,42,False,False
+p-398,karen-duffy,Karen Duffy,celebrity,https://epsteinexposed.com/persons/karen-duffy,1,False,False
+p-399,maria-bartiromo,Maria Bartiromo,other,https://epsteinexposed.com/persons/maria-bartiromo,50,False,False
+p-400,andrew-stein,Andrew Stein,politician,https://epsteinexposed.com/persons/andrew-stein,52,False,False
+p-405,lamine-n-diaye,Lamine N'Diaye,associate,https://epsteinexposed.com/persons/lamine-n-diaye,35,False,False
+p-407,hugh-j-hurwitz,Hugh J. Hurwitz,associate,https://epsteinexposed.com/persons/hugh-j-hurwitz,3,False,False
+p-408,christian-r-everdell,CHRISTIAN R. EVERDELL,associate,https://epsteinexposed.com/persons/christian-r-everdell,358,False,False
+p-409,j-ray-ormond,J. Ray Ormond,associate,https://epsteinexposed.com/persons/j-ray-ormond,2,False,False
+p-411,bobbi-c-sternheim,Bobbi C. Sternheim,legal,https://epsteinexposed.com/persons/bobbi-c-sternheim,561,True,False
+p-413,jeffrey-s-pagliuca,JEFFREY S. PAGLIUCA,associate,https://epsteinexposed.com/persons/jeffrey-s-pagliuca,394,False,False
+p-414,lara-elizabeth-pomerantz,Lara Elizabeth Pomerantz,associate,https://epsteinexposed.com/persons/lara-elizabeth-pomerantz,7,False,False
+p-415,lee-plourde,Lee Plourde,associate,https://epsteinexposed.com/persons/lee-plourde,24,False,False
+p-417,damian-williams,DAMIAN WILLIAMS,associate,https://epsteinexposed.com/persons/damian-williams,148,False,False
+p-418,andrew-rohrbach,ANDREW ROHRBACH,associate,https://epsteinexposed.com/persons/andrew-rohrbach,32,False,False
+p-421,audrey-strauss,Audrey Strauss,associate,https://epsteinexposed.com/persons/audrey-strauss,655,False,False
+p-422,paul-m-daugerdas,Paul M. Daugerdas,associate,https://epsteinexposed.com/persons/paul-m-daugerdas,5,False,False
+p-424,james-petrucci,James Petrucci,associate,https://epsteinexposed.com/persons/james-petrucci,8,False,False
+p-433,jeffrey-j,"Jeffrey, J.",associate,https://epsteinexposed.com/persons/jeffrey-j,47,False,False
+p-434,juror-number-50,Juror Number 50,associate,https://epsteinexposed.com/persons/juror-number-50,8,False,False
+p-438,theresa-trzaskoma,Theresa Trzaskoma,associate,https://epsteinexposed.com/persons/theresa-trzaskoma,20,False,False
+p-440,alexander-rossmiller,ALEXANDER ROSSMILLER,associate,https://epsteinexposed.com/persons/alexander-rossmiller,14,False,False
+p-450,david-oscar-markus,David Oscar Markus,associate,https://epsteinexposed.com/persons/david-oscar-markus,55,False,False
+p-453,susan-elizabeth-brune,Susan Elizabeth Brune,associate,https://epsteinexposed.com/persons/susan-elizabeth-brune,1,False,False
+p-459,michael-carvajal,Michael Carvajal,associate,https://epsteinexposed.com/persons/michael-carvajal,25,False,False
+p-462,sonya-thompson,Sonya Thompson,associate,https://epsteinexposed.com/persons/sonya-thompson,15,False,False
+p-478,william-juli,William JULIÉ,associate,https://epsteinexposed.com/persons/william-juli,4,False,False
+p-485,beef-knuckles,Beef Knuckles,associate,https://epsteinexposed.com/persons/beef-knuckles,5,False,False
+p-492,claudius-english,CLAUDIUS ENGLISH,associate,https://epsteinexposed.com/persons/claudius-english,18,False,False
+p-494,scotty-david,Scotty David,associate,https://epsteinexposed.com/persons/scotty-david,4,False,False
+p-497,inmate-reyes-efrain,"Inmate Reyes, Efrain",associate,https://epsteinexposed.com/persons/inmate-reyes-efrain,32,False,False
+p-498,defendant-s-spouse,Defendant's spouse,associate,https://epsteinexposed.com/persons/defendant-s-spouse,26,False,False
+p-509,ms-sophia-papapetru,Ms. Sophia Papapetru,associate,https://epsteinexposed.com/persons/ms-sophia-papapetru,12,False,False
+p-512,jordana-jordy-h-feldman,"Jordana (""Jordy"") H. Feldman",associate,https://epsteinexposed.com/persons/jordana-jordy-h-feldman,9,False,False
+p-524,leah-jean,Leah Jean,associate,https://epsteinexposed.com/persons/leah-jean,3,False,False
+p-526,colleen-mcmahon,Colleen McMahon,associate,https://epsteinexposed.com/persons/colleen-mcmahon,57,False,False
+p-534,dr-lisa-m-rocchio,Dr. Lisa M. Rocchio,associate,https://epsteinexposed.com/persons/dr-lisa-m-rocchio,11,False,False
+p-536,todd-blanche,Todd Blanche,legal,https://epsteinexposed.com/persons/todd-blanche,30,True,False
+p-540,michael-greco,Michael Greco,associate,https://epsteinexposed.com/persons/michael-greco,12,False,False
+p-547,mr-jack-goldberger,Jack Goldberger,legal,https://epsteinexposed.com/persons/mr-jack-goldberger,3346,True,False
+p-548,juror-number-one,Juror number one,associate,https://epsteinexposed.com/persons/juror-number-one,1,False,False
+p-561,larry-morrisson,Larry Morrison,associate,https://epsteinexposed.com/persons/larry-morrisson,428,False,False
+p-562,dr-elizabeth-f-loftus,Dr. Elizabeth F. Loftus,associate,https://epsteinexposed.com/persons/dr-elizabeth-f-loftus,3,False,False
+p-569,heriberto-tellez,Heriberto Tellez,associate,https://epsteinexposed.com/persons/heriberto-tellez,16,False,False
+p-572,peter-skinner,Peter Skinner,associate,https://epsteinexposed.com/persons/peter-skinner,48,False,False
+p-574,ugly-ken-hart,Ugly Ken Hart,associate,https://epsteinexposed.com/persons/ugly-ken-hart,3,False,False
+p-575,ken-hart,Ken Hart,associate,https://epsteinexposed.com/persons/ken-hart,19,False,False
+p-577,dr-park-dietz,Dr. Park Dietz,associate,https://epsteinexposed.com/persons/dr-park-dietz,26,False,False
+p-579,robert-glassman,ROBERT GLASSMAN,associate,https://epsteinexposed.com/persons/robert-glassman,72,False,False
+p-581,kelly-bovino-umekubo,Kelly Bovino Umekubo,associate,https://epsteinexposed.com/persons/kelly-bovino-umekubo,2,False,False
+p-585,james-c-wills,James C. Wills,associate,https://epsteinexposed.com/persons/james-c-wills,3,False,False
+p-587,orly-paris,Orly Paris,associate,https://epsteinexposed.com/persons/orly-paris,11,False,False
+p-590,laurie-edelstein,Laurie Edelstein,associate,https://epsteinexposed.com/persons/laurie-edelstein,11,False,False
+p-591,bill-cosby,Bill Cosby,associate,https://epsteinexposed.com/persons/bill-cosby,123,False,False
+p-597,david-r-ridgway,David R. Ridgway,associate,https://epsteinexposed.com/persons/david-r-ridgway,3,False,False
+p-600,jeffrey-sloman,Jeffrey H. Sloman,legal,https://epsteinexposed.com/persons/jeffrey-sloman,574,True,False
+p-607,kenneth-hyle,Kenneth Hyle,associate,https://epsteinexposed.com/persons/kenneth-hyle,8,False,False
+p-613,jos-a-cabranes,José A. Cabranes,associate,https://epsteinexposed.com/persons/jos-a-cabranes,6,False,False
+p-614,raymond-j-lohier-jr,"Raymond J. Lohier, Jr.",associate,https://epsteinexposed.com/persons/raymond-j-lohier-jr,4,False,False
+p-615,nicole-simmons,Nicole Simmons,associate,https://epsteinexposed.com/persons/nicole-simmons,139,False,False
+p-616,dennis-donahue,Dennis Donahue,associate,https://epsteinexposed.com/persons/dennis-donahue,2,False,False
+p-618,paul-shechtman,Paul Shechtman,associate,https://epsteinexposed.com/persons/paul-shechtman,4,False,False
+p-619,stephen-gillers,Stephen Gillers,associate,https://epsteinexposed.com/persons/stephen-gillers,8,False,False
+p-620,tova-noel,Tova Noel,other,https://epsteinexposed.com/persons/tova-noel,248,False,False
+p-621,carrie-yackee,Carrie Yackee,associate,https://epsteinexposed.com/persons/carrie-yackee,2,False,False
+p-623,stanley-pottinger,Stanley Pottinger,associate,https://epsteinexposed.com/persons/stanley-pottinger,138,False,False
+p-624,cledus-mctavern,Cledus McTavern,associate,https://epsteinexposed.com/persons/cledus-mctavern,5,False,False
+p-628,dr-richard-hall,Dr. Richard Hall,associate,https://epsteinexposed.com/persons/dr-richard-hall,32,False,False
+p-630,jay-clayton,Jay Clayton,associate,https://epsteinexposed.com/persons/jay-clayton,85,False,False
+p-631,kenneth-r-feinberg,Kenneth R. Feinberg,associate,https://epsteinexposed.com/persons/kenneth-r-feinberg,24,False,False
+p-636,daniel-rodgers,Daniel Rodgers,associate,https://epsteinexposed.com/persons/daniel-rodgers,1,False,False
+p-637,david-redding,David Redding,associate,https://epsteinexposed.com/persons/david-redding,6,False,False
+p-641,inmate-3,Inmate 3,associate,https://epsteinexposed.com/persons/inmate-3,26,False,False
+p-643,kevin-pistro,Kevin Pistro,associate,https://epsteinexposed.com/persons/kevin-pistro,5,False,False
+p-645,michael-j-fitzpatrick,Michael J. Fitzpatrick,associate,https://epsteinexposed.com/persons/michael-j-fitzpatrick,3,False,False
+p-646,christine-murray,Christine Murray,associate,https://epsteinexposed.com/persons/christine-murray,1,False,False
+p-647,andre-matevousian,Andre Matevousian,associate,https://epsteinexposed.com/persons/andre-matevousian,4,False,False
+p-650,c-edge,C. Edge,associate,https://epsteinexposed.com/persons/c-edge,2,False,False
+p-659,randy-kim,Randy Kim,associate,https://epsteinexposed.com/persons/randy-kim,3,False,False
+p-662,michael-thomas,Michael Thomas,other,https://epsteinexposed.com/persons/michael-thomas,255,False,False
+p-664,david-benhamou,David Benhamou,associate,https://epsteinexposed.com/persons/david-benhamou,2,False,False
+p-665,robert-j-conrad,Robert J. Conrad,associate,https://epsteinexposed.com/persons/robert-j-conrad,1,False,False
+p-666,philippe-jaiglif,Philippe JAIGLIF,associate,https://epsteinexposed.com/persons/philippe-jaiglif,2,False,False
+p-669,pierre-n-leval,Pierre N. Leval,associate,https://epsteinexposed.com/persons/pierre-n-leval,4,False,False
+p-672,juror-id-50,Juror ID: 50,associate,https://epsteinexposed.com/persons/juror-id-50,13,False,False
+p-680,sharon-r-bock,Sharon R. Bock,associate,https://epsteinexposed.com/persons/sharon-r-bock,71,False,False
+p-681,nicole-hesse,Nicole Hesse,associate,https://epsteinexposed.com/persons/nicole-hesse,7,False,False
+p-689,david-rodafe,David Rodafe,associate,https://epsteinexposed.com/persons/david-rodafe,4,False,False
+p-690,david-r-roberts,David R. Roberts,associate,https://epsteinexposed.com/persons/david-r-roberts,3,False,False
+p-695,nancy-ayers,Nancy Ayers,associate,https://epsteinexposed.com/persons/nancy-ayers,4,False,False
+p-696,john-csakany,John Csakany,associate,https://epsteinexposed.com/persons/john-csakany,2,False,False
+p-711,lanna-leigh-belohlavek,Lanna Leigh Belohlavek,associate,https://epsteinexposed.com/persons/lanna-leigh-belohlavek,107,False,False
+p-716,hans-peterson,Hans Peterson,associate,https://epsteinexposed.com/persons/hans-peterson,5,False,False
+p-717,david-perry-qc,David Perry QC,associate,https://epsteinexposed.com/persons/david-perry-qc,13,False,False
+p-718,paul-cassell,Paul Cassell,legal,https://epsteinexposed.com/persons/paul-cassell,1124,True,False
+p-720,kandace-blanchard,Kandace Blanchard,associate,https://epsteinexposed.com/persons/kandace-blanchard,1,False,False
+p-721,paul-blanchard,Paul Blanchard,associate,https://epsteinexposed.com/persons/paul-blanchard,1,False,False
+p-722,colleen-maloof,Colleen Maloof,associate,https://epsteinexposed.com/persons/colleen-maloof,1,False,False
+p-723,jerry-perenchio,Jerry Perenchio,business,https://epsteinexposed.com/persons/jerry-perenchio,4,False,False
+p-729,justice-stevens,Justice Stevens,associate,https://epsteinexposed.com/persons/justice-stevens,13,False,False
+p-732,andrea-k-johnstone,Andrea K. Johnstone,associate,https://epsteinexposed.com/persons/andrea-k-johnstone,17,False,False
+p-735,debra-c-freeman,Debra C. Freeman,associate,https://epsteinexposed.com/persons/debra-c-freeman,21,False,False
+p-736,richard-j-sullivan,Richard J. Sullivan,associate,https://epsteinexposed.com/persons/richard-j-sullivan,18,False,False
+p-738,richard-j-durbin,Richard J. Durbin,politician,https://epsteinexposed.com/persons/richard-j-durbin,8,False,False
+p-739,barack-obama,Barack Obama,politician,https://epsteinexposed.com/persons/barack-obama,1305,False,False
+p-740,mark-cohen,Mark Cohen,associate,https://epsteinexposed.com/persons/mark-cohen,178,False,False
+p-741,leah-s-saffian,Leah S. Saffian,associate,https://epsteinexposed.com/persons/leah-s-saffian,14,False,False
+p-742,marc-allan-fernich,Marc Allan Fernich,associate,https://epsteinexposed.com/persons/marc-allan-fernich,28,False,False
+p-743,chuck-yeager,Chuck Yeager,associate,https://epsteinexposed.com/persons/chuck-yeager,3,False,False
+p-744,dorothy-mantooth,Dorothy Mantooth,associate,https://epsteinexposed.com/persons/dorothy-mantooth,1,False,False
+p-746,dick-painter,Dick Painter,associate,https://epsteinexposed.com/persons/dick-painter,3,False,False
+p-752,arthur-l-aidala,Arthur L. Aidala,associate,https://epsteinexposed.com/persons/arthur-l-aidala,18,False,False
+p-753,lisa-marie-rocchio,Lisa Marie Rocchio,associate,https://epsteinexposed.com/persons/lisa-marie-rocchio,8,False,False
+p-758,bennett-l-gershman,Bennett L. Gershman,associate,https://epsteinexposed.com/persons/bennett-l-gershman,17,False,False
+p-759,pamela-j-bondi,Pamela J. Bondi,associate,https://epsteinexposed.com/persons/pamela-j-bondi,12,False,False
+p-760,stephen-flatley,Stephen Flatley,associate,https://epsteinexposed.com/persons/stephen-flatley,22,False,False
+p-762,camille-s-biros,Camille S. Biros,associate,https://epsteinexposed.com/persons/camille-s-biros,18,False,False
+p-763,melissa-madrigal,Melissa Madrigal,associate,https://epsteinexposed.com/persons/melissa-madrigal,3,False,False
+p-769,david-redfearn,David Redfearn,associate,https://epsteinexposed.com/persons/david-redfearn,1,False,False
+p-770,david-reddage,David Reddage,associate,https://epsteinexposed.com/persons/david-reddage,2,False,False
+p-771,andy-stewart,Andy Stewart,associate,https://epsteinexposed.com/persons/andy-stewart,11,False,False
+p-773,jonathan-mano,Jonathan Mano,associate,https://epsteinexposed.com/persons/jonathan-mano,3,False,False
+p-783,escort-off-1,ESCORT OFF #1,associate,https://epsteinexposed.com/persons/escort-off-1,34,False,False
+p-784,scott-lamine,Scott Lamine,associate,https://epsteinexposed.com/persons/scott-lamine,3,False,False
+p-785,ric-bradshaw,Ric Bradshaw,associate,https://epsteinexposed.com/persons/ric-bradshaw,58,False,False
+p-786,n-diaye-warden,Warden N'Diaye,associate,https://epsteinexposed.com/persons/n-diaye-warden,21,False,False
+p-789,s-skipper-scott,S. Skipper-Scott,associate,https://epsteinexposed.com/persons/s-skipper-scott,2,False,False
+p-791,ad-thompson,AD Thompson,associate,https://epsteinexposed.com/persons/ad-thompson,2,False,False
+p-804,ewan-mcgregor,Ewan McGregor,associate,https://epsteinexposed.com/persons/ewan-mcgregor,4,False,False
+p-812,steven-andrew,Steven Andrew,associate,https://epsteinexposed.com/persons/steven-andrew,1,False,False
+p-813,shayna-casdorph,Shayna Casdorph,associate,https://epsteinexposed.com/persons/shayna-casdorph,3,False,False
+p-814,jack-p-hill,Jack P. Hill,associate,https://epsteinexposed.com/persons/jack-p-hill,126,False,False
+p-815,theodore-j-leopold,Theodore J. Leopold,associate,https://epsteinexposed.com/persons/theodore-j-leopold,81,False,False
+p-820,henry-pittman,Henry Pittman,associate,https://epsteinexposed.com/persons/henry-pittman,8,False,False
+p-823,preet-bharara,Preet Bharara,associate,https://epsteinexposed.com/persons/preet-bharara,66,False,False
+p-827,david-k-parse,David K. Parse,associate,https://epsteinexposed.com/persons/david-k-parse,3,False,False
+p-830,donna-guerin,Donna Guerin,associate,https://epsteinexposed.com/persons/donna-guerin,1,False,False
+p-833,r-craig-brubaker,R. Craig Brubaker,associate,https://epsteinexposed.com/persons/r-craig-brubaker,4,False,False
+p-843,maxwell-s-spouse,Maxwell's spouse,associate,https://epsteinexposed.com/persons/maxwell-s-spouse,19,False,False
+p-847,olivier-laude,Olivier Laude,associate,https://epsteinexposed.com/persons/olivier-laude,5,False,False
+p-855,dr-jack-shephard,Dr. Jack Shephard,associate,https://epsteinexposed.com/persons/dr-jack-shephard,1,False,False
+p-863,wendy-olson,Wendy Olson,associate,https://epsteinexposed.com/persons/wendy-olson,2,False,False
+p-864,william-o-donohue,William O'Donohue,associate,https://epsteinexposed.com/persons/william-o-donohue,16,False,False
+p-867,patrick-j-smith,Patrick J. Smith,associate,https://epsteinexposed.com/persons/patrick-j-smith,26,False,False
+p-872,robert-y-lewis,Robert Y. Lewis,associate,https://epsteinexposed.com/persons/robert-y-lewis,31,False,False
+p-881,alice-fisher,Alice Fisher,associate,https://epsteinexposed.com/persons/alice-fisher,75,False,False
+p-894,associate-warden-1,Associate Warden 1,associate,https://epsteinexposed.com/persons/associate-warden-1,5,False,False
+p-896,michael-e-horowitz,Michael E. Horowitz,associate,https://epsteinexposed.com/persons/michael-e-horowitz,83,False,False
+p-967,byron-elrod,Byron Elrod,associate,https://epsteinexposed.com/persons/byron-elrod,2,False,False
+p-971,james-christe,James Christe,associate,https://epsteinexposed.com/persons/james-christe,11,False,False
+p-990,warden-tellez,Warden Tellez,associate,https://epsteinexposed.com/persons/warden-tellez,12,False,False
+p-993,ruth-pickholz,Ruth Pickholz,associate,https://epsteinexposed.com/persons/ruth-pickholz,66,False,False
+p-994,jennifer-gaffney,JENNIFER GAFFNEY,associate,https://epsteinexposed.com/persons/jennifer-gaffney,39,False,False
+p-998,r-bart-rutledge,R. Bart Rutledge,associate,https://epsteinexposed.com/persons/r-bart-rutledge,1,False,False
+p-999,ted-turner,Ted Turner,associate,https://epsteinexposed.com/persons/ted-turner,9,False,False
