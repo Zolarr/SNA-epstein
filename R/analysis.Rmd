@@ -72,7 +72,7 @@ for (nm in names(nets)) {
 ml
 ```
 
-### **Do the sources record the same people? - Jaccard Similarity**
+### Do the Networks Record the Same Nodes?
 
 Jaccard similarity, presented in the table below, divides the number of people who appear in both networks by the number who appear in either network (Jaccard 1912, 39). Comparing actors is an important first step in comparing networks as layers, since the question of whether any two layers look alike depends on the fact that they are made of the same actors (Magnani, Rossi, and Vega 2021, 17). A table that depicts the same data is present in the previous EDA as well, but is repeated here to single in on the fact the portion of shared people it identifies are the basis for all of the measurements and comparisons that follow.
 
@@ -90,7 +90,7 @@ layer_comparison_ml(ml, method = "jaccard.actors") %>%
 
 Overlap between networks ranges from 0.123 to 0.569, but the average low scores seem to reflect differences in network size which Jaccard similarity is sensitive to. Here, the smaller networks are mostly contained within the correspondence network. Every pair of networks shares at least 57 people, so the following comparisons are built on a meaningful number of shared actors.
 
-### **Do the sources record the same ties? Jaccard Similarity**
+### **Do the Networks Record the Same Edges?**
 
 Tie overlap applies Jaccard similarity to ties instead of nodes. A score of 0 means that no tie appears in both networks, while a score of 1 means that every tie appears in both networks (Magnani, Rossi, and Vega 2021, 18). A caveat with the multinet package is that it only uses un-weighted ties, as in it only examines whether a tie exists, not its strength (Magnani, Rossi, and Vega 2021, 26), which is an important component in this network. Because of this, a weighted version is calculated separately for comparison. To scale the networks, making them comparable, each ties weight is divided by the average weight of its own network. For each tie, the smaller of the two weights is summed and divided by the larger of the two. A weighted score of 1 in this comparison means the two sources record the same ties with the same strengths.
 
@@ -240,7 +240,7 @@ All ten QAP correlations are positive and statistically significant (p \< 0.001)
 
 The weighted correlations seem to separate the sources more clearly. The three legal sources agree strongly on which ties are strongest – court and testimony (0.706), testimony and law enforcement (0.714), and court and law enforcement (0.642). Correspondence agrees with them much less (0.331 to 0.415). This reflects the patterns uncovered by the Jaccard similarity tests performed above. Legal records repeatedly name the same pairs, while correspondence places its strongest ties elsewhere. Padgett and Ansell (1993, 1280) found that the Medici kept their marriage ties and their economic ties with different families, so each relation showed a different part of their network. The private and legal records of this data set overlap in the same way.
 
-### Do they produce the same structure?
+### **Do the Networks Have the Same Structure?**
 
 **Degree distribution dissimilarity:**
 
@@ -408,7 +408,6 @@ bind_rows(loo_results) %>%
               column_labels.font.weight = "bold", data_row.padding = px(4))
 ```
 
-\
 **leave one out plots:**
 
 The plots show the strongest ties among the same 150 people, in the same layout, in every version, so they can be compared directly. Ties are colored by how much of their weight is lost when a document type is removed. Examining weight provides a better understanding of the shift occurring between each step as the existence of most ties is consistent throughout the analysis, but the weight of each tie varies greatly.
@@ -510,7 +509,6 @@ xrel_tab %>%
 
 For most of the central people, correspondence is the sole source for a large share of their ties. Without correspondence, Lesley Groff would lose 56% of her neighbors, Leon Black would lose 55%, Richard Kahn 49% and Bill Gates 47%. Epstein himself would lose 40% of his neighbors with removal of the correspondence document network. These people hold roles that are mainly administrative, financial or social, so their place in the network depends almost entirely on Epstein's own records which comes mostly from the correspondence network. Public figures are spread more evenly across sources. Ghislaine Maxwell, Bill Clinton, and Prince Andrew lose less than 20% of their neighbors without correspondence. Exclusive relevance shows how much a person's connectivity would suffer if a layer were removed (Magnani, Rossi, and Vega 2021, 21). Here, it shows which people would largely disappear from view if one document type was withheld from the record. The people most visible in the legal record are not the people most central to Epstein's day-to-day network.
 
-
 ## Limitations and Future Directions
 
 This data is vast and varied. The Epstein files corpus contains well over 2 million documents, though not all are accessible. the Epstein Exposed database houses just under 900 thousand documents accessible through the associated API with a vital level of organization and document attributes. In this study alone, looking at only 730 thousand documents covering five document types provides a unique opportunity to compare sources directly, which is often not a possibility with covert networks. This data also offers reproducibility. The export from the API is frozen as a single build, and every classification used in accessing and cleaning the data is saved in supporting Python scripts.
@@ -534,7 +532,7 @@ The EDA and data collection process also opened my eyes to how detailed the API 
 Anthropic's Claude Opus 5.5 was used to write a majority of the code seen in these two documents, as well as the code used to interact with the API in the python scripts. Some analysis ideas came from AI through the AI memo assignment and were implemented in this study. AI was also used to assist in creating the reference lists for both documents.
 
 ## References
-```
+
 Barrat, Alain, Marc Barthélemy, Romualdo Pastor-Satorras, and Alessandro Vespignani. 2004. "The Architecture of Complex Weighted Networks." *Proceedings of the National Academy of Sciences* 101 (11): 3747–3752.
 
 Borgatti, Stephen P. 2005. "Centrality and Network Flow." *Social Networks* 27 (1): 55–71.
@@ -554,4 +552,3 @@ Opsahl, Tore, Filip Agneessens, and John Skvoretz. 2010. "Node Centrality in Wei
 Padgett, John F., and Christopher K. Ansell. 1993. "Robust Action and the Rise of the Medici, 1400–1434." *American Journal of Sociology* 98 (6): 1259–1319.
 
 Rawlings, Craig M., Jeffrey A. Smith, James Moody, and Daniel A. McFarland. 2023. *Network Analysis: Integrating Social Network Theory, Method, and Application with R*. Cambridge: Cambridge University Press.
-```
